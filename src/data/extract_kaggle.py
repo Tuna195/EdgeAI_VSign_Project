@@ -118,7 +118,7 @@ def build_tasks(root, videos_csv):
     with open(videos_csv, encoding="utf-8-sig") as fh:
         for r in csv.DictReader(fh):
             tasks.append(dict(video_id=r["video_id"], part=int(r["part"]), rel=r["path"],
-                              path=str(root / r["path"]), in_json=True))
+                              path=str(root / r["path"]), in_json=True, gloss=r["gloss"]))
             seen.add(r["path"])
     extra = []
     for p in sorted(root.glob("Part_*/split_*/front_view/*.mp4")):
@@ -141,6 +141,7 @@ def main():
     ap.add_argument("--shard-size", type=int, default=500)
     ap.add_argument("--time-budget-hours", type=float, default=11.0)
     ap.add_argument("--sample", type=int, default=0, help="chạy thử N video rải đều (mọi Part, mọi người ký)")
+    ap.add_argument("--subset", default="", help="file danh sách gloss (vd configs/data/subset_100.txt): chỉ trích các từ này")
     ap.add_argument("--no-extra", action="store_true", help="không trích mp4 ngoài front_view.json")
     ap.add_argument("--log-every-sec", type=float, default=120)
     args = ap.parse_args()
@@ -163,9 +164,13 @@ def main():
 
     tasks, extra = build_tasks(root, args.videos)
     n_json = len(tasks)
+    if args.subset:  # chỉ các từ trong tập con (mọi người ký), không lấy mp4 ngoài json
+        keep = set(open(args.subset, encoding="utf-8").read().split("\n")) - {""}
+        tasks = [t for t in tasks if t["gloss"] in keep]
+        print(f"Tập con {args.subset}: {len(keep)} từ, {len(tasks)} video", flush=True)
     if args.sample:  # rải đều theo video_id -> có mọi Part và mọi người ký
         tasks = [tasks[i] for i in np.linspace(0, n_json - 1, args.sample).round().astype(int)]
-    elif not args.no_extra:
+    elif not args.no_extra and not args.subset:
         tasks += extra
     done = done_ids([out_dir, *args.resume_from])
     todo = [t for t in tasks if t["video_id"] not in done]
