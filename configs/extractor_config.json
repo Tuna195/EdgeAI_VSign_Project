@@ -1,13 +1,17 @@
 {
-  "trang_thai": "DUNG DUOC CHO M2 (CHI CHAY THU vai tram video). Len 1.0 khi xong 3 muc dau trong chua_chot. Da chot running_mode, nguong, lay mau frame. Con 3 muc 'chua_chot' (xem cuoi file); cach resize 'letterbox' la TAM CHOT.",
-  "phien_ban": "0.2",
+  "trang_thai": "CHINH THUC 1.0 (2026-12-02). Nguoi dung da duyet. Con 1 muc do dac (sai lech Kaggle-Pi) va 1 muc kiem chung trong 'chua_chot', khong doi cau hinh.",
+  "phien_ban": "1.0",
   "cach_dung": "Kaggle va Pi deu goi src/pi/extract_landmark.py: cfg = load_config('configs/extractor_config.json', model_dir=...); res = extract_video(video, cfg). Khong tu viet lai buoc trich.",
   "moi_truong": {
     "python": "3.12",
     "mediapipe": "0.10.18",
     "numpy": "1.26.4",
     "opencv": "4.11.0 (opencv-contrib-python do mediapipe keo theo, khong cai them ban khac)",
-    "_ly_do": "mediapipe >= 1.x bi 'Illegal instruction' tren Pi 4 (thieu lenh AES ARMv8); 0.10.18 chi co ban cho Python 3.9-3.12; numpy 2.x khong tuong thich mediapipe 0.10.18"
+    "_ly_do": "mediapipe >= 1.x bi 'Illegal instruction' tren Pi 4 (thieu lenh AES ARMv8); 0.10.18 chi co ban cho Python 3.9-3.12; numpy 2.x khong tuong thich mediapipe 0.10.18",
+    "kaggle": {
+      "cach_cai": "venv Python 3.12 rieng (Kaggle co the dung Python khac), pip install mediapipe==0.10.18 (keo theo numpy 1.26.4, opencv-contrib-python), dat bien moi truong MPLBACKEND=Agg truoc khi import mediapipe.",
+      "chi_tiet": "Theo nhanh M (lenh cai chay duoc se bo sung vao day)."
+    }
   },
   "hand_model": {
     "file": "hand_landmarker.task",
@@ -30,14 +34,25 @@
     "_ghi_chu": "Kaggle trich MOI frame (25 fps) mot lan. Hand IMAGE khong phu thuoc stride; pose VIDEO lech ~2 px khi Pi chay 8-10 fps (nho hon do rung tu nhien) -> nhanh M lay 1/k frame tu ket qua 25 fps de mo phong fps cua Pi (E5), khong can trich lai."
   },
   "nguong": {
-    "hand": {"min_hand_detection_confidence": 0.5, "min_hand_presence_confidence": 0.5, "min_tracking_confidence": 0.5},
-    "pose": {"min_pose_detection_confidence": 0.5, "min_pose_presence_confidence": 0.5, "min_tracking_confidence": 0.5},
+    "hand": {
+      "min_hand_detection_confidence": 0.5,
+      "min_hand_presence_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "pose": {
+      "min_pose_detection_confidence": 0.5,
+      "min_pose_presence_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
     "_ly_do": "Ha nguong 0.3 khong thay them tay (v2: 0.46 so voi 0.47) ma tang so frame 2 tay cung nhan (21 so voi 2)."
   },
   "dau_vao": {
-    "do_phan_giai": [640, 480],
+    "do_phan_giai": [
+      640,
+      480
+    ],
     "fit": "letterbox",
-    "_fit": "TAM CHOT. letterbox = thu nho giu ti le, them vien den (khong cat mat tay o 2 ben). Khong keo gian. Video Pi 640x480 khong doi.",
+    "_fit": "CHINH THUC. letterbox = thu nho giu ti le, them vien den (khong cat mat tay o 2 ben). Khong keo gian. Video Pi 640x480 khong doi.",
     "enhance": "none",
     "_enhance": "Lam sang bang gamma/CLAHE khong giup (v2: 0.47 -> 0.47 / 0.41). Can anh sang that: khi chay tren Pi, do sang TB anh nen >= ~100 (v3 co den: thay tay 0.81 so voi 0.47 khi toi).",
     "lat_guong": false,
@@ -45,9 +60,33 @@
   },
   "bo_cuc_225": {
     "thu_tu": [
-      {"ten": "tay_nhan_Left", "so_diem": 21, "so_chieu": 3, "chi_so": [0, 63]},
-      {"ten": "tay_nhan_Right", "so_diem": 21, "so_chieu": 3, "chi_so": [63, 126]},
-      {"ten": "pose", "so_diem": 33, "so_chieu": 3, "chi_so": [126, 225]}
+      {
+        "ten": "tay_nhan_Left",
+        "so_diem": 21,
+        "so_chieu": 3,
+        "chi_so": [
+          0,
+          63
+        ]
+      },
+      {
+        "ten": "tay_nhan_Right",
+        "so_diem": 21,
+        "so_chieu": 3,
+        "chi_so": [
+          63,
+          126
+        ]
+      },
+      {
+        "ten": "pose",
+        "so_diem": 33,
+        "so_chieu": 3,
+        "chi_so": [
+          126,
+          225
+        ]
+      }
     ],
     "toa_do": "x, y, z chuan hoa theo anh 640x480 SAU letterbox (hand_landmarks / pose_landmarks, KHONG dung world_landmarks). Khuyen nghi features.py chuan hoa theo co the (tam/do rong vai) de khong phu thuoc khung hinh.",
     "khong_thay": "dien 0 cho ca khoi",
@@ -55,9 +94,21 @@
     "hai_tay_cung_nhan": "Tay co diem tin cay cao hon giu nhan, tay con lai sang o con lai (co danh dau same_label trong .npz). Xay ra ~1-4% frame."
   },
   "chua_chot": [
-    "fit letterbox hay crop: so co ban tay (px) VSL400 sau resize voi video Pi (cho video VSL400)",
-    "Kaggle: kiem tra phien ban Python; neu > 3.12 thi can moi truong rieng Python 3.12 (uv/conda) de cai mediapipe 0.10.18 + numpy 1.26.4 -> ghi cach lam vao day",
-    "Sai lech landmark Kaggle - Pi tren cung 1 video",
-    "kiem chung bang thuc te: 'Left' = tay phai nguoi ky (khong chan M2)"
-  ]
+    "Do sai lech landmark Kaggle - Pi tren cung video (v3_gan_den + 2 video VSL400) bang src/pi/compare_extract.py",
+    "Kiem chung bang thuc te: 'Left' (o 0) = tay phai nguoi ky (khong chan M2)"
+  ],
+  "luu_kem_npz": {
+    "_ghi_chu": "Vector 225 (landmarks) KHONG doi. Cac truong duoi day luu kem trong .npz.",
+    "frame_idx": "(T,) chi so frame goc",
+    "timestamp_ms": "(T,) round(frame_idx*1000/fps)",
+    "hand_score": "(T,2) diem tin cay handedness cua moi tay [o Left, o Right], 0 neu khong thay",
+    "n_hands": "(T,) so tay thay",
+    "same_label": "(T,) 2 tay bi gan cung nhan",
+    "pose_vis": "(T,33) visibility pose",
+    "pose_presence": "(T,33) presence pose",
+    "hand_world": "(T,2,21,3) world_landmarks tay (met), o theo nhan nhu vector 225",
+    "pose_world": "(T,33,3) world_landmarks pose (met)",
+    "phan_tich": "hand_px, pose_hand_px, hand_ms, pose_ms, enh_ms, brightness",
+    "meta": "JSON: cau hinh, phien ban thu vien, sha256 model, thong tin video"
+  }
 }

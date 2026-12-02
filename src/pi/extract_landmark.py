@@ -24,10 +24,14 @@ Nội dung file .npz:
     landmarks    (T, 225) float32 : dữ liệu chính cho nhánh M
     frame_idx    (T,)     int32   : số thứ tự frame gốc của mỗi dòng
     n_hands      (T,)     int8    : số tay MediaPipe thấy
-    hand_score   (T, 2)   float32 : độ tin cậy nhãn tay [trái, phải], 0 nếu không thấy
+    hand_score   (T, 2)   float32 : điểm tin cậy handedness của mỗi tay [ô Left, ô Right], 0 nếu không thấy
     same_label   (T,)     bool    : 2 tay bị gán cùng nhãn Left/Right
     hand_px      (T, 2)   float32 : cỡ bàn tay (pixel, cạnh dài khung bao 21 điểm) [trái, phải]
-    pose_vis     (T, 33)  float32 : độ chắc chắn từng điểm pose
+    pose_vis     (T, 33)  float32 : visibility từng điểm pose (điểm có nằm trong ảnh, không bị che)
+    pose_presence (T, 33) float32 : presence từng điểm pose (điểm có tồn tại)
+    hand_world   (T, 2, 21, 3) float32 : world_landmarks của tay (mét, gốc ~ tâm bàn tay), ô theo nhãn
+    pose_world   (T, 33, 3)    float32 : world_landmarks của pose (mét, gốc ~ giữa hông)
+    timestamp_ms (T,)     int64   : thời điểm của frame (ms) = round(frame_idx * 1000 / fps)
     pose_hand_px (T, 2)   float32 : cỡ bàn tay ước lượng từ pose (cổ tay -> ngón trỏ), có cả khi sót tay
     hand_ms, pose_ms (T,) float32 : thời gian xử lý
     enh_ms       (T,)     float32 : thời gian làm sáng ảnh (0 nếu không dùng)
@@ -44,7 +48,9 @@ import time
 import cv2
 import numpy as np
 
-import mediapipe as mp
+# Kaggle/notebook: tránh lỗi backend đồ hoạ của matplotlib khi import mediapipe
+os.environ.setdefault("MPLBACKEND", "Agg")
+import mediapipe as mp  # noqa: E402
 from mediapipe.tasks.python import BaseOptions
 from mediapipe.tasks.python import vision
 
@@ -156,36 +162,46 @@ class Extractor:
         vec = np.zeros(DIM, np.float32)
         score = np.zeros(2, np.float32)
         hand_px = np.zeros(2, np.float32)
+        hand_world = np.zeros((2, N_HAND, 3), np.float32)
         # Xếp tay theo nhãn MediaPipe: 'Left' -> ô 0, 'Right' -> ô 1 (giữ nguyên nhãn, không đảo)
         hands = []
-        for lms, cats in zip(hr.hand_landmarks, hr.handedness):
+        worlds = hr.hand_world_landmarks or [None] * len(hr.hand_landmarks)
+        for lms, cats, wl in zip(hr.hand_landmarks, hr.handedness, worlds):
             slot = 0 if cats[0].category_name == "Left" else 1
-            hands.append((cats[0].score, slot, lms))
+            hands.append((cats[0].score, slot, lms, wl))
         same_label = len(hands) == 2 and hands[0][1] == hands[1][1]
         if same_label:
             # TẠM THỜI (chưa chốt): tay tin cậy cao hơn giữ nhãn, tay còn lại sang ô kia
             hands.sort(key=lambda x: -x[0])
-            hands[1] = (hands[1][0], 1 - hands[0][1], hands[1][2])
-        for sc, slot, lms in hands:
+            hands[1] = (hands[1][0], 1 - hands[0][1], hands[1][2], hands[1][3])
+        for sc, slot, lms, wl in hands:
             pts = np.array([[p.x, p.y, p.z] for p in lms], np.float32)
             vec[slot * 63:(slot + 1) * 63] = pts.reshape(-1)
             score[slot] = sc
             wh = (pts[:, :2].max(0) - pts[:, :2].min(0)) * (IN_W, IN_H)
             hand_px[slot] = wh.max()
+            if wl is not None:
+                hand_world[slot] = [[p.x, p.y, p.z] for p in wl]
 
         pose_vis = np.zeros(N_POSE, np.float32)
+        pose_presence = np.zeros(N_POSE, np.float32)
+        pose_world = np.zeros((N_POSE, 3), np.float32)
         pose_hand_px = np.zeros(2, np.float32)
         if pr.pose_landmarks:
             lms = pr.pose_landmarks[0]
             pts = np.array([[p.x, p.y, p.z] for p in lms], np.float32)
             vec[126:] = pts.reshape(-1)
-            pose_vis = np.array([p.visibility for p in lms], np.float32)
+            pose_vis = np.array([p.visibility or 0.0 for p in lms], np.float32)
+            pose_presence = np.array([p.presence or 0.0 for p in lms], np.float32)
+            if pr.pose_world_landmarks:
+                pose_world = np.array([[p.x, p.y, p.z] for p in pr.pose_world_landmarks[0]], np.float32)
             for k in range(2):
                 d = (pts[POSE_WRIST[k], :2] - pts[POSE_INDEX[k], :2]) * (IN_W, IN_H)
                 pose_hand_px[k] = float(np.hypot(*d))
 
         return {"vec": vec, "n_hands": len(hands), "score": score, "same_label": same_label,
                 "hand_px": hand_px, "pose_vis": pose_vis, "pose_hand_px": pose_hand_px,
+                "pose_presence": pose_presence, "hand_world": hand_world, "pose_world": pose_world,
                 "hand_ms": (t1 - t0) * 1e3, "pose_ms": (t2 - t1) * 1e3}
 
     def close(self):
@@ -204,9 +220,10 @@ def extract_video(video, cfg, max_frames=0, log_every=100):
     ex = Extractor(cfg)
     stride = cfg["stride"]
     keys = ["vec", "n_hands", "score", "same_label", "hand_px", "pose_vis",
-            "pose_hand_px", "hand_ms", "pose_ms", "enh_ms", "brightness"]
+            "pose_hand_px", "hand_ms", "pose_ms", "enh_ms", "brightness",
+            "pose_presence", "hand_world", "pose_world"]
     out = {k: [] for k in keys}
-    frame_idx = []
+    frame_idx, stamps = [], []
     idx = -1
     try:
         while True:
@@ -229,6 +246,7 @@ def extract_video(video, cfg, max_frames=0, log_every=100):
             for k in keys:
                 out[k].append(r[k])
             frame_idx.append(idx)
+            stamps.append(ts_ms)
             if log_every and len(frame_idx) % log_every == 0:
                 print(f"  {len(frame_idx)} frame...")
             if max_frames and len(frame_idx) >= max_frames:
@@ -258,6 +276,10 @@ def extract_video(video, cfg, max_frames=0, log_every=100):
         "pose_ms": np.array(out["pose_ms"], np.float32),
         "enh_ms": np.array(out["enh_ms"], np.float32),
         "brightness": np.array(out["brightness"], np.float32),
+        "pose_presence": np.array(out["pose_presence"], np.float32).reshape(-1, N_POSE),
+        "hand_world": np.array(out["hand_world"], np.float32).reshape(-1, 2, N_HAND, 3),
+        "pose_world": np.array(out["pose_world"], np.float32).reshape(-1, N_POSE, 3),
+        "timestamp_ms": np.array(stamps, np.int64),
         "meta": json.dumps(meta, ensure_ascii=False),
     }
 
