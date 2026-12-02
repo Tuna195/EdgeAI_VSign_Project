@@ -142,6 +142,7 @@ def main():
     ap.add_argument("--time-budget-hours", type=float, default=11.0)
     ap.add_argument("--sample", type=int, default=0, help="chạy thử N video rải đều (mọi Part, mọi người ký)")
     ap.add_argument("--subset", default="", help="file danh sách gloss (vd configs/data/subset_100.txt): chỉ trích các từ này")
+    ap.add_argument("--slice", default="", help="k/n: chỉ lấy video thứ k, k+n, k+2n... (chia việc cho n notebook chạy song song)")
     ap.add_argument("--no-extra", action="store_true", help="không trích mp4 ngoài front_view.json")
     ap.add_argument("--log-every-sec", type=float, default=120)
     args = ap.parse_args()
@@ -168,6 +169,10 @@ def main():
         keep = set(open(args.subset, encoding="utf-8").read().split("\n")) - {""}
         tasks = [t for t in tasks if t["gloss"] in keep]
         print(f"Tập con {args.subset}: {len(keep)} từ, {len(tasks)} video", flush=True)
+    if args.slice:
+        k, n = map(int, args.slice.split("/"))
+        tasks = tasks[k::n]
+        print(f"Lát {k}/{n}: {len(tasks)} video", flush=True)
     if args.sample:  # rải đều theo video_id -> có mọi Part và mọi người ký
         tasks = [tasks[i] for i in np.linspace(0, n_json - 1, args.sample).round().astype(int)]
     elif not args.no_extra and not args.subset:
