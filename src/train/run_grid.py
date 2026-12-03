@@ -21,7 +21,8 @@ def summarize(path):
         return
     s = s[s.run.str.startswith("g_")]
     cols = ["val_top1", "val_top5", "val_macro_f1", "pi_top1", "pi_top5", "pi_macro_f1"]
-    g = s.groupby(["feat", "model", "train_fps"])
+    keys = ["feat", "use_z", "aug", "model", "train_fps"]
+    g = s.groupby(keys)
     t = g[cols].mean().mul(100).round(1)
     sd = g[["val_top1", "pi_top1"]].std().mul(100).round(1)
     t["val_top1_sd"], t["pi_top1_sd"] = sd["val_top1"], sd["pi_top1"]
@@ -41,6 +42,8 @@ def main():
     ap.add_argument("--models", nargs="+", default=["mlp", "gru", "conv1d"])
     ap.add_argument("--feats", nargs="+", default=["raw", "shoulder", "shoulder_wrist"])
     ap.add_argument("--train-fps", nargs="+", default=["25", "pi"])
+    ap.add_argument("--zs", nargs="+", type=int, default=[1], help="1 = giữ z, 0 = bỏ z")
+    ap.add_argument("--augs", nargs="+", type=int, default=[0], help="số bản tăng cường (0 = không)")
     ap.add_argument("--seeds", nargs="+", type=int, default=[42, 43, 44])
     ap.add_argument("--runs", default="runs")
     ap.add_argument("--summary-only", action="store_true")
@@ -49,14 +52,16 @@ def main():
     summ = os.path.join(a.runs, "summary.csv")
     if not a.summary_only:
         done = set(pd.read_csv(summ).run) if os.path.exists(summ) else set()
-        jobs = [(f, m, fps, sd) for f in a.feats for fps in a.train_fps for m in a.models for sd in a.seeds]
-        for i, (f, m, fps, sd) in enumerate(jobs, 1):
-            name = f"g_{f}_{m}_{fps}_s{sd}"
+        jobs = [(f, m, fps, z, ag, sd) for f in a.feats for z in a.zs for ag in a.augs for fps in a.train_fps
+                for m in a.models for sd in a.seeds]
+        for i, (f, m, fps, z, ag, sd) in enumerate(jobs, 1):
+            name = f"g_{f}_z{z}_a{ag}_{m}_{fps}_s{sd}"
             if name in done:
                 continue
             print(f"\n##### [{i}/{len(jobs)}] {name}", flush=True)
             r = subprocess.run([sys.executable, "-m", "src.train.train", "--data", *a.data, "--subset", a.subset,
-                                "--model", m, "--feat", f, "--train-fps", fps, "--seed", str(sd),
+                                "--model", m, "--feat", f, "--train-fps", fps, "--seed", str(sd), "--aug", str(ag),
+                                *([] if z else ["--no-z"]),
                                 "--run-name", name, "--runs", a.runs, *a.extra], capture_output=True, text=True)
             lines = (r.stdout + r.stderr).splitlines()
             print("\n".join(l for l in lines if l.startswith(("Model", "KẾT QUẢ", "Dừng", "Traceback", "  File")) or "Error" in l))

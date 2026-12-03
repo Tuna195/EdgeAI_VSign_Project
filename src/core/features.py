@@ -19,6 +19,7 @@ Bộ đặc trưng (tham số feat), mỗi frame:
                      pose 17 điểm x,y (34) + 2 tay x,y theo vai, z giữ nguyên (126) + cờ (4)     = 164
     shoulder_wrist : shoulder + thêm 1 bản tay lấy cổ tay làm gốc, chia cho cỡ lòng bàn tay (126) = 290
     cờ (4) = có tay [Left, Right], có pose, có frame tay được nội suy
+    use_z=False: bỏ trục z của tay (z MediaPipe ước lượng từ ảnh 2D, nhiễu) -> 122 / 122 / 206
 """
 import numpy as np
 
@@ -29,6 +30,11 @@ L_SH, R_SH = 11, 12                    # vai trái / phải (theo nhãn pose)
 WRIST, MID_MCP = 0, 9                  # cổ tay, gốc ngón giữa (hand)
 FEAT_DIMS = {"raw": 164, "shoulder": 164, "shoulder_wrist": 290}
 FEAT_DIM = FEAT_DIMS["shoulder_wrist"]
+
+
+def feat_dim(feat="shoulder_wrist", use_z=True):
+    n_hand_blocks = 2 if feat == "shoulder_wrist" else 1
+    return FEAT_DIMS[feat] - (0 if use_z else n_hand_blocks * 2 * N_HAND)
 
 
 def split_landmarks(lm):
@@ -62,8 +68,9 @@ def resample(x, ts, n):
     return np.stack([np.interp(t, ts, x[:, j]) for j in range(x.shape[1])], 1).astype(np.float32)
 
 
-def frame_features(lm, ts_ms, max_gap_ms=200, feat="shoulder_wrist"):
-    """(T,225), (T,) -> (T, FEAT_DIMS[feat]) theo từng frame (chưa lấy mẫu lại)."""
+def frame_features(lm, ts_ms, max_gap_ms=200, feat="shoulder_wrist", use_z=True):
+    """(T,225), (T,) -> (T, feat_dim(feat, use_z)) theo từng frame (chưa lấy mẫu lại)."""
+    hc = 3 if use_z else 2                                             # số trục giữ cho tay
     ts = np.asarray(ts_ms, np.float64)
     hands, pose = split_landmarks(lm)
     T = len(ts)
@@ -93,7 +100,7 @@ def frame_features(lm, ts_ms, max_gap_ms=200, feat="shoulder_wrist"):
     hand *= has_hand[..., None, None]
     flags = np.concatenate([has_hand.astype(np.float32), has_pose[:, None].astype(np.float32),
                             filled_any[:, None].astype(np.float32)], 1)
-    parts = [pose_xy.reshape(T, -1), hand.reshape(T, -1)]
+    parts = [pose_xy.reshape(T, -1), hand[..., :hc].reshape(T, -1)]
 
     if feat == "shoulder_wrist":
         # Hình bàn tay: gốc = cổ tay, chia cho cỡ lòng bàn tay (cổ tay -> gốc ngón giữa, trên x,y)
@@ -101,15 +108,15 @@ def frame_features(lm, ts_ms, max_gap_ms=200, feat="shoulder_wrist"):
         size = np.linalg.norm(rel[:, :, MID_MCP, :2], axis=-1)        # (T,2)
         rel[..., :2] /= np.maximum(size, 1.0)[..., None, None]
         rel *= has_hand[..., None, None]
-        parts.append(rel.reshape(T, -1))
+        parts.append(rel[..., :hc].reshape(T, -1))
     elif feat not in ("raw", "shoulder"):
         raise ValueError(f"feat không hợp lệ: {feat}")
     return np.concatenate(parts + [flags], 1).astype(np.float32)
 
 
-def video_features(lm, ts_ms, n_frames=32, max_gap_ms=200, feat="shoulder_wrist"):
-    """(T,225), (T,) -> (n_frames, FEAT_DIMS[feat]): đầu vào của model."""
-    f = frame_features(lm, ts_ms, max_gap_ms, feat)
+def video_features(lm, ts_ms, n_frames=32, max_gap_ms=200, feat="shoulder_wrist", use_z=True):
+    """(T,225), (T,) -> (n_frames, feat_dim(feat, use_z)): đầu vào của model."""
+    f = frame_features(lm, ts_ms, max_gap_ms, feat, use_z)
     return resample(f, np.asarray(ts_ms, np.float64), n_frames)
 
 

@@ -13,6 +13,7 @@ import numpy as np
 import pandas as pd
 
 from src.core import features as FE
+from src.train.augment import augment
 
 
 def load_shards(dirs, keep_ids=None):
@@ -38,7 +39,8 @@ def load_manifest(dirs):
 
 
 def build_features(dirs, splits_csv="configs/data/splits.csv", subset_txt="", n_frames=32,
-                   pi_sim=False, seed=0, cache="", feat="shoulder_wrist"):
+                   pi_sim=False, seed=0, cache="", feat="shoulder_wrist", use_z=True, aug=False, ids=None):
+    """aug=True: tăng cường dữ liệu (augment.py) trước khi tính đặc trưng; ids: chỉ lấy các video này."""
     if cache and os.path.exists(cache + ".npz"):
         print(f"Dùng cache {cache}.npz")
         return np.load(cache + ".npz")["X"], pd.read_csv(cache + ".csv", dtype={"video_id": str, "signer_id": str})
@@ -49,17 +51,21 @@ def build_features(dirs, splits_csv="configs/data/splits.csv", subset_txt="", n_
         sp = sp[sp.gloss.isin(keep)]
     # Nhãn 0..C-1 theo thứ tự nhãn gốc (label của videos.csv)
     sp["y"] = sp["label"].map({l: i for i, l in enumerate(sorted(sp["label"].unique()))})
+    if ids is not None:
+        sp = sp[sp.video_id.isin(set(ids))]
 
     data = load_shards(dirs, set(sp.video_id))  # dữ liệu thô
     man = load_manifest(dirs)
     sp = sp[sp.video_id.isin(data.keys())].reset_index(drop=True)
     rng = np.random.default_rng(seed)
-    X = np.zeros((len(sp), n_frames, FE.FEAT_DIMS[feat]), np.float32)
+    X = np.zeros((len(sp), n_frames, FE.feat_dim(feat, use_z)), np.float32)
     for i, vid in enumerate(sp.video_id):
         lm, ts = data[vid]
+        if aug:
+            lm, ts = augment(lm, ts, rng)
         if pi_sim:
             lm, ts = FE.simulate_pi(lm, ts, rng)
-        X[i] = FE.video_features(lm, ts, n_frames, feat=feat)
+        X[i] = FE.video_features(lm, ts, n_frames, feat=feat, use_z=use_z)
         if (i + 1) % 1000 == 0:
             print(f"  đặc trưng {i + 1}/{len(sp)}", flush=True)
     for c in ["ratio_ge1_hand", "ratio_2_hands", "n_same_label", "n_frames"]:
