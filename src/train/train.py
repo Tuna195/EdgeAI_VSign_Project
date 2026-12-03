@@ -53,8 +53,9 @@ def main():
     ap.add_argument("--split-col", default="split", choices=["split", "random_split"])
     ap.add_argument("--model", default="gru", choices=["mlp", "gru", "bigru", "conv1d"])
     ap.add_argument("--n-frames", type=int, default=32)
-    ap.add_argument("--pi-sim", default="", choices=["", "train", "eval", "both"],
-                    help="mô phỏng Pi ~5.75 fps cho tập train / val / cả hai (E5)")
+    ap.add_argument("--feat", default="shoulder_wrist", choices=["raw", "shoulder", "shoulder_wrist"])
+    ap.add_argument("--train-fps", default="25", choices=["25", "pi"],
+                    help="train trên 25 fps hay mô phỏng Pi ~5.75 fps. Luôn đánh giá trên CẢ HAI (val 25 và val Pi)")
     ap.add_argument("--min-hand-ratio", type=float, default=0.0,
                     help="bỏ video TRAIN có tỉ lệ frame thấy tay < ngưỡng (val vẫn đánh giá đủ)")
     ap.add_argument("--epochs", type=int, default=150)
@@ -75,14 +76,14 @@ def main():
     os.makedirs(out, exist_ok=True)
 
     # ---- Dữ liệu: đặc trưng 25 fps và (nếu cần) mô phỏng Pi ----
-    tag = f"{os.path.basename(a.subset) or 'all'}_n{a.n_frames}"
-    X25, df = build_features(a.data, a.splits, a.subset, a.n_frames, cache=f"{a.cache_dir}/{tag}_25fps")
-    Xpi = None
-    if a.pi_sim:
-        Xpi, _ = build_features(a.data, a.splits, a.subset, a.n_frames, pi_sim=True, seed=a.seed,
-                                cache=f"{a.cache_dir}/{tag}_pisim{a.seed}")
-    Xtr_all = Xpi if a.pi_sim in ("train", "both") else X25
-    Xev_all = Xpi if a.pi_sim in ("eval", "both") else X25
+    # Mô phỏng Pi dùng seed cố định 0 -> mọi run đánh giá trên CÙNG một val Pi
+    tag = f"{os.path.basename(a.subset) or 'all'}_n{a.n_frames}_{a.feat}"
+    X25, df = build_features(a.data, a.splits, a.subset, a.n_frames, feat=a.feat,
+                             cache=f"{a.cache_dir}/{tag}_25fps")
+    Xpi, _ = build_features(a.data, a.splits, a.subset, a.n_frames, feat=a.feat, pi_sim=True, seed=0,
+                            cache=f"{a.cache_dir}/{tag}_pisim0")
+    Xtr_all = Xpi if a.train_fps == "pi" else X25
+    Xev_all = Xtr_all  # early stopping trên val cùng chế độ với train
 
     tr = (df[a.split_col] == "train").to_numpy().copy()
     va = (df[a.split_col] == "val").to_numpy().copy()
@@ -95,9 +96,13 @@ def main():
     # Chuẩn hoá đặc trưng: mean/std tính trên train, áp dụng cho mọi tập (lưu lại để dùng trên Pi)
     mean = Xtr_all[tr].reshape(-1, Xtr_all.shape[-1]).mean(0)
     std = Xtr_all[tr].reshape(-1, Xtr_all.shape[-1]).std(0) + 1e-6
+    # 4 cột cuối là cờ 0/1: KHÔNG chuẩn hoá (cờ gần như hằng ở train -> std rất nhỏ -> val/Pi bị phóng đại)
+    mean[-4:], std[-4:] = 0.0, 1.0
     Xtr = torch.tensor((Xtr_all[tr] - mean) / std)            # (Ntr, N, F)
     ytr = torch.tensor(df["y"].values[tr], dtype=torch.long)  # (Ntr,)
     Xva = torch.tensor((Xev_all[va] - mean) / std)
+    Xva25 = torch.tensor((X25[va] - mean) / std)
+    Xvapi = torch.tensor((Xpi[va] - mean) / std)
     yva = torch.tensor(df["y"].values[va], dtype=torch.long)
 
     model = models.build(a.model, a.n_frames, Xtr.shape[-1], n_class).to(device)
@@ -145,22 +150,24 @@ def main():
 
     # ---- Đánh giá model tốt nhất trên val ----
     model.load_state_dict(torch.load(f"{out}/best.pt", weights_only=False)["model"])
-    lv = predict(model, Xva, device)
-    m, pred = metrics(lv, yva, n_class)
+    m, pred = metrics(predict(model, Xva25, device), yva, n_class)      # val 25 fps
+    mpi, _ = metrics(predict(model, Xvapi, device), yva, n_class)       # val mô phỏng Pi
     dva = df[va].copy()
-    dva["correct"] = (pred == yva).numpy()
+    dva["correct"] = (pred == yva).numpy()   # theo val 25 fps
     per_signer = dva.groupby("signer_id")["correct"].agg(["mean", "size"]).round(3)
     per_signer.to_csv(f"{out}/per_signer.csv")
     res = dict(run=name, model=a.model, split_col=a.split_col, subset=os.path.basename(a.subset) or "all",
-               n_class=n_class, n_frames=a.n_frames, pi_sim=a.pi_sim or "none", min_hand_ratio=a.min_hand_ratio,
+               n_class=n_class, n_frames=a.n_frames, feat=a.feat, n_feat=int(Xtr.shape[-1]), train_fps=a.train_fps,
+               seed=a.seed, min_hand_ratio=a.min_hand_ratio,
                n_train=int(tr.sum()), n_val=int(va.sum()), params=n_param, best_epoch=best_ep,
                loss0=round(l0, 3), val_top1=round(m["top1"], 4), val_top5=round(m["top5"], 4),
-               val_macro_f1=round(m["macro_f1"], 4), minutes=round((time.time() - t0) / 60, 1))
+               val_macro_f1=round(m["macro_f1"], 4), pi_top1=round(mpi["top1"], 4), pi_top5=round(mpi["top5"], 4),
+               pi_macro_f1=round(mpi["macro_f1"], 4), minutes=round((time.time() - t0) / 60, 1))
     json.dump(res, open(f"{out}/metrics.json", "w"), indent=2)
     summ = os.path.join(a.runs, "summary.csv")
     pd.DataFrame([res]).to_csv(summ, mode="a", header=not os.path.exists(summ), index=False)
     print("\nKẾT QUẢ (val):", json.dumps(res, ensure_ascii=False))
-    print("Accuracy theo người ký (val):\n" + per_signer.to_string())
+    print("Accuracy theo người ký (val 25 fps):\n" + per_signer.to_string())
 
 
 if __name__ == "__main__":

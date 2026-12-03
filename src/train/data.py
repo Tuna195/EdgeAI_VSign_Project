@@ -38,7 +38,7 @@ def load_manifest(dirs):
 
 
 def build_features(dirs, splits_csv="configs/data/splits.csv", subset_txt="", n_frames=32,
-                   pi_sim=False, seed=0, cache=""):
+                   pi_sim=False, seed=0, cache="", feat="shoulder_wrist"):
     if cache and os.path.exists(cache + ".npz"):
         print(f"Dùng cache {cache}.npz")
         return np.load(cache + ".npz")["X"], pd.read_csv(cache + ".csv", dtype={"video_id": str, "signer_id": str})
@@ -50,16 +50,16 @@ def build_features(dirs, splits_csv="configs/data/splits.csv", subset_txt="", n_
     # Nhãn 0..C-1 theo thứ tự nhãn gốc (label của videos.csv)
     sp["y"] = sp["label"].map({l: i for i, l in enumerate(sorted(sp["label"].unique()))})
 
-    data = load_shards(dirs, set(sp.video_id))
+    data = load_shards(dirs, set(sp.video_id))  # dữ liệu thô
     man = load_manifest(dirs)
     sp = sp[sp.video_id.isin(data.keys())].reset_index(drop=True)
     rng = np.random.default_rng(seed)
-    X = np.zeros((len(sp), n_frames, FE.FEAT_DIM), np.float32)
+    X = np.zeros((len(sp), n_frames, FE.FEAT_DIMS[feat]), np.float32)
     for i, vid in enumerate(sp.video_id):
         lm, ts = data[vid]
         if pi_sim:
             lm, ts = FE.simulate_pi(lm, ts, rng)
-        X[i] = FE.video_features(lm, ts, n_frames)
+        X[i] = FE.video_features(lm, ts, n_frames, feat=feat)
         if (i + 1) % 1000 == 0:
             print(f"  đặc trưng {i + 1}/{len(sp)}", flush=True)
     for c in ["ratio_ge1_hand", "ratio_2_hands", "n_same_label", "n_frames"]:
