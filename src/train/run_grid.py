@@ -21,7 +21,7 @@ def summarize(path):
         return
     s = s[s.run.str.startswith("g_")]
     cols = ["val_top1", "val_top5", "val_macro_f1", "pi_top1", "pi_top5", "pi_macro_f1"]
-    keys = ["feat", "use_z", "aug", "model", "train_fps"]
+    keys = ["subset", "feat", "use_z", "aug", "model", "train_fps"]
     g = s.groupby(keys)
     t = g[cols].mean().mul(100).round(1)
     sd = g[["val_top1", "pi_top1"]].std().mul(100).round(1)
@@ -55,7 +55,8 @@ def main():
         jobs = [(f, m, fps, z, ag, sd) for f in a.feats for z in a.zs for ag in a.augs for fps in a.train_fps
                 for m in a.models for sd in a.seeds]
         for i, (f, m, fps, z, ag, sd) in enumerate(jobs, 1):
-            name = f"g_{f}_z{z}_a{ag}_{m}_{fps}_s{sd}"
+            sub = os.path.splitext(os.path.basename(a.subset))[0].replace("subset_", "w") or "w400"
+            name = f"g_{sub}_{f}_z{z}_a{ag}_{m}_{fps}_s{sd}"
             if name in done:
                 continue
             print(f"\n##### [{i}/{len(jobs)}] {name}", flush=True)
