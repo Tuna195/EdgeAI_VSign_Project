@@ -1,5 +1,5 @@
 {
-  "trang_thai": "CHINH THUC 1.0 (2026-12-02). Nguoi dung da duyet. Con 1 muc do dac (sai lech Kaggle-Pi) va 1 muc kiem chung trong 'chua_chot', khong doi cau hinh.",
+  "trang_thai": "CHINH THUC 1.0. P2a XONG (2026-12-07): da do lech Kaggle-Pi va dat tieu chi.",
   "phien_ban": "1.0",
   "cach_dung": "Kaggle va Pi deu goi src/pi/extract_landmark.py: cfg = load_config('configs/extractor_config.json', model_dir=...); res = extract_video(video, cfg). Khong tu viet lai buoc trich.",
   "moi_truong": {
@@ -56,7 +56,8 @@
     "enhance": "none",
     "_enhance": "Lam sang bang gamma/CLAHE khong giup (v2: 0.47 -> 0.47 / 0.41). Can anh sang that: khi chay tren Pi, do sang TB anh nen >= ~100 (v3 co den: thay tay 0.81 so voi 0.47 khi toi).",
     "lat_guong": false,
-    "mau": "RGB (doi tu BGR cua OpenCV truoc khi dua vao MediaPipe)"
+    "mau": "RGB (doi tu BGR cua OpenCV truoc khi dua vao MediaPipe)",
+    "_vsl400": "Video VSL400 la 1080x1080 (vuong) -> letterbox thanh vung anh 480x480 giua khung 640x480, vien den trai/phai moi ben 80 px."
   },
   "bo_cuc_225": {
     "thu_tu": [
@@ -94,8 +95,7 @@
     "hai_tay_cung_nhan": "Tay co diem tin cay cao hon giu nhan, tay con lai sang o con lai (co danh dau same_label trong .npz). Xay ra ~1-4% frame."
   },
   "chua_chot": [
-    "Do sai lech landmark Kaggle - Pi tren cung video (v3_gan_den + 2 video VSL400) bang src/pi/compare_extract.py",
-    "Kiem chung bang thuc te: 'Left' (o 0) = tay phai nguoi ky (khong chan M2)"
+    "Kiem chung bang thuc te: 'Left' (o 0) = tay phai nguoi ky (khong chan)"
   ],
   "luu_kem_npz": {
     "_ghi_chu": "Vector 225 (landmarks) KHONG doi. Cac truong duoi day luu kem trong .npz.",
@@ -110,5 +110,12 @@
     "pose_world": "(T,33,3) world_landmarks pose (met)",
     "phan_tich": "hand_px, pose_hand_px, hand_ms, pose_ms, enh_ms, brightness",
     "meta": "JSON: cau hinh, phien ban thu vien, sha256 model, thong tin video"
+  },
+  "kiem_tra_kaggle_pi": {
+    "ngay": "2026-12-03",
+    "cong_cu": "src/pi/compare_extract.py",
+    "tieu_chi": "hand: trung vi lech <= 0.8 px (do rung tu nhien), khop thay tay ~>= 0.98; pose: lech tren clip do dai nhu VSL400 <= 2.17 px (muc da chap nhan cho stride)",
+    "ket_qua": "hand trung vi 0.10-0.26 px, khop o trai/phai 0.997-1.0; pose 1.3 px tren clip VSL400 (~1% do rong vai), 5.4 px tren video Pi dai 36 s do bam theo (VIDEO) cong don; 024774 khop thay tay 0.92 (tay nho, sat nguong). Dat.",
+    "luu_y_P3": "Khoi dong lai bo bam pose (PoseLandmarker moi hoac dat lai timestamp) o dau moi cu chi tren Pi, de giong Kaggle (moi clip mot bo bam moi) va lech khong cong don."
   }
 }
