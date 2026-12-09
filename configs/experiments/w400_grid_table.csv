@@ -1,0 +1,8 @@
+subset,feat,use_z,aug,model,train_fps,val_top1,val_top5,val_macro_f1,pi_top1,pi_top5,pi_macro_f1,val_top1_sd,pi_top1_sd,n_seed,params,n_feat,best_epoch
+all,shoulder_wrist,False,0,conv1d,25,87.2,98.0,87.7,77.1,94.7,77.5,0.1,0.7,3,348432,206,91.0
+all,shoulder_wrist,False,0,conv1d,pi,85.3,97.6,85.9,83.3,96.9,83.9,0.8,0.7,3,348432,206,96.0
+all,shoulder_wrist,False,0,gru,25,84.2,97.1,84.6,74.5,93.5,75.0,0.8,1.1,3,327696,206,105.0
+all,shoulder_wrist,False,0,gru,pi,82.5,96.8,83.0,78.6,95.4,78.9,0.7,0.7,3,327696,206,107.0
+all,shoulder_wrist,False,0,mlp,25,83.9,97.4,84.4,72.6,92.9,73.0,1.2,1.4,3,3611280,206,89.0
+all,shoulder_wrist,False,4,conv1d,25,90.1,98.7,90.7,81.6,96.5,82.4,0.3,0.4,3,348432,206,107.0
+all,shoulder_wrist,False,4,conv1d,pi,89.1,98.6,89.7,87.1,98.3,87.7,0.3,0.2,3,348432,206,90.0
