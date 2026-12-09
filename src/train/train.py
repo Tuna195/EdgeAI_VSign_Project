@@ -58,6 +58,9 @@ def main():
     ap.add_argument("--aug", type=int, default=0, help="số bản tăng cường thêm cho mỗi video train (0 = không)")
     ap.add_argument("--train-fps", default="25", choices=["25", "pi"],
                     help="train trên 25 fps hay mô phỏng Pi ~5.75 fps. Luôn đánh giá trên CẢ HAI (val 25 và val Pi)")
+    ap.add_argument("--e1", default="", choices=["", "signer", "seen"],
+                    help="E1: đánh giá trên nửa B của val; seen = thêm nửa A của val vào train (configs/data/e1_split.csv)")
+    ap.add_argument("--e1-csv", default="configs/data/e1_split.csv")
     ap.add_argument("--min-hand-ratio", type=float, default=0.0,
                     help="bỏ video TRAIN có tỉ lệ frame thấy tay < ngưỡng (val vẫn đánh giá đủ)")
     ap.add_argument("--epochs", type=int, default=150)
@@ -90,6 +93,13 @@ def main():
 
     tr = (df[a.split_col] == "train").to_numpy().copy()
     va = (df[a.split_col] == "val").to_numpy().copy()
+    if a.e1:
+        e1 = df.video_id.map(pd.read_csv(a.e1_csv, dtype={"video_id": str}, encoding="utf-8-sig")
+                             .set_index("video_id")["e1"]).to_numpy()
+        if a.e1 == "seen":
+            tr |= va & (e1 == "A")
+        va &= (e1 == "B")
+        print(f"E1 ({a.e1}): train {tr.sum()} video, đánh giá trên nửa B: {va.sum()} video")
     n_tr_all = tr.sum()
     if a.min_hand_ratio > 0:
         tr &= (df["ratio_ge1_hand"].fillna(0) >= a.min_hand_ratio).values
@@ -104,7 +114,7 @@ def main():
     Xtr_np, ytr_np = [Xtr_all[tr]], [df["y"].values[tr]]
     for k in range(a.aug):  # bản tăng cường thứ k của các video train (cố định theo k, dùng chung mọi seed)
         Xa, da = build_features(a.data, a.splits, a.subset, a.n_frames, pi_sim=a.train_fps == "pi", seed=1000 + k,
-                                aug=True, ids=df.video_id[tr], cache=f"{a.cache_dir}/{tag}_aug{k}_{a.train_fps}", **kw)
+                                aug=True, ids=df.video_id[tr], cache=f"{a.cache_dir}/{tag}_aug{k}_{a.train_fps}{'_e1' + a.e1 if a.e1 == 'seen' else ''}", **kw)
         Xtr_np.append(Xa)
         ytr_np.append(da["y"].values)
     Xtr = torch.tensor((np.concatenate(Xtr_np) - mean) / std)  # (Ntr*(1+aug), N, F)
@@ -169,7 +179,7 @@ def main():
     per_signer.to_csv(f"{out}/per_signer.csv")
     res = dict(run=name, model=a.model, split_col=a.split_col, subset=os.path.basename(a.subset) or "all",
                n_class=n_class, n_frames=a.n_frames, feat=a.feat, n_feat=int(Xtr.shape[-1]), train_fps=a.train_fps,
-               seed=a.seed, use_z=use_z, aug=a.aug, min_hand_ratio=a.min_hand_ratio,
+               seed=a.seed, e1=a.e1 or "none", use_z=use_z, aug=a.aug, min_hand_ratio=a.min_hand_ratio,
                n_train=int(tr.sum()), n_val=int(va.sum()), params=n_param, best_epoch=best_ep,
                loss0=round(l0, 3), val_top1=round(m["top1"], 4), val_top5=round(m["top5"], 4),
                val_macro_f1=round(m["macro_f1"], 4), pi_top1=round(mpi["top1"], 4), pi_top5=round(mpi["top5"], 4),
