@@ -6,6 +6,7 @@ Output: in ra màn hình (từ khó nhất, cặp hay nhầm, theo người ký)
 Luật chọn từ demo:
     - đúng 100% trên val ở CẢ 25 fps và tốc độ Pi (mọi video của 4 người val)
     - không dính cặp nhầm nào (không bị đoán nhầm thành từ khác, không từ khác bị đoán thành nó)
+    - không thuộc nhóm từ cùng cách ký (configs/data/sign_groups.csv, nếu có)
     - xếp theo độ tin cậy trung bình (Pi) giảm dần
 Chạy: python -m src.train.analyze_errors --pred predictions_val.csv
 """
@@ -21,6 +22,8 @@ def main():
     ap.add_argument("--videos", default="configs/data/videos.csv")
     ap.add_argument("--out", default="configs/model/conv1d_pi/demo_words.csv")
     ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("--groups", default="configs/data/sign_groups.csv",
+                    help="nhóm từ cùng cách ký (gloss, group); có thì tính thêm top-1 theo nhóm và loại khỏi danh sách demo")
     a = ap.parse_args()
     r = pd.read_csv(a.pred, dtype={"video_id": str, "signer_id": str}, encoding="utf-8-sig")
 
@@ -28,6 +31,15 @@ def main():
                                conf=("conf", "mean"), conf_pi=("conf_pi", "mean"))
     print(f"{len(r)} video, {len(w)} từ | top-1 {r.top1.mean():.4f} | Pi {r.pi_top1.mean():.4f}")
     print(f"Số từ đúng 100% (25 fps): {(w.acc == 1).sum()} | (Pi): {(w.acc_pi == 1).sum()} | cả hai: {((w.acc == 1) & (w.acc_pi == 1)).sum()}")
+    import os
+    grp = {}
+    if a.groups and os.path.exists(a.groups):
+        gdf = pd.read_csv(a.groups, encoding="utf-8-sig")
+        grp = dict(zip(gdf.gloss, gdf.group))
+        gid = lambda x: grp.get(x, x)  # từ không thuộc nhóm nào = nhóm riêng của nó
+        g25 = (r.gloss.map(gid) == r.pred.map(gid)).mean()
+        gpi = (r.gloss.map(gid) == r.pred_pi.map(gid)).mean()
+        print(f"Top-1 THEO NHÓM ({gdf.group.nunique()} nhóm, {len(gdf)} từ): 25 fps {g25:.4f} | Pi {gpi:.4f}")
     print("\n15 từ khó nhất (theo Pi):")
     print(w.sort_values(["acc_pi", "acc"]).head(15).round(3).to_string())
 
@@ -43,7 +55,8 @@ def main():
 
     # Từ dễ demo
     confused = set(err.gloss) | set(err.pred)
-    cand = w[(w.acc == 1) & (w.acc_pi == 1) & ~w.index.isin(confused)].sort_values("conf_pi", ascending=False)
+    cand = w[(w.acc == 1) & (w.acc_pi == 1) & ~w.index.isin(confused) & ~w.index.isin(list(grp))]
+    cand = cand.sort_values("conf_pi", ascending=False)
     sp = pd.read_csv(a.splits, dtype={"video_id": str, "signer_id": str}, encoding="utf-8-sig")
     vd = pd.read_csv(a.videos, dtype={"video_id": str}, encoding="utf-8-sig").set_index("video_id")["path"]
     tr = sp[sp.split == "train"]
