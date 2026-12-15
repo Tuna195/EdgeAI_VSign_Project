@@ -119,7 +119,9 @@ def open_source(a):
         from src.pi.camera import RpicamSource
         cam = RpicamSource(a.cam_w, a.cam_h, a.cam_fps)
         return LiveSource(cam.read, cam.close)
-    cap = cv2.VideoCapture(a.cam)
+    # Windows: DirectShow mở webcam nhanh hơn MSMF mặc định (MSMF có thể mất 10-30 s)
+    api = cv2.CAP_DSHOW if (os.name == "nt" and not a.msmf) else cv2.CAP_ANY
+    cap = cv2.VideoCapture(a.cam, api)
     if not cap.isOpened():
         raise SystemExit(f"Không mở được webcam {a.cam}")
     cap.set(cv2.CAP_PROP_FRAME_WIDTH, a.cam_w)
@@ -392,7 +394,7 @@ LOG_COLS = ["thoi_diem", "nguon", "che_do", "ly_do", "dai_ms", "so_frame", "fps_
 
 def log_row(path, row):
     new = not os.path.exists(path)
-    with open(path, "a", newline="", encoding="utf-8") as f:
+    with open(path, "a", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, LOG_COLS)
         if new:
             w.writeheader()
@@ -410,6 +412,7 @@ def main():
     ap.add_argument("--source", choices=["webcam", "rpicam", "file"], default="webcam")
     ap.add_argument("--video", default="", help="cho --source file")
     ap.add_argument("--cam", type=int, default=0, help="chỉ số webcam")
+    ap.add_argument("--msmf", action="store_true", help="Windows: dùng MSMF thay cho DirectShow")
     ap.add_argument("--cam-w", type=int, default=640)
     ap.add_argument("--cam-h", type=int, default=480)
     ap.add_argument("--cam-fps", type=int, default=30)
