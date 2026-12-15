@@ -332,8 +332,12 @@ class Painter:
         return cv2.cvtColor(np.asarray(pil), cv2.COLOR_RGB2BGR)
 
 
+# Ô 0 (nhãn 'Left') = tay TRÁI thật của người ký (đã kiểm chứng 2026-12-15) -> cam; ô 1 = tay PHẢI -> xanh dương
+HAND_COLORS = ((0, (0, 200, 255)), (1, (255, 120, 0)))
+
+
 def draw_skeleton(img, vec):
-    for s, col in ((0, (0, 200, 255)), (1, (255, 120, 0))):
+    for s, col in HAND_COLORS:
         h = vec[s * 63:(s + 1) * 63].reshape(21, 3)
         if not h.any():
             continue
@@ -381,6 +385,7 @@ def render(img, vec, seg, line, hud, painter, scale):
         for i, (w, p) in enumerate(res["top"][:3]):
             col = (255, 255, 255) if sure else (170, 170, 170)
             T.append((14, y0 + 40 + i * 24, f"{i + 1}. {w}  {p * 100:.0f}%", 22, col))
+    T.append((W - 230, 44, "cam = tay trái | xanh = tay phải", 16, (255, 255, 255)))
     hint = "m: chế độ | Space: ghi | w/s hoặc mũi tên: dời vạch | r: đặt lại vạch | q: thoát"
     T.append((10, view.shape[0] - 24, hint, 16, (220, 220, 220)))
     return painter.text(view, T)
