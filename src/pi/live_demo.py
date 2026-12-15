@@ -385,7 +385,8 @@ def render(img, vec, seg, line, hud, painter, scale):
         for i, (w, p) in enumerate(res["top"][:3]):
             col = (255, 255, 255) if sure else (170, 170, 170)
             T.append((14, y0 + 40 + i * 24, f"{i + 1}. {w}  {p * 100:.0f}%", 22, col))
-    T.append((W - 230, 44, "cam = tay trái | xanh = tay phải", 16, (255, 255, 255)))
+    legend = "cam = tay trái | xanh = tay phải"
+    T.append((W - 10 - int(painter.fonts[16].getlength(legend)), 44, legend, 16, (255, 255, 255)))
     hint = "m: chế độ | Space: ghi | w/s hoặc mũi tên: dời vạch | r: đặt lại vạch | q: thoát"
     T.append((10, view.shape[0] - 24, hint, 16, (220, 220, 220)))
     return painter.text(view, T)
