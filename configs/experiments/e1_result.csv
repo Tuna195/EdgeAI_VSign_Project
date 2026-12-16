@@ -1,0 +1,3 @@
+e1,n_train,n_val,val_top1_mean,val_top1_sd,val_top5_mean,val_macro_f1_mean,pi_top1_mean,pi_top1_sd,pi_top5_mean,pi_macro_f1_mean,n_seed,config
+signer,17804,1851,0.8835,0.0111,0.9854,0.8873,0.8686,0.0091,0.9822,0.8732,3,conv1d shoulder_wrist z0 aug4 train_pi; eval = nửa B val (configs/data/e1_split.csv)
+seen,19526,1851,0.9138,0.0100,0.9905,0.9183,0.9067,0.0036,0.9890,0.9118,3,conv1d shoulder_wrist z0 aug4 train_pi; train + nửa A val; eval = nửa B val

@@ -21,6 +21,7 @@ def main():
     ap.add_argument("--data", nargs="+", required=True)
     ap.add_argument("--splits", default="configs/data/splits.csv")
     ap.add_argument("--split", default="val", help="val (mặc định). test: CHỈ chạy 1 lần khi đã chốt cấu hình")
+    ap.add_argument("--pred-out", default="", help="lưu dự đoán từng video (csv) để phân tích lỗi")
     a = ap.parse_args()
 
     clf = SignClassifier(a.export)
@@ -41,9 +42,15 @@ def main():
         p25 = clf.predict_proba(lm, ts)
         t_ms.append((time.perf_counter() - t0) * 1e3)
         ppi = clf.predict_proba(lpi, tpi)
-        rows.append(dict(signer_id=s, top1=p25.argmax() == y, top5=y in np.argsort(-p25)[:5],
-                         pi_top1=ppi.argmax() == y, pi_top5=y in np.argsort(-ppi)[:5], conf=p25.max()))
+        rows.append(dict(video_id=vid, signer_id=s, gloss=g,
+                         pred=clf.labels[p25.argmax()], pred_pi=clf.labels[ppi.argmax()],
+                         top1=p25.argmax() == y, top5=y in np.argsort(-p25)[:5],
+                         pi_top1=ppi.argmax() == y, pi_top5=y in np.argsort(-ppi)[:5],
+                         conf=round(float(p25.max()), 4), conf_pi=round(float(ppi.max()), 4)))
     r = pd.DataFrame(rows)
+    if a.pred_out:
+        r.to_csv(a.pred_out, index=False, encoding="utf-8-sig")
+        print(f"Đã lưu dự đoán từng video -> {a.pred_out}")
     print(f"{a.split}: {len(r)} video | 25 fps top-1 {r.top1.mean():.4f} top-5 {r.top5.mean():.4f} | "
           f"Pi top-1 {r.pi_top1.mean():.4f} top-5 {r.pi_top5.mean():.4f} | predict TB {np.mean(t_ms):.1f} ms/video")
     print("Theo người ký:\n" + r.groupby("signer_id")[["top1", "pi_top1"]].mean().round(3).to_string())
