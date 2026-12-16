@@ -91,12 +91,10 @@
     ],
     "toa_do": "x, y, z chuan hoa theo anh 640x480 SAU letterbox (hand_landmarks / pose_landmarks, KHONG dung world_landmarks). Khuyen nghi features.py chuan hoa theo co the (tam/do rong vai) de khong phu thuoc khung hinh.",
     "khong_thay": "dien 0 cho ca khoi",
-    "nhan_trai_phai": "Giu nguyen category_name ('Left'/'Right') MediaPipe tra ve tren anh KHONG lat guong. LUU Y KHI PHAN TICH: MediaPipe gia dinh anh selfie da lat guong, nen tren anh khong lat nhan 'Left' (o 0) thuc ra la TAY PHAI cua nguoi ky, 'Right' (o 1) la TAY TRAI. Khong doi nhan vi Kaggle va Pi nhat quan.",
+    "nhan_trai_phai": "Giu nguyen category_name ('Left'/'Right') MediaPipe tra ve tren anh KHONG lat guong. DA KIEM CHUNG 2026-12-15 (live_demo, webcam laptop, anh khong lat: tay trai hien ben trai man hinh khi da lat de hien thi): nhan 'Left' (o 0) = TAY TRAI THAT cua nguoi ky, 'Right' (o 1) = TAY PHAI. Ghi chu cu ('Left' = tay phai) la sai. Chi la cach doc nhan, vector 225 va model KHONG doi vi Kaggle va Pi nhat quan.",
     "hai_tay_cung_nhan": "Tay co diem tin cay cao hon giu nhan, tay con lai sang o con lai (co danh dau same_label trong .npz). Xay ra ~1-4% frame."
   },
-  "chua_chot": [
-    "Kiem chung bang thuc te: 'Left' (o 0) = tay phai nguoi ky (khong chan)"
-  ],
+  "chua_chot": [],
   "luu_kem_npz": {
     "_ghi_chu": "Vector 225 (landmarks) KHONG doi. Cac truong duoi day luu kem trong .npz.",
     "frame_idx": "(T,) chi so frame goc",
