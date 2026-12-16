@@ -25,7 +25,8 @@ Quyết định đã chọn:
     giây, giống clip Kaggle (mỗi clip một bộ bám mới), sai lệch không cộng dồn.
   - Cổ tay lấy từ hand landmark (điểm 0) và cổ tay pose (15, 16, visibility > 0.5).
   - Ngưỡng tin cậy 0.5: dưới ngưỡng hiện "Không chắc" (top-3 màu xám).
-  - Laptop: 1 tiến trình, chạy tuần tự. Camera đọc ở luồng riêng, luôn lấy frame MỚI NHẤT (bỏ frame cũ)
+  - Laptop: 1 tiến trình, chạy tuần tự. Pi (--source rpicam): mặc định SONG SONG theo cấu hình đã chốt
+    (2 tiến trình hand IMAGE + 1 pose VIDEO mỗi 2 frame, xem live_parallel.py), kết quả xếp theo timestamp. Camera đọc ở luồng riêng, luôn lấy frame MỚI NHẤT (bỏ frame cũ)
     để không trễ dồn khi xử lý chậm hơn camera.
 
 --web: không mở cửa sổ OpenCV mà phát hình MJPEG lên trang web (dùng khi SSH vào Pi, không có màn hình).
@@ -47,7 +48,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import cv2
 import numpy as np
 
-from src.pi.extract_landmark import IN_H, IN_W, Extractor, fit_frame, load_config, vision, BaseOptions
+from src.pi.extract_landmark import IN_H, IN_W, fit_frame, load_config
+from src.pi.live_parallel import ParallelPipe, SerialPipe
 
 # ---------------------------------------------------------------- nguồn ảnh
 
@@ -139,19 +141,6 @@ def open_source(a):
 # ---------------------------------------------------------------- landmark -> cổ tay, vai
 
 L_SH, R_SH, L_WR, R_WR = 11, 12, 15, 16
-
-
-def reset_pose(ext):
-    """Tạo PoseLandmarker mới (MediaPipe không cho đặt lại timestamp của bộ bám VIDEO)."""
-    cfg, tp = ext.cfg, ext.cfg["pose_thresholds"]
-    ext.pose.close()
-    ext.pose = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
-        base_options=BaseOptions(model_asset_path=cfg["pose_model"]),
-        running_mode=vision.RunningMode[cfg["pose_mode"]], num_poses=1,
-        min_pose_detection_confidence=tp["detection"],
-        min_pose_presence_confidence=tp["presence"],
-        min_tracking_confidence=tp["tracking"],
-        output_segmentation_masks=False))
 
 
 def body_info(r, vis_th=0.5):
@@ -563,11 +552,16 @@ def main():
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--no-pose-reset", action="store_true", help="tắt đặt lại bộ bám pose (để so sánh)")
     ap.add_argument("--log-dir", default="runs/live")
+    ap.add_argument("--hand-workers", type=int, default=-1,
+                    help="số tiến trình hand; 0 = tuần tự; -1 = tự chọn (rpicam: 2, còn lại: 0)")
+    ap.add_argument("--pose-every", type=int, default=2, help="song song: chạy pose mỗi k frame")
+    ap.add_argument("--no-monitor", action="store_true", help="không đo nhiệt độ / xung / %%CPU")
     a = ap.parse_args()
 
     from src.core.infer import SignClassifier
     cfg = load_config(a.config, model_dir=a.model_dir)
-    ext = Extractor(cfg)
+    nw = a.hand_workers if a.hand_workers >= 0 else (2 if a.source == "rpicam" else 0)
+    pipe = ParallelPipe(cfg, nw, a.pose_every) if nw > 0 else SerialPipe(cfg)
     clf = SignClassifier(a.export)
     print(f"Model: {clf.cfg.get('name')} | {len(clf.labels)} từ | chế độ {a.mode}")
     os.makedirs(os.path.join(a.log_dir, "seg"), exist_ok=True)
@@ -587,7 +581,7 @@ def main():
 
     def handle(done):
         if not a.no_pose_reset:
-            reset_pose(ext)
+            pipe.reset_pose()
         if done["lm"] is None:
             print(f"[bỏ] đoạn quá ngắn: {done['dur_ms']:.0f} ms, {done['n']} frame")
         else:
@@ -613,72 +607,158 @@ def main():
                 row[f"top{i}"], row[f"p{i}"] = w, round(p, 4)
             log_row(log_path, row)
             msg = ", ".join(f"{w} {p:.2f}" for w, p in top)
+            stat["predict_ms"].append(pred_ms)
+            if lag == lag:
+                stat["lag_ms"].append(lag)
             print(f"[{done['reason']}] {done['dur_ms']:.0f} ms, {done['n']} frame -> "
                   f"{'' if sure else '(không chắc) '}{msg} | predict {pred_ms:.1f} ms"
                   + ("" if lag != lag else f" | trễ {lag:.0f} ms"))
 
     win = "VSign live"
+    stat = {"ts": [], "predict_ms": [], "lag_ms": [], "wall": []}
+    mon = None
+    if a.source == "rpicam" and not a.no_monitor:
+        try:
+            from src.pi.benchmark import SystemMonitor
+            mon = SystemMonitor()
+            mon.start()
+        except Exception as e:                         # thiếu psutil...: chạy tiếp, không đo
+            print(f"(không đo nhiệt độ/CPU: {e})")
+
+    def on_frame(img, bright_, ts_ms, r):
+        """Xử lý 1 frame đã có landmark (theo đúng thứ tự). Trả False nếu người dùng thoát."""
+        nonlocal bright, last_wall
+        bright = bright_
+        ys, sh = body_info(r)
+        line.update(sh)
+        done = seg.step(ts_ms, r["vec"], ys, line.y)
+
+        now = time.monotonic() * 1000.0
+        if last_wall is not None:
+            inst = 1000.0 / max(now - last_wall, 1e-3)
+            hud["fps"] = inst if hud["fps"] == 0 else 0.9 * hud["fps"] + 0.1 * inst
+        last_wall = now
+        hud.update(bright=bright, ts=ts_ms)
+        stat["ts"].append(ts_ms)
+        stat["wall"].append(now)
+
+        if done is not None:
+            handle(done)
+
+        keys = []
+        if web is not None:
+            web.show(render(img, r["vec"], seg, line, hud, painter, a.scale))
+            keys = web.pop_keys()
+        elif not a.no_window:
+            cv2.imshow(win, render(img, r["vec"], seg, line, hud, painter, a.scale))
+            keys = [cv_key_name(cv2.waitKeyEx(1))]
+        if "q" in keys:
+            return False
+        for k in keys:
+            if k == "up":
+                line.offset -= 10
+            elif k == "down":
+                line.offset += 10
+            elif k == "r":
+                line.offset = 0.0
+            elif k == "space":
+                seg.press_space()
+            elif k == "m":
+                seg.toggle_mode()
+                print(f"Chế độ: {seg.mode}")
+        return True
+
+    pending = {}                                       # i -> (ảnh, độ sáng, ts) của frame đang xử lý
+    i_next, eof, running = 0, False, True
     try:
-        while True:
-            item = src.read()
-            if item is None:
+        while running:
+            while not eof and pipe.inflight < pipe.max_inflight:
+                item = src.read()
+                if item is None:
+                    eof = True
+                    break
+                frame, ts = item
+                if i_next == 0:
+                    t0 = ts
+                ts_ms = int(round(ts - t0))
+                if ts_ms <= last_ts:                   # pose VIDEO cần timestamp tăng ngặt
+                    ts_ms = last_ts + 1
+                last_ts = ts_ms
+                img = fit_frame(frame, cfg["fit"])
+                pending[i_next] = (img, float(cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY).mean()), ts_ms)
+                pipe.submit(i_next, img, ts_ms)
+                i_next += 1
+            if pipe.inflight == 0:
                 break
-            frame, ts = item
-            if last_wall is None:
-                t0 = ts
-            ts_ms = int(round(ts - t0))
-            if ts_ms <= last_ts:                       # pose VIDEO cần timestamp tăng ngặt
-                ts_ms = last_ts + 1
-            last_ts = ts_ms
-
-            img = fit_frame(frame, cfg["fit"])
-            bright = float(cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY).mean())
-            r = ext.process(img, ts_ms)
-            ys, sh = body_info(r)
-            line.update(sh)
-            done = seg.step(ts_ms, r["vec"], ys, line.y)
-
-            now = time.monotonic() * 1000.0
-            if last_wall is not None:
-                inst = 1000.0 / max(now - last_wall, 1e-3)
-                hud["fps"] = inst if hud["fps"] == 0 else 0.9 * hud["fps"] + 0.1 * inst
-            last_wall = now
-            hud.update(bright=bright, ts=ts_ms)
-
-            if done is not None:
-                handle(done)
-
-            keys = []
-            if web is not None:
-                web.show(render(img, r["vec"], seg, line, hud, painter, a.scale))
-                keys = web.pop_keys()
-            elif not a.no_window:
-                cv2.imshow(win, render(img, r["vec"], seg, line, hud, painter, a.scale))
-                keys = [cv_key_name(cv2.waitKeyEx(1))]
-            if "q" in keys:
-                break
-            for k in keys:
-                if k == "up":
-                    line.offset -= 10
-                elif k == "down":
-                    line.offset += 10
-                elif k == "r":
-                    line.offset = 0.0
-                elif k == "space":
-                    seg.press_space()
-                elif k == "m":
-                    seg.toggle_mode()
-                    print(f"Chế độ: {seg.mode}")
+            for j, r in pipe.collect():
+                img, br, ts_ms = pending.pop(j)
+                if not on_frame(img, br, ts_ms, r):
+                    running = False
+                    break
         if seg.state == SIGN:                          # hết nguồn khi đang ký: vẫn dự đoán phần đã có
             handle(seg.finish(last_ts, "het_nguon"))
+    except KeyboardInterrupt:
+        print("Dừng (Ctrl+C).")
     finally:
+        if mon is not None:
+            mon.stop()
         src.close()
-        ext.close()
+        pipe.close()
         if web is not None:
             web.close()
         elif not a.no_window:
             cv2.destroyAllWindows()
-        print(f"Frame camera bị bỏ (xử lý không kịp): {src.dropped} | log: {log_path}")
+        print(f"Frame camera bị bỏ (xử lý không kịp, bình thường khi chạy trực tiếp): {src.dropped}")
+        summarize(a, stat, mon, nw, log_path)
+
+
+def summarize(a, stat, mon, nw, log_path):
+    """In và lưu số đo P3.3: fps thực, khoảng cách frame p50/p95, predict, độ trễ, nhiệt độ, xung, CPU."""
+    import json
+
+    def stats(x):
+        x = np.asarray(x, float)
+        if len(x) == 0:
+            return None
+        return {"n": int(len(x)), "mean": round(float(x.mean()), 1), "p50": round(float(np.percentile(x, 50)), 1),
+                "p95": round(float(np.percentile(x, 95)), 1), "max": round(float(x.max()), 1)}
+    ts = np.array(stat["ts"], float)
+    if len(ts) < 3:
+        return
+    gaps = np.diff(ts)
+    out = {"time": datetime.now().isoformat(timespec="seconds"), "source": a.source,
+           "hand_workers": nw, "pose_every": a.pose_every if nw else 1, "frames": int(len(ts)),
+           "fps_real": round((len(ts) - 1) / ((stat["wall"][-1] - stat["wall"][0]) / 1000), 2),
+           "frame_gap_ms": stats(gaps), "predict_ms": stats(stat["predict_ms"]),
+           "lag_ms": stats(stat["lag_ms"])}
+    if mon is not None and mon.rows:
+        from src.pi.benchmark import decode_throttled
+        rows = mon.rows
+        thr = 0
+        for r in rows:
+            if r["throttled"] != "na":
+                thr |= int(r["throttled"], 16)
+        cores = [k for k in rows[0] if k.startswith("core")]
+        out.update({"temp_c": stats([r["temp_c"] for r in rows]),
+                    "arm_mhz": stats([r["arm_mhz"] for r in rows]),
+                    "arm_mhz_min": min(r["arm_mhz"] for r in rows),
+                    "cpu_pct_all_cores": round(float(np.mean([[r[c] for c in cores] for r in rows])), 1),
+                    "throttled_or": hex(thr), "throttled_meaning": decode_throttled(thr)})
+    path = os.path.join(a.log_dir, f"summary_{datetime.now():%Y%m%d_%H%M%S}.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    print("=" * 60)
+    print(f"{out['frames']} frame | fps thực {out['fps_real']} | "
+          f"khoảng cách frame p50 {out['frame_gap_ms']['p50']} / p95 {out['frame_gap_ms']['p95']} ms")
+    for k, lab in (("predict_ms", "predict"), ("lag_ms", "trễ hạ tay -> chữ")):
+        if out[k]:
+            print(f"{lab}: TB {out[k]['mean']} | p50 {out[k]['p50']} | p95 {out[k]['p95']} ms ({out[k]['n']} lần)")
+    if "temp_c" in out:
+        print(f"nhiệt độ max {out['temp_c']['max']} °C | xung p50 {out['arm_mhz']['p50']:.0f}, "
+              f"min {out['arm_mhz_min']:.0f} MHz"
+              f" | CPU TB {out['cpu_pct_all_cores']}% | get_throttled {out['throttled_or']}: "
+              f"{', '.join(out['throttled_meaning'])}")
+    print(f"Log: {log_path} | số đo: {path}")
 
 
 if __name__ == "__main__":
