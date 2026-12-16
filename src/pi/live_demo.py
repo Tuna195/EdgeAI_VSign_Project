@@ -164,8 +164,11 @@ def body_info(r, vis_th=0.5):
     pose = v[126:].reshape(33, 3)
     vis = r["pose_vis"]
     for k in (L_WR, R_WR):                             # cổ tay từ pose
-        if vis[k] > vis_th:
-            ys.append(pose[k, 1] * IN_H)
+        x, y = pose[k, 0], pose[k, 1]
+        # bỏ cổ tay pose nằm NGOÀI ảnh: pose đoán vị trí ngoài khung (vd tay khuất mép trái/phải)
+        # vẫn có thể có visibility > 0.5 -> từng làm bắt đầu đoạn ký nhầm khi tay đang nghỉ
+        if vis[k] > vis_th and 0.0 <= x <= 1.0 and 0.0 <= y <= 1.0:
+            ys.append(y * IN_H)
     sh = None
     if vis[L_SH] > vis_th and vis[R_SH] > vis_th:
         a, b = pose[L_SH, :2] * (IN_W, IN_H), pose[R_SH, :2] * (IN_W, IN_H)
