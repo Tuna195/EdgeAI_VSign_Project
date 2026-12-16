@@ -2,7 +2,7 @@
 
 Chạy (từ thư mục gốc repo, trong venv Python 3.12):
     python -m src.pi.live_demo                          # webcam laptop (mặc định)
-    python -m src.pi.live_demo --source rpicam          # camera Pi
+    python -m src.pi.live_demo --source rpicam --web --scale 1   # camera Pi qua SSH: xem ở http://<IP Pi>:8000
     python -m src.pi.live_demo --source file --video data/videos/000000.mp4 --no-window
 
 Cần: configs/extractor_config.json (1.0) + data/models/*.task, và export/conv1d_pi/ (model.onnx,
@@ -28,6 +28,8 @@ Quyết định đã chọn:
   - Laptop: 1 tiến trình, chạy tuần tự. Camera đọc ở luồng riêng, luôn lấy frame MỚI NHẤT (bỏ frame cũ)
     để không trễ dồn khi xử lý chậm hơn camera.
 
+--web: không mở cửa sổ OpenCV mà phát hình MJPEG lên trang web (dùng khi SSH vào Pi, không có màn hình).
+      Trên trang có nút và nhận phím của trình duyệt (Space, m, w/s, mũi tên, r).
 Phím: m đổi chế độ | Space ghi (chế độ SPACE) | mũi tên lên/xuống hoặc w/s dời vạch | r đặt lại vạch | q/Esc thoát
 
 Ghi log: runs/live/live_log.csv (mỗi lần nhận diện 1 dòng) + runs/live/seg/<thời điểm>.npz (landmark đoạn ký).
@@ -35,10 +37,12 @@ Ghi log: runs/live/live_log.csv (mỗi lần nhận diện 1 dòng) + runs/live/
 import argparse
 import csv
 import os
+import socket
 import threading
 import time
 from collections import deque
 from datetime import datetime
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import cv2
 import numpy as np
@@ -413,6 +417,119 @@ KEYS_UP = {2490368, 65362, 63232, ord("w")}
 KEYS_DOWN = {2621440, 65364, 63233, ord("s")}
 
 
+def cv_key_name(key):
+    """Mã phím OpenCV -> tên lệnh ('up', 'down', 'space', 'm', 'r', 'q') hoặc None."""
+    if key == -1:
+        return None
+    if key in KEYS_UP:
+        return "up"
+    if key in KEYS_DOWN:
+        return "down"
+    ch = key & 0xFF
+    return {ord(" "): "space", ord("m"): "m", ord("r"): "r", ord("q"): "q", 27: "q"}.get(ch)
+
+
+PAGE = """<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>VSign live</title>
+<style>body{margin:0;background:#111;color:#eee;font-family:sans-serif;text-align:center}
+img{max-width:98vw;max-height:82vh;margin-top:6px;border:2px solid #444}
+button{font-size:20px;padding:10px 18px;margin:8px 4px;border:0;border-radius:8px;background:#2a7;color:#fff}
+#msg{color:#aaa;font-size:15px}</style></head><body>
+<img src="/stream"><br>
+<button onclick="k('space')">Space: ghi</button><button onclick="k('m')">m: đổi chế độ</button>
+<button onclick="k('up')">Vạch lên</button><button onclick="k('down')">Vạch xuống</button>
+<button onclick="k('r')">Đặt lại vạch</button>
+<div id="msg">Phím trên bàn phím cũng dùng được: Space, m, w/s hoặc mũi tên, r</div>
+<script>
+function k(n){fetch('/key?k='+n,{method:'POST'});}
+const M={' ':'space','m':'m','r':'r','w':'up','s':'down','ArrowUp':'up','ArrowDown':'down'};
+document.addEventListener('keydown',e=>{const n=M[e.key];if(n){e.preventDefault();k(n);}});
+</script></body></html>"""
+
+
+class WebView:
+    """Phát ảnh đã vẽ qua MJPEG (http://<IP>:port) và nhận lệnh phím từ trình duyệt."""
+
+    def __init__(self, port):
+        self.cv = threading.Condition()
+        self.jpg, self.seq = None, 0
+        self.keys = deque()
+        view = self
+
+        class H(BaseHTTPRequestHandler):
+            def log_message(self, *args):
+                pass
+
+            def do_GET(self):
+                if self.path == "/":
+                    body = PAGE.encode("utf-8")
+                    self.send_response(200)
+                    self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Content-Length", str(len(body)))
+                    self.end_headers()
+                    self.wfile.write(body)
+                elif self.path == "/stream":
+                    self.send_response(200)
+                    self.send_header("Content-Type", "multipart/x-mixed-replace; boundary=frame")
+                    self.send_header("Cache-Control", "no-store")
+                    self.end_headers()
+                    last = -1
+                    try:
+                        while True:
+                            with view.cv:
+                                view.cv.wait_for(lambda: view.seq != last, timeout=2.0)
+                                jpg, last = view.jpg, view.seq
+                            if jpg is None:
+                                continue
+                            self.wfile.write(b"--frame\r\nContent-Type: image/jpeg\r\n")
+                            self.wfile.write(f"Content-Length: {len(jpg)}\r\n\r\n".encode())
+                            self.wfile.write(jpg + b"\r\n")
+                    except (BrokenPipeError, ConnectionResetError):
+                        pass
+                else:
+                    self.send_error(404)
+
+            def do_POST(self):
+                if self.path.startswith("/key?k="):
+                    view.keys.append(self.path.split("=", 1)[1])
+                    self.send_response(204)
+                    self.end_headers()
+                else:
+                    self.send_error(404)
+
+        self.srv = ThreadingHTTPServer(("0.0.0.0", port), H)
+        self.srv.daemon_threads = True
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        print(f"Mở trình duyệt: http://{local_ip()}:{port}")
+
+    def show(self, img):
+        ok, buf = cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 75])
+        if ok:
+            with self.cv:
+                self.jpg, self.seq = buf.tobytes(), self.seq + 1
+                self.cv.notify_all()
+
+    def pop_keys(self):
+        out = []
+        while self.keys:
+            out.append(self.keys.popleft())
+        return out
+
+    def close(self):
+        self.srv.shutdown()
+
+
+def local_ip():
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        s.connect(("10.255.255.255", 1))           # không gửi gói tin nào, chỉ để biết IP LAN
+        return s.getsockname()[0]
+    except OSError:
+        return "127.0.0.1"
+    finally:
+        s.close()
+
+
 def main():
     ap = argparse.ArgumentParser(description="Demo nhận diện ký hiệu trực tiếp (laptop / Pi)")
     ap.add_argument("--source", choices=["webcam", "rpicam", "file"], default="webcam")
@@ -439,6 +556,8 @@ def main():
     ap.add_argument("--conf", type=float, default=0.5, help="ngưỡng tin cậy")
     ap.add_argument("--scale", type=float, default=1.5, help="phóng to cửa sổ hiển thị")
     ap.add_argument("--no-window", action="store_true", help="không mở cửa sổ (chỉ in kết quả)")
+    ap.add_argument("--web", action="store_true", help="xem qua trình duyệt (MJPEG) thay cho cửa sổ OpenCV")
+    ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--no-pose-reset", action="store_true", help="tắt đặt lại bộ bám pose (để so sánh)")
     ap.add_argument("--log-dir", default="runs/live")
     a = ap.parse_args()
@@ -454,7 +573,10 @@ def main():
     src = open_source(a)
     seg = Segmenter(a)
     line = Line(a.line_k)
-    painter = None if a.no_window else Painter()
+    if a.web:
+        a.no_window = True
+    painter = Painter() if (a.web or not a.no_window) else None
+    web = WebView(a.port) if a.web else None
     hud = {"fps": 0.0, "bright": 0.0, "ts": 0.0, "result": None, "conf": a.conf}
     t0 = 0.0
     last_ts, last_wall = -1, None
@@ -523,32 +645,35 @@ def main():
             if done is not None:
                 handle(done)
 
-            if not a.no_window:
-                view = render(img, r["vec"], seg, line, hud, painter, a.scale)
-                cv2.imshow(win, view)
-                key = cv2.waitKeyEx(1)
-                if key != -1:
-                    if key in KEYS_UP:
-                        line.offset -= 10
-                    elif key in KEYS_DOWN:
-                        line.offset += 10
-                    else:
-                        ch = key & 0xFF
-                        if ch in (ord("q"), 27):
-                            break
-                        if ch == ord(" "):
-                            seg.press_space()
-                        elif ch == ord("m"):
-                            seg.toggle_mode()
-                            print(f"Chế độ: {seg.mode}")
-                        elif ch == ord("r"):
-                            line.offset = 0.0
+            keys = []
+            if web is not None:
+                web.show(render(img, r["vec"], seg, line, hud, painter, a.scale))
+                keys = web.pop_keys()
+            elif not a.no_window:
+                cv2.imshow(win, render(img, r["vec"], seg, line, hud, painter, a.scale))
+                keys = [cv_key_name(cv2.waitKeyEx(1))]
+            if "q" in keys:
+                break
+            for k in keys:
+                if k == "up":
+                    line.offset -= 10
+                elif k == "down":
+                    line.offset += 10
+                elif k == "r":
+                    line.offset = 0.0
+                elif k == "space":
+                    seg.press_space()
+                elif k == "m":
+                    seg.toggle_mode()
+                    print(f"Chế độ: {seg.mode}")
         if seg.state == SIGN:                          # hết nguồn khi đang ký: vẫn dự đoán phần đã có
             handle(seg.finish(last_ts, "het_nguon"))
     finally:
         src.close()
         ext.close()
-        if not a.no_window:
+        if web is not None:
+            web.close()
+        elif not a.no_window:
             cv2.destroyAllWindows()
         print(f"Frame camera bị bỏ (xử lý không kịp): {src.dropped} | log: {log_path}")
 
