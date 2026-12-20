@@ -83,7 +83,8 @@ def main():
     # ---- Dữ liệu: đặc trưng 25 fps và (nếu cần) mô phỏng Pi ----
     # Mô phỏng Pi dùng seed cố định 0 -> mọi run đánh giá trên CÙNG một val Pi
     use_z = not a.no_z
-    tag = f"{os.path.basename(a.subset) or 'all'}_n{a.n_frames}_{a.feat}_z{int(use_z)}"
+    sp_tag = "" if os.path.basename(a.splits) == "splits.csv" else "_" + os.path.splitext(os.path.basename(a.splits))[0]
+    tag = f"{os.path.basename(a.subset) or 'all'}{sp_tag}_n{a.n_frames}_{a.feat}_z{int(use_z)}"
     kw = dict(feat=a.feat, use_z=use_z)
     X25, df = build_features(a.data, a.splits, a.subset, a.n_frames, cache=f"{a.cache_dir}/{tag}_25fps", **kw)
     Xpi, _ = build_features(a.data, a.splits, a.subset, a.n_frames, pi_sim=True, seed=0,
@@ -179,7 +180,7 @@ def main():
     per_signer.to_csv(f"{out}/per_signer.csv")
     res = dict(run=name, model=a.model, split_col=a.split_col, subset=os.path.basename(a.subset) or "all",
                n_class=n_class, n_frames=a.n_frames, feat=a.feat, n_feat=int(Xtr.shape[-1]), train_fps=a.train_fps,
-               seed=a.seed, e1=a.e1 or "none", use_z=use_z, aug=a.aug, min_hand_ratio=a.min_hand_ratio,
+               seed=a.seed, splits=os.path.basename(a.splits), e1=a.e1 or "none", use_z=use_z, aug=a.aug, min_hand_ratio=a.min_hand_ratio,
                n_train=int(tr.sum()), n_val=int(va.sum()), params=n_param, best_epoch=best_ep,
                loss0=round(l0, 3), val_top1=round(m["top1"], 4), val_top5=round(m["top5"], 4),
                val_macro_f1=round(m["macro_f1"], 4), pi_top1=round(mpi["top1"], 4), pi_top5=round(mpi["top5"], 4),

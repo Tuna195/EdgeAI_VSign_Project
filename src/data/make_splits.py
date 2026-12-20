@@ -102,7 +102,8 @@ def main():
     print(f"Ép vào train: {args.force_train}")
     for s in ["train", "val", "test"]:
         print(f"{s:5s} ({sum(v == s for v in m.values())} người): {sorted(k for k, v in m.items() if v == s)}")
-    print(f"Video excluded: {df.loc[bad, 'video_id'].tolist()}")
+    ex = df.loc[bad, "video_id"].tolist()
+    print(f"Video excluded ({len(ex)}): {ex[:10]}{' ...' if len(ex) > 10 else ''}")
 
     check(df, "split")
     check(df, "random_split")

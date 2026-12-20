@@ -12,6 +12,7 @@ Output: csv ~30 cặp (gloss_a, gloss_b, rate_ab, rate_ba, dtw_ratio, dtw_rank, 
 Chạy: python -m src.train.similar_signs --pred predictions_val.csv --data <dir landmark> ... --out similar_pairs.csv
 """
 import argparse
+import os
 
 import numpy as np
 import pandas as pd
@@ -69,7 +70,7 @@ def main():
 
     # (b) không phụ thuộc model: quỹ đạo trung bình mỗi từ trên video train
     X, df = build_features(a.data, a.splits, "", 32, feat="shoulder_wrist", use_z=False,
-                           cache=f"{a.cache_dir}/all_n32_shoulder_wrist_z0_25fps")
+                           cache=f"{a.cache_dir}/all_{os.path.splitext(os.path.basename(a.splits))[0]}_n32_shoulder_wrist_z0_25fps")
     tr = (df.split == "train").to_numpy()
     X, g = X[tr][..., :-4], df.gloss[tr].to_numpy()       # bỏ 4 cột cờ
     mu, sd = X.reshape(-1, X.shape[-1]).mean(0), X.reshape(-1, X.shape[-1]).std(0) + 1e-6
