@@ -71,12 +71,28 @@ def main():
     ap.add_argument("--n-test", type=int, default=4)
     ap.add_argument("--force-train", nargs="*", default=["024", "026"],
                     help="người ký luôn ở train (024, 026 có gấp đôi số video)")
+    ap.add_argument("--bg", default="", help="configs/data/video_bg.csv: chỉ giữ video phông xanh (còn lại -> excluded)")
+    ap.add_argument("--keep-assignment", default="",
+                    help="splits.csv cũ: giữ NGUYÊN người ký nào ở train/val/test (chỉ lọc video), để so được với kết quả cũ")
     args = ap.parse_args()
 
     df = pd.read_csv(args.videos, dtype={"video_id": str, "signer_id": str}, encoding="utf-8-sig")
     bad = ~df["exists"] | df["vid_width"].isna()
+    if args.bg:
+        bg = pd.read_csv(args.bg, dtype={"video_id": str}, encoding="utf-8-sig").set_index("video_id")["bg"]
+        not_green = df.video_id.map(bg).ne("green")
+        print(f"Lọc phông: bỏ {int((not_green & ~bad).sum())} video không phông xanh")
+        bad |= not_green
 
-    m, full = signer_split(df, args.n_val, args.n_test, set(args.force_train), args.seed)
+    if args.keep_assignment:
+        old = pd.read_csv(args.keep_assignment, dtype={"video_id": str, "signer_id": str}, encoding="utf-8-sig")
+        old = old[old.split != "excluded"].groupby("signer_id")["split"].first()
+        m, full = old.to_dict(), []
+        kept = df[~bad]
+        per = kept.groupby("signer_id")["gloss"].nunique()
+        print("Số từ mỗi người ký sau khi lọc:", per.to_dict())
+    else:
+        m, full = signer_split(df[~bad], args.n_val, args.n_test, set(args.force_train), args.seed)
     df["split"] = df["signer_id"].map(m)
     df["random_split"] = "excluded"
     df.loc[~bad, "random_split"] = random_split(df[~bad], args.seed)
