@@ -1,0 +1,2676 @@
+﻿video_id,signer_id,gloss,pred,pred_pi,top1,top5,pi_top1,pi_top5,conf,conf_pi
+006928,010,Anh,Anh,Anh,True,True,True,True,0.9982,0.9947
+006929,010,Anh,Anh,Anh,True,True,True,True,0.9994,0.9994
+006930,010,Anh,Anh,Anh,True,True,True,True,0.9915,0.993
+006931,010,Anh,Anh,Anh,True,True,True,True,0.9989,0.9989
+006932,010,Chị,Chị,Chị,True,True,True,True,0.5416,0.7333
+006933,010,Chị,Cô,Cô,False,True,False,True,0.8698,0.9409
+006934,010,Chị,Chị,Chị,True,True,True,True,0.9993,0.9968
+006935,010,Chị,Chị,Chị,True,True,True,True,0.7819,0.7409
+006936,010,Em,Em,Em,True,True,True,True,0.9999,0.9998
+006937,010,Em,Em,Em,True,True,True,True,0.9999,0.9996
+006938,010,Chú,Thích,Thích,False,True,False,False,0.6088,0.3769
+006939,010,Chú,Chú,Chú,True,True,True,True,0.9996,0.8774
+006940,010,Cậu,Cậu,Cậu,True,True,True,True,0.9974,0.9988
+006941,010,Cậu,Cậu,Cậu,True,True,True,True,0.9955,0.9983
+006942,010,Bác,Bác,Bác,True,True,True,True,0.9972,0.9908
+006943,010,Bác,Bác,Bác,True,True,True,True,0.9996,0.9994
+006944,010,Dì,Dì,Dì,True,True,True,True,0.9998,0.9999
+006945,010,Dì,Dì,Dì,True,True,True,True,0.9987,0.9933
+006946,010,Cô,Cô,Cô,True,True,True,True,0.8562,0.9054
+006947,010,Cô,Chị,Chị,False,True,False,True,0.4944,0.5901
+006948,010,Cô,Cô,Cô,True,True,True,True,0.9963,0.9985
+006949,010,Cô,Cô,Cô,True,True,True,True,0.9404,0.9333
+006950,010,Cháu,Cái chảo,Cái chảo,False,True,False,True,0.9748,0.9549
+006951,010,Cháu,Cháu,Cháu,True,True,True,True,1.0,1.0
+006952,010,Họ hàng,Họ hàng,Họ hàng,True,True,True,True,1.0,1.0
+006953,010,Họ hàng,Họ hàng,Họ hàng,True,True,True,True,1.0,1.0
+006954,010,Máy chiếu,Máy chiếu,Máy chiếu,True,True,True,True,1.0,1.0
+006955,010,Máy chiếu,Máy chiếu,Máy chiếu,True,True,True,True,0.9993,0.9997
+006956,010,Nồi cơm điện,Nồi cơm điện,Nồi cơm điện,True,True,True,True,0.9991,0.9997
+006957,010,Nồi cơm điện,Nồi cơm điện,Nồi cơm điện,True,True,True,True,1.0,1.0
+006958,010,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.988,0.9997
+006959,010,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.9996,0.9994
+006960,010,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.961,0.9988
+006961,010,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,1.0,1.0
+006962,010,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,0.9999,0.9999
+006963,010,Cái nồi,Cái nồi,Ô tô,True,True,False,True,0.6223,0.7409
+006964,010,Cái nồi,Cái nồi,Cái nồi,True,True,True,True,0.9999,0.9993
+006965,010,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,1.0,0.9955
+006966,010,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,0.9999,0.9999
+006967,010,Tivi,Tivi,Tivi,True,True,True,True,0.9996,0.9987
+006968,010,Tivi,Tivi,Tivi,True,True,True,True,0.9987,0.9997
+006969,010,Cái đèn,Cái đèn,Cái đèn,True,True,True,True,0.9815,0.6203
+006970,010,Cái đèn,Cái đèn,Cái đèn,True,True,True,True,0.988,0.9933
+006971,010,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,0.9999,1.0
+006972,010,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,1.0,0.9998
+006973,010,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+006974,010,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,0.9996
+006975,010,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,1.0,1.0
+006976,010,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,1.0,1.0
+006977,010,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.5146,0.8204
+006978,010,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.9997,0.9999
+006979,010,Tường,Tường,Tường,True,True,True,True,1.0,1.0
+006980,010,Tường,Tường,Tường,True,True,True,True,1.0,1.0
+006981,010,Giường,Giường,Giường,True,True,True,True,0.9998,1.0
+006982,010,Giường,Giường,Giường,True,True,True,True,0.9951,0.9943
+006983,010,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,1.0,1.0
+006984,010,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,0.9997,0.9993
+006985,010,Mền,Mền,Mền,True,True,True,True,0.9992,0.9666
+006986,010,Mền,Mền,Mền,True,True,True,True,1.0,1.0
+006987,010,Đồ dùng,Đồ dùng,Đồ dùng,True,True,True,True,0.8899,0.6425
+006988,010,Đồ dùng,Đồ dùng,Đồ dùng,True,True,True,True,0.8876,0.8085
+006989,010,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,0.9999,0.9996
+006990,010,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,1.0,0.9999
+006991,010,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,1.0,1.0
+006992,010,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,0.9985,0.9982
+006993,010,Tủ lạnh,Tủ lạnh,Quả dứa,True,True,False,True,0.983,0.4738
+006994,010,Tủ lạnh,Tủ lạnh,Tủ lạnh,True,True,True,True,0.9019,0.9638
+006995,010,Thành phố,Thành phố,Thành phố,True,True,True,True,1.0,1.0
+006996,010,Thành phố,Thành phố,Thành phố,True,True,True,True,0.9989,0.99
+006997,010,Tỉnh,Tàu hỏa,Tàu hỏa,False,True,False,True,0.9682,0.6361
+006998,010,Tỉnh,Tỉnh,Tỉnh,True,True,True,True,0.998,0.9983
+006999,010,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,1.0
+007000,010,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,1.0
+007001,010,Trường Cao đẳng,Trường Cao đẳng,Trường Cao đẳng,True,True,True,True,0.9996,0.9968
+007002,010,Trường Cao đẳng,Trường Cao đẳng,Trường Cao đẳng,True,True,True,True,1.0,1.0
+007003,010,Trường học,Trường học,Trường học,True,True,True,True,1.0,0.9999
+007004,010,Trường học,Trường học,Trường học,True,True,True,True,1.0,1.0
+007005,010,Nhà,Nhà,Nhà,True,True,True,True,0.9972,0.9983
+007006,010,Nhà,Nhà,Nhà,True,True,True,True,0.9999,0.9998
+007007,010,Công ty,Công ty,Công ty,True,True,True,True,0.9425,0.9959
+007008,010,Công ty,Công ty,Công ty,True,True,True,True,0.9986,0.9999
+007009,010,Công viên,Công viên,Công viên,True,True,True,True,0.9998,0.9997
+007010,010,Công viên,Công viên,Công viên,True,True,True,True,1.0,1.0
+007011,010,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,1.0,1.0
+007012,010,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,1.0,1.0
+007013,010,Quán cà phê,Quán cà phê,Quán cà phê,True,True,True,True,1.0,0.9999
+007014,010,Quán cà phê,Quán cà phê,Quán cà phê,True,True,True,True,0.9999,1.0
+007015,010,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,1.0,1.0
+007016,010,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,0.9891,0.9999
+007017,010,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,1.0,1.0
+007018,010,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,1.0,1.0
+007019,010,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,1.0,0.9988
+007020,010,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,1.0,1.0
+007021,010,Chợ,Chợ,Chợ,True,True,True,True,0.9993,0.9991
+007022,010,Chợ,Chợ,Chợ,True,True,True,True,0.9996,0.9848
+007023,010,Siêu thị,Siêu thị,Siêu thị,True,True,True,True,0.9694,0.7224
+007024,010,Siêu thị,Siêu thị,Siêu thị,True,True,True,True,0.9251,0.8216
+007025,010,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,1.0,1.0
+007026,010,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,0.9982,1.0
+007027,010,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,0.994,0.9975
+007028,010,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,0.9996,0.9997
+007029,010,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,0.9885,0.9712
+007030,010,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,0.9945,0.9891
+007031,010,Mùa xuân,Mùa xuân,Mùa xuân,True,True,True,True,0.9993,0.9987
+007032,010,Mùa xuân,Mùa xuân,Mùa xuân,True,True,True,True,1.0,1.0
+007033,010,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9991,0.9977
+007034,010,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9906,0.9977
+007035,010,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,1.0,0.9998
+007036,010,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,1.0,0.9999
+007037,010,Mùa đông,Mùa đông,Lạnh,True,True,False,True,0.5205,0.6544
+007038,010,Mùa đông,Lạnh,Lạnh,False,True,False,True,0.6987,0.756
+007039,010,Mùa đông,Mùa đông,Lạnh,True,True,False,True,0.5378,0.5172
+007040,010,Mùa đông,Mùa đông,Mùa đông,True,True,True,True,0.9922,0.9486
+007041,010,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,0.9997,1.0
+007042,010,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,1.0,0.9999
+007043,010,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,0.9975,0.9996
+007044,010,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,1.0,1.0
+007045,010,Nắng,Mùa hè,Mùa hè,False,True,False,True,0.7917,0.866
+007046,010,Nắng,Nắng,Nắng,True,True,True,True,0.8923,0.5646
+007047,010,Mưa,Mưa,Mưa,True,True,True,True,0.6901,0.8875
+007048,010,Mưa,Mưa,Mùa mưa,True,True,False,True,0.5381,0.6117
+007049,010,Gió,Gió,Gió,True,True,True,True,0.983,0.9702
+007050,010,Gió,Gió,Gió,True,True,True,True,0.9999,0.9999
+007051,010,Thứ hai,Thứ hai,Thứ hai,True,True,True,True,0.7578,0.7898
+007052,010,Thứ hai,Thứ hai,Thứ hai,True,True,True,True,0.6084,0.8331
+007053,010,Thứ ba,Thứ ba,Thứ ba,True,True,True,True,0.9917,0.9919
+007054,010,Thứ ba,Thứ ba,Thứ ba,True,True,True,True,0.9362,0.868
+007055,010,Thứ tư,Thứ năm,Thứ năm,False,False,False,False,0.9019,0.8957
+007056,010,Thứ tư,Thứ năm,Thứ năm,False,True,False,True,0.8718,0.5038
+007057,010,Thứ năm,Thứ năm,Thứ năm,True,True,True,True,0.9942,0.9655
+007058,010,Thứ năm,Thứ năm,Thứ năm,True,True,True,True,0.9796,0.9465
+007059,010,Thứ sáu,Thứ sáu,Thứ sáu,True,True,True,True,0.8989,0.7878
+007060,010,Thứ sáu,Màu vàng,Màu vàng,False,True,False,True,0.5802,0.4353
+007061,010,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.6865,0.67
+007062,010,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.9938,0.996
+007063,010,Chủ nhật,Chủ nhật,Chủ nhật,True,True,True,True,0.392,0.9355
+007064,010,Chủ nhật,Chủ nhật,Chủ nhật,True,True,True,True,0.9251,0.9388
+007065,010,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,1.0,1.0
+007066,010,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,1.0,1.0
+007067,010,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.9779,0.9643
+007068,010,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.991,0.9909
+007069,010,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,True,True,True,True,0.9842,0.8537
+007070,010,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,True,True,True,True,1.0,1.0
+007071,010,Tháng một,Tháng một,Tháng một,True,True,True,True,0.971,0.9942
+007072,010,Tháng một,Tháng mười một,Tháng mười,False,True,False,True,0.6368,0.775
+007073,010,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.9411,0.9752
+007074,010,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.8594,0.8706
+007075,010,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.977,0.9829
+007076,010,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.9159,0.7877
+007077,010,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.997,0.9939
+007078,010,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.9994,0.9993
+007079,010,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,0.9997,0.9997
+007080,010,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,0.9873,0.9455
+007081,010,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,0.9923,0.9976
+007082,010,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,0.9995,0.9975
+007083,010,Tháng bảy,Tháng bảy,Tháng bảy,True,True,True,True,0.9942,0.715
+007084,010,Tháng bảy,Tháng sáu,Tháng tám,False,True,False,True,0.3503,0.8584
+007085,010,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,0.9978,0.9993
+007086,010,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,0.9996,0.9994
+007087,010,Tháng chín,Tháng chín,Tháng chín,True,True,True,True,0.9759,0.9716
+007088,010,Tháng chín,Tháng một,Tháng một,False,True,False,True,0.9796,0.9232
+007089,010,Tháng mười,Tháng mười,Tháng mười,True,True,True,True,0.9999,0.9986
+007090,010,Tháng mười,Tháng mười,Tháng mười,True,True,True,True,0.9953,0.9999
+007091,010,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.9897,0.9773
+007092,010,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.7582,0.82
+007093,010,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,1.0,1.0
+007094,010,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,1.0,1.0
+007095,010,Ngày,Ngày,Ngày,True,True,True,True,0.9813,0.9872
+007096,010,Ngày,Ngày,Ngày,True,True,True,True,0.9978,0.9966
+007097,010,Ngày,Ngày,Ngày,True,True,True,True,0.9998,0.9999
+007098,010,Ngày,Ngày,Ngày,True,True,True,True,0.9999,1.0
+007099,010,Ngày,Ngày,Ngày,True,True,True,True,1.0,1.0
+007100,010,Tháng,Tháng,Tháng,True,True,True,True,0.9916,0.9521
+007101,010,Tháng,Tháng,Tháng,True,True,True,True,0.9956,0.9988
+007102,010,Năm,Năm,Năm,True,True,True,True,0.9999,0.9931
+007103,010,Năm,Năm,Năm,True,True,True,True,0.9303,0.6971
+007104,010,Giờ,Giờ,Giờ,True,True,True,True,0.9993,0.9989
+007105,010,Giờ,Giờ,Giờ,True,True,True,True,0.9999,1.0
+007106,010,Phút,Phút,Phút,True,True,True,True,1.0,0.9999
+007107,010,Phút,Phút,Phút,True,True,True,True,1.0,0.9999
+007108,010,Giây,Giây,Giây,True,True,True,True,0.9997,0.9998
+007109,010,Giây,Giây,Giây,True,True,True,True,1.0,1.0
+007110,010,Giây,Giây,Giây,True,True,True,True,0.9998,0.9997
+007111,010,Bình minh,Bình minh,Bình minh,True,True,True,True,1.0,0.9999
+007112,010,Bình minh,Bình minh,Bình minh,True,True,True,True,1.0,1.0
+007113,010,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,1.0,1.0
+007114,010,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,1.0,1.0
+007115,010,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.9993,0.9998
+007116,010,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.9944,0.9901
+007117,010,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,1.0,1.0
+007118,010,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,0.9976,0.9997
+007119,010,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9995,0.996
+007120,010,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9999,0.9999
+007121,010,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,1.0,1.0
+007122,010,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,1.0,1.0
+007123,010,Bây giờ,Bây giờ,Bây giờ,True,True,True,True,0.893,0.9526
+007124,010,Bây giờ,Bây giờ,Bây giờ,True,True,True,True,0.9605,0.9882
+007125,010,Bây giờ,Bây giờ,Bây giờ,True,True,True,True,0.9282,0.9372
+007126,010,Bây giờ,Bây giờ,Bây giờ,True,True,True,True,0.8748,0.9878
+007127,010,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9998,0.9997
+007128,010,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9999,1.0
+007129,010,Thời gian,Thời gian,Thời gian,True,True,True,True,1.0,1.0
+007130,010,Trung thu,Trung thu,Trung thu,True,True,True,True,0.9998,0.9945
+007131,010,Trung thu,Trung thu,Trung thu,True,True,True,True,0.9999,0.9674
+007132,010,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,1.0,0.9999
+007133,010,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,0.946,0.9674
+007134,010,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9917,0.9958
+007135,010,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9521,0.9267
+007136,010,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+007137,010,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+007138,010,Thể dục (thể thao),Thể dục (thể thao),Cái ghế,True,True,False,True,0.6588,0.9177
+007139,010,Thể dục (thể thao),Thể dục (thể thao),Thể dục (thể thao),True,True,True,True,1.0,1.0
+007140,010,Bóng đá,Bóng đá,Bóng đá,True,True,True,True,0.9959,0.9998
+007141,010,Bóng đá,Khô,Khô,False,True,False,True,0.5273,0.6123
+007142,010,Cầu lông,Cầu lông,Cầu lông,True,True,True,True,0.9981,1.0
+007143,010,Cầu lông,Cầu lông,Cầu lông,True,True,True,True,1.0,1.0
+007144,010,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,1.0,1.0
+007145,010,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,0.9932,0.9995
+007146,010,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.9958,0.9966
+007147,010,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.9984,0.9861
+007148,010,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,0.9999,1.0
+007149,010,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,1.0,0.9998
+007150,010,Bơi lội,Bơi lội,Bơi lội,True,True,True,True,1.0,1.0
+007151,010,Bơi lội,Bơi lội,Bơi lội,True,True,True,True,0.9998,0.9998
+007152,010,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.9991,0.9855
+007153,010,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.6612,0.9024
+007154,010,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,0.9995,0.9982
+007155,010,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,0.9998,0.9998
+007156,010,Võ,Võ,Võ,True,True,True,True,0.9995,0.9997
+007157,010,Võ,Võ,Võ,True,True,True,True,0.9993,0.9701
+007158,010,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9999,0.9998
+007159,010,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9987,0.9987
+007160,010,Nhảy cao,Nhảy cao,Nhảy cao,True,True,True,True,0.9999,1.0
+007161,010,Nhảy cao,Nhảy cao,Nhảy cao,True,True,True,True,1.0,1.0
+007162,010,Đá cầu,Đá cầu,Đá cầu,True,True,True,True,1.0,1.0
+007163,010,Đá cầu,Đá cầu,Đá cầu,True,True,True,True,0.9968,0.9905
+007164,010,Gạo,Gạo,Gạo,True,True,True,True,0.9996,0.9997
+007165,010,Gạo,Gạo,Gạo,True,True,True,True,0.9955,0.9906
+007166,010,Thịt,Thịt,Thịt,True,True,True,True,0.886,0.9973
+007167,010,Thịt,Thịt,Thịt,True,True,True,True,0.9988,0.9993
+007168,010,Xôi,Ướt,Cho,False,True,False,True,0.7288,0.7383
+007169,010,Xôi,Xôi,Xôi,True,True,True,True,0.8228,0.9568
+007170,010,Bún,Bún,Bún,True,True,True,True,0.9999,0.9993
+007171,010,Bún,Bún,Bún,True,True,True,True,1.0,0.9997
+007172,010,Phở,Phở,Phở,True,True,True,True,0.9958,0.9963
+007173,010,Phở,Ô tô,Ô tô,False,False,False,False,0.8653,0.991
+007174,010,Mì gói,Mì gói,Mì gói,True,True,True,True,0.9998,0.9993
+007175,010,Mì gói,Mì gói,Mì gói,True,True,True,True,0.9833,0.8346
+007176,010,Bánh bao,Bánh bao,Bánh bao,True,True,True,True,0.7797,0.7464
+007177,010,Bánh bao,Bánh bao,Bánh bao,True,True,True,True,0.9529,0.7254
+007178,010,Trứng,Trứng,Trứng,True,True,True,True,0.9994,0.9994
+007179,010,Trứng,Trứng,Trứng,True,True,True,True,0.9996,0.9994
+007180,010,Bánh xèo,Bánh xèo,Bánh xèo,True,True,True,True,0.9982,0.6995
+007181,010,Bánh xèo,Bánh xèo,Bánh xèo,True,True,True,True,1.0,0.9999
+007182,010,Kẹo,Kẹo,Kẹo,True,True,True,True,1.0,1.0
+007183,010,Kẹo,Kẹo,Kẹo,True,True,True,True,1.0,1.0
+007184,010,Kem,Kem,Ông nội,True,True,False,False,0.7064,0.5406
+007185,010,Kem,Kem,Kem,True,True,True,True,0.9892,0.9916
+007186,010,Bánh chưng,Bánh tét,Bánh tét,False,True,False,True,0.507,0.5755
+007187,010,Bánh chưng,Bánh chưng,Bánh chưng,True,True,True,True,0.6277,0.6712
+007188,010,Bánh tét,Bánh tét,Bánh tét,True,True,True,True,0.8626,0.995
+007189,010,Bánh tét,Bánh tét,Bánh tét,True,True,True,True,1.0,1.0
+007190,010,Nước,Nước,Nước,True,True,True,True,0.7309,0.9628
+007191,010,Nước,Ướt,Ướt,False,True,False,True,0.5641,0.5403
+007192,010,Bia,Bia,Bia,True,True,True,True,0.9648,0.5478
+007193,010,Bia,Bia,Bia,True,True,True,True,0.8794,0.7704
+007194,010,Rượu,Rượu,Rượu,True,True,True,True,0.9993,0.9981
+007195,010,Rượu,Rượu,Rượu,True,True,True,True,1.0,1.0
+007196,010,Cà phê,Cà phê,Cà phê,True,True,True,True,0.9982,0.9975
+007197,010,Cà phê,Cà phê,Cà phê,True,True,True,True,0.9973,0.9994
+007198,010,Trà,Trà,Trà,True,True,True,True,0.9904,0.9848
+007199,010,Trà,Trà,Trà,True,True,True,True,0.9955,0.999
+007200,010,Sữa,Sữa,Sữa,True,True,True,True,0.9994,0.9995
+007201,010,Sữa,Sữa,Sữa,True,True,True,True,0.9993,0.9997
+007202,010,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,0.997,0.9997
+007203,010,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,1.0,1.0
+007204,010,Sách,Sách,Sách,True,True,True,True,1.0,1.0
+007205,010,Sách,Sách,Sách,True,True,True,True,1.0,1.0
+007206,010,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,0.9994,0.9995
+007207,010,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,1.0,1.0
+007208,010,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,0.9993,0.9992
+007209,010,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,1.0,1.0
+007210,010,Bút bi,Bút bi,Bút bi,True,True,True,True,0.9368,0.985
+007211,010,Bút bi,Giỏi,Giỏi,False,True,False,True,0.9952,0.9979
+007212,010,Cục tẩy,Cục tẩy,Cục tẩy,True,True,True,True,0.9996,0.8404
+007213,010,Cục tẩy,Cục tẩy,Cục tẩy,True,True,True,True,0.9998,1.0
+007214,010,Bảng,Bảng,Bảng,True,True,True,True,0.9992,1.0
+007215,010,Bảng,Bảng,Bảng,True,True,True,True,0.9998,1.0
+007216,010,Laptop,Laptop,Laptop,True,True,True,True,0.9999,0.9999
+007217,010,Laptop,Laptop,Laptop,True,True,True,True,0.9999,1.0
+007218,010,Bút chì,Bút chì,Bút chì,True,True,True,True,0.9988,0.9993
+007219,010,Bút chì,Bút chì,Bút chì,True,True,True,True,1.0,0.9999
+007220,010,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.9988,0.9973
+007221,010,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.9944,0.9937
+007222,010,Ba lô,Ba lô,Ba lô,True,True,True,True,0.9999,1.0
+007223,010,Ba lô,Nhanh,Nhanh,False,True,False,True,0.8976,0.8721
+007224,010,Vở,Vở,Vở,True,True,True,True,0.9982,0.9866
+007225,010,Vở,Cái chảo,Cái chảo,False,True,False,True,0.8692,0.9391
+007226,010,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.9259,0.7322
+007227,010,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.8052,0.8631
+007228,010,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,1.0,1.0
+007229,010,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,0.9994,0.9999
+007230,010,Máy tính cầm tay,Máy tính cầm tay,Máy tính cầm tay,True,True,True,True,0.9907,0.6813
+007231,010,Máy tính cầm tay,Máy tính cầm tay,Máy tính cầm tay,True,True,True,True,0.9988,0.9778
+007232,010,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,0.9998,0.9999
+007233,010,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,1.0,1.0
+007234,010,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9991,0.9992
+007235,010,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9717,0.9611
+007236,010,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,1.0,1.0
+007237,010,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,1.0,1.0
+007238,010,Cái áo,Cái áo,Cái áo,True,True,True,True,1.0,1.0
+007239,010,Cái áo,Cái áo,Cái áo,True,True,True,True,0.9816,0.9897
+007240,010,Cái quần,Cái quần,Cái quần,True,True,True,True,0.8969,0.921
+007241,010,Cái quần,Cái quần,Cái quần,True,True,True,True,0.9998,0.9999
+007242,010,Giày,Giày,Giày,True,True,True,True,1.0,1.0
+007243,010,Giày,Giày,Giày,True,True,True,True,1.0,1.0
+007244,010,Đồng hồ đeo tay,Đồng hồ đeo tay,Đồng hồ đeo tay,True,True,True,True,0.8122,0.8844
+007245,010,Đồng hồ đeo tay,Đồng hồ đeo tay,Đồng hồ đeo tay,True,True,True,True,0.9999,1.0
+007246,010,Áo thun,Áo thun,Áo thun,True,True,True,True,1.0,1.0
+007247,010,Áo thun,Áo thun,Áo thun,True,True,True,True,1.0,1.0
+007248,010,Quần thun,Cứng,Cứng,False,False,False,True,0.4938,0.925
+007249,010,Quần thun,Quần thun,Quần thun,True,True,True,True,0.9822,0.9295
+007250,010,Dép,Dép,Dép,True,True,True,True,0.9994,0.9991
+007251,010,Dép,Dép,Dép,True,True,True,True,0.9996,0.9977
+007252,010,Túi xách,Túi xách,Túi xách,True,True,True,True,0.7294,0.871
+007253,010,Túi xách,Túi xách,Túi xách,True,True,True,True,0.8769,0.9583
+007254,010,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,0.9986,0.9996
+007255,010,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,0.9956,0.9974
+007256,010,Quần tây,Quần tây,Quần tây,True,True,True,True,0.9986,0.9977
+007257,010,Quần tây,Quần tây,Quần tây,True,True,True,True,0.9986,0.9984
+007258,010,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,0.9994,0.9762
+007259,010,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,1.0,1.0
+007260,010,Dây chuyền,Chật,Chật,False,True,False,True,0.8843,0.5412
+007261,010,Dây chuyền,Chật,Dây chuyền,False,True,True,True,0.6144,0.84
+007262,010,Mũ,Mũ,Mũ,True,True,True,True,0.9999,1.0
+007263,010,Mũ,Mũ,Mũ,True,True,True,True,1.0,0.9999
+007264,010,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,1.0,1.0
+007265,010,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,0.9999,1.0
+007266,010,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9769,0.9802
+007267,010,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9999,0.9995
+007268,010,Đồ buộc tóc,Đồ buộc tóc,Đồ buộc tóc,True,True,True,True,0.9875,0.985
+007269,010,Đồ buộc tóc,Mũ bảo hiểm,Mũ bảo hiểm,False,True,False,True,0.7616,0.654
+007270,010,Vòng tay,Vòng tay,Vòng tay,True,True,True,True,0.9992,0.9987
+007271,010,Vòng tay,Vòng tay,Vòng tay,True,True,True,True,0.9996,0.9999
+007272,010,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,0.9999,0.9998
+007273,010,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,1.0,0.9999
+007274,010,Nghề nghiệp,Làm việc,Làm việc,False,True,False,True,0.5377,0.9436
+007275,010,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9387,0.8232
+007276,010,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9987,0.9574
+007277,010,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9998,0.9977
+007278,010,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9986,0.9919
+007279,010,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,1.0,0.9896
+007280,010,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,1.0,1.0
+007281,010,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,1.0,1.0
+007282,010,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,1.0,1.0
+007283,010,Y tá,Y tá,Y tá,True,True,True,True,1.0,0.9999
+007284,010,Y tá,Y tá,Y tá,True,True,True,True,1.0,1.0
+007285,010,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,1.0,1.0
+007286,010,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,1.0,1.0
+007287,010,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,1.0,1.0
+007288,010,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,1.0,1.0
+007289,010,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,0.9996,0.9999
+007290,010,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,1.0,1.0
+007291,010,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,1.0,0.9998
+007292,010,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,1.0,1.0
+007293,010,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,1.0,1.0
+007294,010,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,0.9998,0.9998
+007295,010,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9999,0.9998
+007296,010,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9998,0.9973
+007297,010,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9986,0.9991
+007298,010,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.5763,0.6075
+007299,010,Học sinh,Học sinh,Học sinh,True,True,True,True,0.9188,0.9716
+007300,010,Học sinh,Học sinh,Học sinh,True,True,True,True,0.999,0.988
+007301,010,Sinh viên,Sinh viên,Sinh viên,True,True,True,True,0.869,0.9948
+007302,010,Sinh viên,Y tá,Xấu (người),False,True,False,True,0.2551,0.3803
+007303,010,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,0.9076,0.952
+007304,010,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,0.8981,0.6769
+007305,010,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+007306,010,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+007307,010,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+007308,010,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+007309,010,Diễn viên,Diễn viên,Diễn viên,True,True,True,True,1.0,1.0
+007310,010,Diễn viên,Diễn viên,Diễn viên,True,True,True,True,1.0,1.0
+007311,010,Nông dân,Nông dân,Nông dân,True,True,True,True,0.9999,1.0
+007312,010,Nông dân,Nông dân,Nông dân,True,True,True,True,0.9995,1.0
+007313,010,Luật sư,Luật sư,Luật sư,True,True,True,True,0.9009,0.98
+007314,010,Luật sư,Luật sư,Luật sư,True,True,True,True,0.9937,0.9692
+007315,010,Thư ký,Thư ký,Thư ký,True,True,True,True,0.9844,0.9989
+007316,010,Thư ký,Thư ký,Thư ký,True,True,True,True,0.8071,0.6092
+007317,010,Máy bay,Máy bay,Máy bay,True,True,True,True,0.965,0.9846
+007318,010,Máy bay,Máy bay,Máy bay,True,True,True,True,0.9962,0.9932
+007319,010,Trực thăng,Trực thăng,Trực thăng,True,True,True,True,0.9744,0.9488
+007320,010,Trực thăng,Trực thăng,Bánh tét,True,True,False,True,0.9859,0.7596
+007321,010,Ô tô,Ô tô,Cái nồi,True,True,False,True,0.6848,0.7055
+007322,010,Ô tô,Võ,Võ,False,False,False,True,0.9333,0.9802
+007323,010,Thuyền,Thuyền,Thuyền,True,True,True,True,0.7977,0.7831
+007324,010,Thuyền,Thuyền,Thuyền,True,True,True,True,1.0,0.9999
+007325,010,Xe tải,Xe tải,Xe tải,True,True,True,True,0.9988,0.9981
+007326,010,Xe tải,Xe tải,Xe tải,True,True,True,True,0.9983,0.9984
+007327,010,Xe buýt,Xe buýt,Xe buýt,True,True,True,True,0.9876,0.9946
+007328,010,Xe buýt,Xe buýt,Nhà hàng,True,True,False,True,0.971,0.5811
+007329,010,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,1.0,1.0
+007330,010,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,0.8898,0.9402
+007331,010,Taxi,Taxi,Taxi,True,True,True,True,0.594,0.9028
+007332,010,Taxi,Taxi,Taxi,True,True,True,True,0.9987,0.9998
+007333,010,Taxi,Taxi,Taxi,True,True,True,True,0.9997,0.9999
+007334,010,Xe máy,Xe máy,Xe máy,True,True,True,True,0.9984,0.9988
+007335,010,Xe máy,Xe máy,Xe máy,True,True,True,True,1.0,1.0
+007336,010,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.9988,0.9994
+007337,010,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.9999,1.0
+007338,010,Nghe,Nghe,Nghe,True,True,True,True,0.974,0.9927
+007339,010,Nghe,Nghe,Nghe,True,True,True,True,0.8027,0.9325
+007340,010,Yêu thương,Yêu thương,Yêu thương,True,True,True,True,1.0,1.0
+007341,010,Yêu thương,Yêu thương,Yêu thương,True,True,True,True,0.9983,0.9923
+007342,010,Viết,Viết,Viết,True,True,True,True,0.9993,1.0
+007343,010,Viết,Thư ký,Thư ký,False,False,False,False,0.843,0.6148
+007344,010,Khám bệnh,Khám bệnh,Khám bệnh,True,True,True,True,1.0,1.0
+007345,010,Khám bệnh,Khám bệnh,Khám bệnh,True,True,True,True,0.9999,1.0
+007346,010,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.999,0.999
+007347,010,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.9995,0.99
+007348,010,Ngủ,Ngủ,Ngủ,True,True,True,True,0.9912,0.8962
+007349,010,Ngủ,Ngủ,Ngủ,True,True,True,True,0.9661,0.9851
+007350,010,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.9997,0.9999
+007351,010,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.9999,0.9999
+007352,010,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,0.9992,0.9977
+007353,010,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,1.0,0.9999
+007354,010,Muốn,Muốn,Muốn,True,True,True,True,0.9992,0.9737
+007355,010,Muốn,Muốn,Muốn,True,True,True,True,0.9996,0.9977
+007356,010,Muốn,Muốn,Muốn,True,True,True,True,0.9998,0.9892
+007357,010,Muốn,Muốn,Muốn,True,True,True,True,0.9987,0.999
+007358,010,Quen,Quen,Quen,True,True,True,True,0.9934,0.999
+007359,010,Quen,Quen,Quen,True,True,True,True,0.9997,0.9932
+007360,010,Nói,Nói,Dữ,True,True,False,True,0.9431,0.9684
+007361,010,Nói,Nói,Nói,True,True,True,True,0.9809,0.9967
+007362,010,Ghét,Ghét,Ghét,True,True,True,True,0.6131,0.9474
+007363,010,Ghét,Ghét,Ghét,True,True,True,True,0.9066,0.9503
+007364,010,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9963,0.7787
+007365,010,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9991,0.9936
+007366,010,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9927,0.9944
+007367,010,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9904,0.9807
+007368,010,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9717,0.9946
+007369,010,Xin,Xin,Xin,True,True,True,True,1.0,0.9996
+007370,010,Xin,Xin,Xin,True,True,True,True,1.0,1.0
+007371,010,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.9732,0.9923
+007372,010,Thức dậy,Màu nâu,Thức dậy,False,True,True,True,0.605,0.8501
+007373,010,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.5037,0.639
+007374,010,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.973,0.9936
+007375,010,Dừng lại,Dừng lại,Dừng lại,True,True,True,True,0.9927,0.9995
+007376,010,Dừng lại,Dừng lại,Dừng lại,True,True,True,True,0.9999,0.9996
+007377,010,Giặt đồ,Giặt đồ,Giặt đồ,True,True,True,True,0.9998,0.9999
+007378,010,Giặt đồ,Giặt đồ,Giặt đồ,True,True,True,True,1.0,1.0
+007379,010,Làm việc,Nghề nghiệp,Chủ nhật,False,True,False,True,0.6164,0.3955
+007380,010,Làm việc,Làm việc,Làm việc,True,True,True,True,0.9359,0.9984
+007381,010,Làm việc,Nghề nghiệp,Nghề nghiệp,False,True,False,True,0.5861,0.7441
+007382,010,Làm việc,Làm việc,Làm việc,True,True,True,True,0.905,0.9729
+007383,010,Nên,Nên,Nên,True,True,True,True,0.9897,0.9988
+007384,010,Nên,Nên,Nên,True,True,True,True,0.5023,0.8021
+007385,010,Ngửi,Thơm,Thơm,False,True,False,True,0.8096,0.4607
+007386,010,Ngửi,Thơm,Ngửi,False,True,True,True,0.3659,0.421
+007387,010,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.9933,0.9995
+007388,010,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.9998,1.0
+007389,010,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.9988,0.9999
+007390,010,Đồng ý,Đồng ý,Đồng ý,True,True,True,True,0.9877,0.9957
+007391,010,Đồng ý,Đồng ý,Đồng ý,True,True,True,True,0.9995,0.9964
+007392,010,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,0.9976,0.9959
+007393,010,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,0.9934,0.9966
+007394,010,Gọi,Bắt buộc,Gọi,False,True,True,True,0.702,0.6359
+007395,010,Gọi,Bắt buộc,Bắt buộc,False,True,False,True,0.8334,0.9341
+007396,010,Chú ý,Chú,Chú,False,True,False,True,0.5216,0.7132
+007397,010,Chú ý,Chú,Chú,False,True,False,True,0.7715,0.6308
+007398,010,Chú ý,Chú ý,Chú ý,True,True,True,True,0.8429,0.8478
+007399,010,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.9322,0.9795
+007400,010,Tiếp tục,Rửa tay,Rửa tay,False,True,False,True,0.8622,0.9985
+007401,010,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.9889,0.9835
+007402,010,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.9981,0.9975
+007403,010,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.9611,0.9946
+007404,010,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.988,0.8764
+007405,010,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9967,0.9985
+007406,010,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9981,0.9886
+007407,010,Cần,Cần,Cần,True,True,True,True,0.9994,0.9995
+007408,010,Cần,Cần,Cần,True,True,True,True,0.9975,0.9994
+007409,010,Cần,Cần,Cần,True,True,True,True,0.9999,0.9906
+007410,010,Nếm,Nếm,Nếm,True,True,True,True,0.9886,0.9752
+007411,010,Nếm,Thèm,Thèm,False,True,False,True,0.9152,0.8166
+007412,010,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,1.0
+007413,010,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,0.9998
+007414,010,Từ chối,Từ chối,Từ chối,True,True,True,True,1.0,1.0
+007415,010,Từ chối,Từ chối,Từ chối,True,True,True,True,0.9963,0.9997
+007416,010,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9994,0.995
+007417,010,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9477,0.7868
+007418,010,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,1.0,0.9998
+007419,010,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,0.9998,0.9992
+007420,010,Hứa,Hứa,Hứa,True,True,True,True,0.9932,0.9989
+007421,010,Hứa,Hứa,Hứa,True,True,True,True,0.9998,0.9968
+007422,010,Thử,Thử,Thử,True,True,True,True,0.9998,0.9991
+007423,010,Thử,Thử,Thử,True,True,True,True,0.9934,0.9428
+007424,010,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,0.999,0.9993
+007425,010,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,1.0,1.0
+007426,010,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,0.9999,0.9998
+007427,010,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,0.9788,0.998
+007428,010,Cho,Cho,Cho,True,True,True,True,0.8706,0.7872
+007429,010,Cho,Cho,Cho,True,True,True,True,0.9356,0.8859
+007430,010,Thích,Thích,Thích,True,True,True,True,0.9313,0.9921
+007431,010,Thích,Thích,Thích,True,True,True,True,0.9906,0.9935
+007432,010,Thích,Thích,Thích,True,True,True,True,0.9701,0.9654
+007433,010,Thích,Muốn,Thích,False,True,True,True,0.9638,0.7673
+007434,010,Thích,Muốn,Muốn,False,True,False,True,0.9907,0.907
+007435,010,Đọc,Đọc,Đọc,True,True,True,True,1.0,1.0
+007436,010,Đọc,Đọc,Đọc,True,True,True,True,1.0,1.0
+007437,010,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,0.9996,0.9998
+007438,010,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,0.9964,0.999
+007439,010,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9991,0.996
+007440,010,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9627,0.9955
+007441,010,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,0.9997,0.9828
+007442,010,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,1.0,0.9998
+007443,010,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,0.9977,0.9997
+007444,010,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,1.0,0.9999
+007445,010,Tìm,Tìm,Tìm,True,True,True,True,0.7668,0.8868
+007446,010,Tìm,Tìm,Tìm,True,True,True,True,0.9988,0.7885
+007447,010,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9996,0.9997
+007448,010,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9995,0.9983
+007449,010,Có,Có,Có,True,True,True,True,0.9699,0.9685
+007450,010,Có,Có,Có,True,True,True,True,0.9676,0.8731
+007451,010,Vâng lời,Vâng lời,Vâng lời,True,True,True,True,1.0,1.0
+007452,010,Vâng lời,Vâng lời,Vâng lời,True,True,True,True,1.0,0.9999
+007453,010,Chua,Chua,Chua,True,True,True,True,0.9098,0.7853
+007454,010,Chua,Chua,Chua,True,True,True,True,0.9985,0.9986
+007455,010,Ngắn,Ngắn,Ngắn,True,True,True,True,0.9999,0.9998
+007456,010,Ngắn,Ngắn,Ngắn,True,True,True,True,0.9435,0.9648
+007457,010,Ngu ngốc,Ngu ngốc,Ngu ngốc,True,True,True,True,0.9995,0.9999
+007458,010,Ngu ngốc,Ngu ngốc,Ngu ngốc,True,True,True,True,0.984,0.9602
+007459,010,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9993,0.994
+007460,010,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9929,0.9788
+007461,010,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9999,1.0
+007462,010,Khó,Khó,Khó,True,True,True,True,1.0,1.0
+007463,010,Khó,Khó,Khó,True,True,True,True,1.0,1.0
+007464,010,Ướt,Ướt,Ướt,True,True,True,True,0.9963,0.9968
+007465,010,Ướt,Ướt,Ướt,True,True,True,True,0.8195,0.8905
+007466,010,Ướt,Xôi,Xôi,False,True,False,True,0.5903,0.703
+007467,010,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+007468,010,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+007469,010,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9995,1.0
+007470,010,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9988,0.9943
+007471,010,Đúng,Đúng,Đúng,True,True,True,True,0.9999,1.0
+007472,010,Đúng,Đúng,Đúng,True,True,True,True,1.0,1.0
+007473,010,Thơm,Thơm,Thơm,True,True,True,True,0.9982,0.9986
+007474,010,Thơm,Thơm,Thơm,True,True,True,True,0.9593,0.94
+007475,010,Thơm,Nhạt,Nhạt,False,True,False,True,0.9018,0.9324
+007476,010,Thơm,Thơm,Thơm,True,True,True,True,0.9374,0.7771
+007477,010,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,0.9961,0.9979
+007478,010,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,0.9512,0.9835
+007479,010,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.9908,0.9975
+007480,010,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.9986,1.0
+007481,010,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.9996,0.9996
+007482,010,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.997,0.9914
+007483,010,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9889,0.9907
+007484,010,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9995,0.9999
+007485,010,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,0.6704,0.8795
+007486,010,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,0.9979,0.9989
+007487,010,Khô,Khô,Bắt buộc,True,True,False,True,0.2829,0.5085
+007488,010,Khô,Khô,Khô,True,True,True,True,0.9999,0.9999
+007489,010,Già,Già,Già,True,True,True,True,1.0,1.0
+007490,010,Già,Già,Già,True,True,True,True,0.9968,0.9992
+007491,010,Đắt,Đắt,Đắt,True,True,True,True,0.9415,0.9985
+007492,010,Đắt,Đắt,Đắt,True,True,True,True,0.9604,0.9858
+007493,010,Sai,Sai,Sai,True,True,True,True,1.0,1.0
+007494,010,Sai,Sai,Sai,True,True,True,True,0.9997,0.9988
+007495,010,Hôi,Hôi,Hôi,True,True,True,True,0.9801,0.9763
+007496,010,Hôi,Hôi,Hôi,True,True,True,True,0.9416,0.8748
+007497,010,Thấp (đồ vật),Thấp (đồ vật),Thấp (đồ vật),True,True,True,True,0.9124,0.9788
+007498,010,Thấp (đồ vật),Thấp (đồ vật),Thấp (đồ vật),True,True,True,True,0.9966,0.948
+007499,010,Dơ,Màu trắng,Màu trắng,False,True,False,True,0.915,0.7829
+007500,010,Dơ,Màu trắng,Màu trắng,False,True,False,True,0.7609,0.8553
+007501,010,Dơ,Màu trắng,Màu trắng,False,True,False,True,0.9976,0.9956
+007502,010,Dơ,Màu trắng,Màu trắng,False,True,False,True,0.7721,0.8706
+007503,010,Yên tĩnh,Yên tĩnh,Yên tĩnh,True,True,True,True,0.9477,0.9925
+007504,010,Yên tĩnh,Yên tĩnh,Yên tĩnh,True,True,True,True,0.9994,0.9974
+007505,010,Mạnh,Mạnh,Mạnh,True,True,True,True,0.9979,0.9957
+007506,010,Mạnh,Lạnh,Lạnh,False,True,False,True,0.689,0.662
+007507,010,Ấm,Ấm,Ấm,True,True,True,True,0.9998,1.0
+007508,010,Ấm,Ấm,Ấm,True,True,True,True,0.9998,0.9997
+007509,010,Cũ,Cũ,Cũ,True,True,True,True,1.0,1.0
+007510,010,Cũ,Cũ,Cũ,True,True,True,True,1.0,1.0
+007511,010,Giàu,Giàu,Giàu,True,True,True,True,0.9989,0.9974
+007512,010,Giàu,Giàu,Giàu,True,True,True,True,0.924,0.9597
+007513,010,Giàu,Sớm,Sớm,False,True,False,True,0.7624,0.9221
+007514,010,Sớm,Sớm,Sớm,True,True,True,True,0.9542,0.9415
+007515,010,Sớm,Sớm,Sớm,True,True,True,True,0.5115,0.7096
+007516,010,Tham lam,Nhanh,Nhanh,False,True,False,True,0.5862,0.9171
+007517,010,Tham lam,Tham lam,Tham lam,True,True,True,True,0.9293,0.9577
+007518,010,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,0.9999,1.0
+007519,010,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,1.0,1.0
+007520,010,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,1.0,1.0
+007521,010,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,1.0,1.0
+007522,010,Nặng,Nặng,Nặng,True,True,True,True,0.9912,0.9889
+007523,010,Nặng,Nặng,Nặng,True,True,True,True,0.9994,0.9654
+007524,010,Nặng,Nặng,Nặng,True,True,True,True,0.9991,0.8629
+007525,010,Nặng,Nặng,Nặng,True,True,True,True,0.9273,0.9993
+007526,010,Mềm,Mềm,Mềm,True,True,True,True,1.0,1.0
+007527,010,Mềm,Mềm,Mềm,True,True,True,True,0.9831,0.909
+007528,010,Yếu,Yếu,Yếu,True,True,True,True,0.9997,0.9994
+007529,010,Yếu,Yếu,Yếu,True,True,True,True,1.0,0.9999
+007530,010,Nóng,Nóng,Nóng,True,True,True,True,0.9972,0.9956
+007531,010,Nóng,Nóng,Nóng,True,True,True,True,1.0,1.0
+007532,010,Mới,Mới,Mới,True,True,True,True,0.9999,0.9999
+007533,010,Mới,Mới,Mới,True,True,True,True,0.9998,0.9999
+007534,010,Nghèo,Nghèo,Nghèo,True,True,True,True,1.0,1.0
+007535,010,Nghèo,Nghèo,Nghèo,True,True,True,True,1.0,1.0
+007536,010,Trễ,Trễ,Trễ,True,True,True,True,0.9933,0.9983
+007537,010,Trễ,Trễ,Trễ,True,True,True,True,1.0,1.0
+007538,010,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,0.8361,0.9484
+007539,010,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,0.9965,0.9999
+007540,010,Dở,Dở,Dở,True,True,True,True,0.9477,0.854
+007541,010,Dở,Nhật Bản,Dở,False,True,True,True,0.9795,0.6346
+007542,010,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,0.5853,0.982
+007543,010,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,1.0,1.0
+007544,010,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,0.9999,0.9997
+007545,010,Nhẹ,Bây giờ,Bây giờ,False,True,False,True,0.7106,0.6447
+007546,010,Nhẹ,Bây giờ,Bây giờ,False,True,False,True,0.7823,0.8365
+007547,010,Nhẹ,Bây giờ,Bây giờ,False,True,False,True,0.9019,0.7432
+007548,010,Nhẹ,Bây giờ,Bây giờ,False,True,False,True,0.6938,0.3497
+007549,010,Cứng,Cứng,Cứng,True,True,True,True,0.9983,0.9845
+007550,010,Cứng,Cứng,Cứng,True,True,True,True,1.0,1.0
+007551,010,Dễ,Xem,Xem,False,True,False,True,0.4197,0.3226
+007552,010,Dễ,Nhạt,Ngửi,False,True,False,True,0.455,0.6235
+007553,010,Lạnh,Lạnh,Lạnh,True,True,True,True,0.9898,0.8777
+007554,010,Lạnh,Lạnh,Lạnh,True,True,True,True,0.999,0.9902
+007555,010,Lạnh,Lạnh,Lạnh,True,True,True,True,0.982,0.9976
+007556,010,Lạnh,Mùa đông,Mùa đông,False,True,False,True,0.9648,0.9562
+007557,010,Lạnh,Mùa đông,Lạnh,False,True,True,True,0.5729,0.9082
+007558,010,Lạnh,Lạnh,Lạnh,True,True,True,True,0.7139,0.9713
+007559,010,Xa,Xa,Xa,True,True,True,True,0.9999,0.9996
+007560,010,Xa,Xa,Xa,True,True,True,True,1.0,0.9999
+007561,010,Gần,Gần,Gần,True,True,True,True,0.9996,1.0
+007562,010,Gần,Gần,Gần,True,True,True,True,0.9999,1.0
+007563,010,Dữ,Dữ,Dữ,True,True,True,True,0.9918,0.96
+007564,010,Dữ,Dữ,Dữ,True,True,True,True,0.9462,0.5049
+007565,010,Dữ,Dữ,Dữ,True,True,True,True,0.9904,0.9527
+007566,010,Hiền,Hiền,Hiền,True,True,True,True,1.0,0.9999
+007567,010,Hiền,Hiền,Hiền,True,True,True,True,1.0,1.0
+007568,010,Thông minh,Thông minh,Thông minh,True,True,True,True,1.0,1.0
+007569,010,Thông minh,Thông minh,Thông minh,True,True,True,True,0.9989,0.998
+007570,010,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.996,0.9954
+007571,010,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.9462,0.9345
+007572,010,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,1.0,1.0
+007573,010,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,0.9993,0.9987
+007574,010,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,0.9999,0.9999
+007575,010,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,0.9968,0.9995
+007576,010,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,1.0,1.0
+007577,010,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.9887,0.9234
+007578,010,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.995,0.9834
+007579,010,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,0.8832,0.7436
+007580,010,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,1.0,0.9998
+007581,010,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,0.8963,0.9779
+007582,010,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9823,0.9725
+007583,010,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9999,0.9992
+007584,010,Mỹ,Mỹ,Con gà,True,True,False,True,0.8227,0.5922
+007585,010,Mỹ,Mỹ,Mỹ,True,True,True,True,0.9868,0.9534
+007586,010,Con chó,Con chó,Con chó,True,True,True,True,0.9991,0.9998
+007587,010,Con chó,Con chó,Con chó,True,True,True,True,0.9997,0.9994
+007588,010,Con mèo,Con mèo,Con mèo,True,True,True,True,1.0,1.0
+007589,010,Con mèo,Con mèo,Con mèo,True,True,True,True,0.9999,1.0
+007590,010,Con gà,Con gà,Con gà,True,True,True,True,0.9994,0.9996
+007591,010,Con gà,Con gà,Con gà,True,True,True,True,0.9705,0.8485
+007592,010,Con vịt,Con vịt,Con vịt,True,True,True,True,0.9962,0.9764
+007593,010,Con vịt,Con vịt,Con vịt,True,True,True,True,0.9974,0.9979
+007594,010,Con rùa,Con rùa,Con rùa,True,True,True,True,0.9347,0.9845
+007595,010,Con rùa,Con rùa,Con rùa,True,True,True,True,0.8962,0.9433
+007596,010,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,0.9998,0.9858
+007597,010,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,1.0,0.9994
+007598,010,Con trâu,Con trâu,Con trâu,True,True,True,True,1.0,1.0
+007599,010,Con trâu,Con trâu,Con trâu,True,True,True,True,0.9999,0.9999
+007600,010,Con bò,Con bò,Con bò,True,True,True,True,0.9999,0.9998
+007601,010,Con bò,Con bò,Con bò,True,True,True,True,1.0,1.0
+007602,010,Con dê,Con dê,Con dê,True,True,True,True,0.9882,0.8995
+007603,010,Con dê,Con dê,Con dê,True,True,True,True,0.9987,0.9998
+007604,010,Con dê,Con dê,Con dê,True,True,True,True,0.9986,1.0
+007605,010,Con heo,Con heo,Con heo,True,True,True,True,0.7801,0.78
+007606,010,Con heo,Màu trắng,Màu trắng,False,True,False,True,0.6645,0.8015
+007607,010,Con heo,Màu trắng,Màu trắng,False,True,False,True,0.8853,0.9839
+007608,010,Con heo,Màu trắng,Màu trắng,False,True,False,True,0.7172,0.8445
+007609,010,Màu đen,Màu đen,Màu đen,True,True,True,True,0.9974,0.9451
+007610,010,Màu đen,Màu đen,Màu đen,True,True,True,True,0.9963,0.9993
+007611,010,Màu trắng,Màu trắng,Màu trắng,True,True,True,True,0.9736,0.6613
+007612,010,Màu trắng,Màu trắng,Màu trắng,True,True,True,True,0.9956,0.9939
+007613,010,Màu đỏ,Màu đỏ,Màu hồng,True,True,False,True,0.8879,0.908
+007614,010,Màu đỏ,Màu đỏ,Màu đỏ,True,True,True,True,0.9995,0.9692
+007615,010,Màu cam,Màu cam,Màu cam,True,True,True,True,0.9999,1.0
+007616,010,Màu cam,Màu cam,Màu cam,True,True,True,True,1.0,1.0
+007617,010,Màu vàng,Thứ sáu,Thứ sáu,False,True,False,True,0.5018,0.5607
+007618,010,Màu vàng,Màu vàng,Màu vàng,True,True,True,True,0.5835,0.6648
+007619,010,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,1.0,1.0
+007620,010,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,1.0,1.0
+007621,010,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,1.0,1.0
+007622,010,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,0.9998,0.9999
+007623,010,Màu hồng,Màu hồng,Màu hồng,True,True,True,True,0.9982,0.997
+007624,010,Màu hồng,Màu hồng,Màu hồng,True,True,True,True,0.9996,0.9979
+007625,010,Màu tím,Màu tím,Màu tím,True,True,True,True,0.9666,0.898
+007626,010,Màu tím,Màu tím,Màu tím,True,True,True,True,0.9996,0.9917
+007627,010,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.7811,0.5691
+007628,010,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.9282,0.9321
+007629,010,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.887,0.8655
+007630,010,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.9777,0.9229
+007631,010,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,0.9873,0.9837
+007632,010,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,0.9983,0.9712
+007633,010,Quả mận,Quả mận,Quả mận,True,True,True,True,1.0,1.0
+007634,010,Quả mận,Quả mận,Quả mận,True,True,True,True,1.0,1.0
+007635,010,Quả dứa,Đồ dùng,Đồ dùng,False,True,False,True,0.9838,0.9884
+007636,010,Quả dứa,Quả dứa,Quả dứa,True,True,True,True,0.9096,0.8755
+007637,010,Quả đào,Quả đào,Quả đào,True,True,True,True,0.9159,0.8936
+007638,010,Quả đào,Quả đào,Quả đào,True,True,True,True,0.9776,0.8885
+007639,010,Quả đào,Quả đào,Quả đào,True,True,True,True,0.6095,0.7761
+007640,010,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,0.9993,0.9984
+007641,010,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,1.0,0.9999
+007642,010,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,1.0,1.0
+007643,010,Quả cam,Quả cam,Quả cam,True,True,True,True,0.6111,0.8519
+007644,010,Quả cam,Nhật Bản,Nhật Bản,False,True,False,False,0.918,0.9062
+007645,010,Quả bơ,Quả bơ,Quả xoài,True,True,False,True,0.479,0.5317
+007646,010,Quả bơ,Quả bơ,Quả xoài,True,True,False,True,0.8005,0.4795
+007647,010,Quả chuối,Quả chuối,Quả chuối,True,True,True,True,0.9803,0.9861
+007648,010,Quả chuối,Quả chuối,Quả chuối,True,True,True,True,0.9847,0.793
+007649,010,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,0.9999,1.0
+007650,010,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,0.9824,0.9917
+007651,010,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,0.9906,0.9799
+007652,010,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,1.0,1.0
+007653,010,Bố,Bố,Bố,True,True,True,True,0.3516,0.5922
+007654,010,Bố,Lười biếng,Lười biếng,False,False,False,False,0.3052,0.4359
+007655,010,Bố,Bố,Bố,True,True,True,True,0.9968,0.9991
+007656,010,Bố,Bố,Bố,True,True,True,True,0.9993,0.9989
+007657,010,Mẹ,Mẹ,Mẹ,True,True,True,True,0.9995,0.9999
+007658,010,Mẹ,Mẹ,Mẹ,True,True,True,True,0.9995,0.9995
+007659,010,Con trai,Con trai,Con trai,True,True,True,True,1.0,1.0
+007660,010,Con trai,Con trai,Con trai,True,True,True,True,1.0,1.0
+007661,010,Con gái,Con gái,Con gái,True,True,True,True,1.0,1.0
+007662,010,Con gái,Con gái,Con gái,True,True,True,True,1.0,1.0
+007663,010,Con gái,Con gái,Con gái,True,True,True,True,1.0,1.0
+007664,010,Vợ,Vợ,Vợ,True,True,True,True,1.0,1.0
+007665,010,Vợ,Vợ,Vợ,True,True,True,True,0.9992,0.9999
+007666,010,Chồng,Chồng,Chồng,True,True,True,True,0.9966,0.9991
+007667,010,Chồng,Chồng,Chồng,True,True,True,True,0.9975,0.9997
+007668,010,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9869,0.9877
+007669,010,Ông nội,Ông nội,Ông nội,True,True,True,True,0.939,0.9841
+007670,010,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9975,0.9996
+007671,010,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9957,0.9979
+007672,010,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9279,0.8121
+007673,010,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9999,0.9998
+007674,010,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9995,0.9992
+007675,010,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9963,0.9994
+007676,010,Ông ngoại,Ông ngoại,Ông ngoại,True,True,True,True,0.9959,0.9932
+007677,010,Ông ngoại,Ông ngoại,Ông ngoại,True,True,True,True,1.0,1.0
+007678,010,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.9999,0.9994
+007679,010,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.9996,0.9992
+007680,010,Ăn,Ăn,Ăn,True,True,True,True,0.9999,0.9999
+007681,010,Ăn,Ăn,Ăn,True,True,True,True,0.9994,0.9993
+007682,010,Uống,Uống,Uống,True,True,True,True,0.9902,0.9987
+007683,010,Uống,Uống,Uống,True,True,True,True,0.9999,0.9996
+007684,010,Xem,Chú ý,Chú ý,False,True,False,True,0.9423,0.8986
+007685,010,Xem,Chú ý,Chú ý,False,True,False,True,0.8823,0.7445
+007686,010,Xem,Chú ý,Chú ý,False,True,False,True,0.7542,0.8106
+007687,010,Xem,Xem,Xem,True,True,True,True,0.6556,0.7729
+007688,010,Xem,Xem,Xem,True,True,True,True,0.7731,0.7998
+007689,010,Thèm,Thèm,Thèm,True,True,True,True,0.9862,0.9828
+007690,010,Thèm,Thèm,Thèm,True,True,True,True,0.9892,0.9822
+007691,010,Mách,Mách,Mách,True,True,True,True,1.0,0.9999
+007692,010,Mách,Mách,Mách,True,True,True,True,1.0,1.0
+007693,010,Khóc,Chú ý,Chú,False,False,False,True,0.7513,0.7038
+007694,010,Khóc,Chú,Chú ý,False,True,False,True,0.4967,0.6822
+007695,010,Cười,Cười,Cười,True,True,True,True,0.9945,0.9662
+007696,010,Cười,Cười,Cười,True,True,True,True,0.9992,0.9979
+007697,010,Học,Học,Học,True,True,True,True,0.818,0.9851
+007698,010,Học,Học,Học,True,True,True,True,0.9979,0.9984
+007699,010,Dỗi,Dỗi,Dỗi,True,True,True,True,0.9998,0.9998
+007700,010,Dỗi,Dỗi,Dỗi,True,True,True,True,1.0,1.0
+007701,010,Chết,Chết,Chết,True,True,True,True,1.0,0.9998
+007702,010,Chết,Chết,Chết,True,True,True,True,0.9999,0.9999
+007703,010,Đi,Đi,Đi,True,True,True,True,1.0,1.0
+007704,010,Đi,Đi,Đi,True,True,True,True,0.9999,1.0
+007705,010,Chạy,Giặt đồ,Giặt đồ,False,True,False,True,0.9239,0.584
+007706,010,Chạy,Chạy,Chạy,True,True,True,True,0.9993,0.9994
+007707,010,Chạy,Giặt đồ,Chạy,False,True,True,True,0.789,0.5832
+007708,010,Bận,Bận,Bận,True,True,True,True,0.9287,0.3727
+007709,010,Bận,Bận,Bận,True,True,True,True,0.9744,0.8958
+007710,010,Hát,Hát,Hát,True,True,True,True,0.9977,0.9963
+007711,010,Hát,Hát,Hát,True,True,True,True,0.9858,0.9983
+007712,010,Hát,Hát,Hát,True,True,True,True,0.9434,0.9562
+007713,010,Hát,Hát,Hát,True,True,True,True,0.9797,0.6004
+007714,010,Múa,Múa,Múa,True,True,True,True,1.0,1.0
+007715,010,Múa,Múa,Múa,True,True,True,True,0.987,0.9983
+007716,010,Nấu,Nấu,Nấu,True,True,True,True,0.9999,0.9996
+007717,010,Nấu,Nấu,Nấu,True,True,True,True,1.0,0.9998
+007718,010,Nướng,Nướng,Nướng,True,True,True,True,0.9999,1.0
+007719,010,Nướng,Nướng,Nướng,True,True,True,True,0.9999,0.9999
+007720,010,Nhầm lẫn,Nhầm lẫn,Nhầm lẫn,True,True,True,True,0.8419,0.5964
+007721,010,Nhầm lẫn,Hát,Hát,False,True,False,True,0.6314,0.7829
+007722,010,Quan sát,Quan sát,Quan sát,True,True,True,True,0.9996,0.9995
+007723,010,Quan sát,Quan sát,Quan sát,True,True,True,True,0.8993,0.8401
+007724,010,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,1.0,1.0
+007725,010,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,0.9999,0.9998
+007726,010,Cắm trại,Cắm trại,Nhà,True,True,False,True,0.9995,0.8109
+007727,010,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,0.9996,0.9973
+007728,010,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,1.0,0.9999
+007729,010,Bắt chước,Bắt chước,Bắt chước,True,True,True,True,0.9859,0.9993
+007730,010,Bắt chước,Hát,Thứ tư,False,True,False,True,0.8607,0.4081
+007731,010,Bắt buộc,Bắt buộc,Bắt buộc,True,True,True,True,0.9981,0.9976
+007732,010,Bắt buộc,Bắt buộc,Bắt buộc,True,True,True,True,0.9998,0.999
+007733,010,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.9995,0.9983
+007734,010,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.999,1.0
+007735,010,Mua bán,Mua bán,Mua bán,True,True,True,True,0.9999,0.9994
+007736,010,Mua bán,Mua bán,Mua bán,True,True,True,True,0.9715,0.96
+007737,010,Không quen,Không quen,Không quen,True,True,True,True,1.0,1.0
+007738,010,Không quen,Không quen,Không quen,True,True,True,True,1.0,1.0
+007739,010,Không nên,Nên,Nên,False,True,False,True,0.985,0.9909
+007740,010,Không nên,Không nên,Không nên,True,True,True,True,0.9347,0.9352
+007741,010,Không cần,Không cần,Không cần,True,True,True,True,0.9901,0.9973
+007742,010,Không cần,Không cần,Không cần,True,True,True,True,0.9896,0.9967
+007743,010,Không cho,Không cho,Không cho,True,True,True,True,0.9999,0.9999
+007744,010,Không cho,Không cho,Không cho,True,True,True,True,1.0,1.0
+007745,010,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,0.9993,0.9999
+007746,010,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,1.0,1.0
+007747,010,Mặn,Mặn,Mặn,True,True,True,True,0.9998,0.9999
+007748,010,Mặn,Mặn,Mặn,True,True,True,True,0.6817,0.965
+007749,010,Mặn,Mặn,Mặn,True,True,True,True,0.9945,0.9975
+007750,010,Đắng,Đắng,Đắng,True,True,True,True,0.9991,0.9999
+007751,010,Đắng,Đắng,Đắng,True,True,True,True,0.9989,0.9979
+007752,010,Cay,Cay,Cay,True,True,True,True,0.9757,0.9585
+007753,010,Cay,Cay,Cay,True,True,True,True,0.9857,0.9985
+007754,010,Ngọt,Ngọt,Ngọt,True,True,True,True,1.0,0.9992
+007755,010,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9924,0.9887
+007756,010,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9626,0.9981
+007757,010,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9129,0.9186
+007758,010,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9869,0.9991
+007759,010,Đậm,Đậm,Đậm,True,True,True,True,0.999,0.9991
+007760,010,Đậm,Đậm,Đậm,True,True,True,True,0.997,0.9998
+007761,010,Nhạt,Nhạt,Nhạt,True,True,True,True,0.8131,0.7283
+007762,010,Nhạt,Bố,Bố,False,True,False,True,0.6409,0.6025
+007763,010,Nhạt,Bố,Bố,False,True,False,True,0.4667,0.5772
+007764,010,Nhạt,Nhạt,Nhạt,True,True,True,True,0.7315,0.81
+007765,010,Ngon miệng,Ngon miệng,Ngon miệng,True,True,True,True,1.0,1.0
+007766,010,Ngon miệng,Ngon miệng,Ngon miệng,True,True,True,True,1.0,1.0
+007767,010,Xấu (vật),Xấu (vật),Xấu (vật),True,True,True,True,0.9978,0.9999
+007768,010,Xấu (vật),Xấu (vật),Xấu (vật),True,True,True,True,1.0,0.9999
+007769,010,Đẹp (vật),Đẹp (vật),Mẹ,True,True,False,True,0.6491,0.9725
+007770,010,Đẹp (vật),Đẹp (vật),Đẹp (vật),True,True,True,True,0.9728,0.9893
+007771,010,Chật,Chật,Chật,True,True,True,True,0.9187,0.9633
+007772,010,Chật,Chật,Chật,True,True,True,True,0.9942,0.9971
+007773,010,Hẹp,Hẹp,Hẹp,True,True,True,True,1.0,0.9992
+007774,010,Hẹp,Hẹp,Hẹp,True,True,True,True,0.9992,0.9993
+007775,010,Rộng,Rộng,Rộng,True,True,True,True,0.7801,0.9259
+007776,010,Rộng,Rộng,Rộng,True,True,True,True,0.9998,1.0
+007777,010,Dài,Rộng,Rộng,False,True,False,True,0.5864,0.7035
+007778,010,Dài,Dài,Rộng,True,True,False,True,0.771,0.5718
+007779,010,Cao (người),Cao (người),Cao (người),True,True,True,True,1.0,1.0
+007780,010,Cao (người),Cao (người),Cao (người),True,True,True,True,0.999,1.0
+007781,010,Lùn,Lùn,Lùn,True,True,True,True,0.9995,0.9985
+007782,010,Lùn,Lùn,Lùn,True,True,True,True,0.9974,0.997
+007783,010,Lùn,Lùn,Lùn,True,True,True,True,0.998,0.9992
+007784,010,Ốm,Ốm,Ốm,True,True,True,True,1.0,1.0
+007785,010,Ốm,Ốm,Ốm,True,True,True,True,1.0,1.0
+007786,010,Mập,Mập,Mập,True,True,True,True,0.9999,0.9999
+007787,010,Mập,Mập,Mập,True,True,True,True,0.9985,0.9987
+007788,010,Ngoan,Ngoan,Ngoan,True,True,True,True,0.9926,0.9959
+007789,010,Ngoan,Ngoan,Ngoan,True,True,True,True,0.9999,0.9993
+007790,010,Hư,Hư,Hư,True,True,True,True,0.5948,0.7058
+007791,010,Hư,Hư,Hư,True,True,True,True,0.9998,0.9997
+007792,010,Hư,Hư,Hư,True,True,True,True,0.9915,0.9969
+007793,010,Hư,Hư,Hư,True,True,True,True,0.9975,0.9248
+007794,010,Khỏe,Khỏe,Khỏe,True,True,True,True,0.9908,0.9951
+007795,010,Khỏe,Khỏe,Khỏe,True,True,True,True,0.9395,0.8806
+007796,010,Mệt,Mệt,Mệt,True,True,True,True,1.0,1.0
+007797,010,Mệt,Mệt,Mệt,True,True,True,True,1.0,1.0
+007798,010,Đau,Đau,Đau,True,True,True,True,0.999,0.9556
+007799,010,Đau,Đau,Đau,True,True,True,True,0.9998,0.9997
+007800,010,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9993,0.9925
+007801,010,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9962,0.9842
+007802,010,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,1.0,1.0
+007803,010,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,1.0,1.0
+007804,010,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9999,0.9999
+007805,010,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,1.0,1.0
+007806,010,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,1.0,1.0
+007807,010,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,1.0,1.0
+007808,010,Thú vị,Xin,Rửa tay,False,True,False,True,0.8009,0.584
+007809,010,Thú vị,Thú vị,Thú vị,True,True,True,True,0.9999,0.9998
+007810,010,Thú vị,Thú vị,Thú vị,True,True,True,True,0.9921,0.9975
+007811,010,Thú vị,Thú vị,Thú vị,True,True,True,True,0.9518,0.9816
+007812,010,Hài hước,Hài hước,Hài hước,True,True,True,True,0.9999,0.9999
+007813,010,Hài hước,Hài hước,Hài hước,True,True,True,True,1.0,1.0
+007814,010,Dũng cảm,Dũng cảm,Dũng cảm,True,True,True,True,1.0,1.0
+007815,010,Dũng cảm,Mỹ,Mỹ,False,True,False,True,0.9997,0.7173
+007816,010,Dũng cảm,Dũng cảm,Dũng cảm,True,True,True,True,1.0,1.0
+007817,010,Sáng tạo,Sáng tạo,Sáng tạo,True,True,True,True,0.997,0.9586
+007818,010,Sáng tạo,Sáng tạo,Sáng tạo,True,True,True,True,0.9807,0.9706
+007819,010,Sáng tạo,Sáng tạo,Sáng tạo,True,True,True,True,1.0,1.0
+010423,014,Anh,Nhạt,Dễ,False,True,False,True,0.3813,0.4924
+010424,014,Anh,Nhạt,Dễ,False,True,False,True,0.5194,0.6082
+010425,014,Anh,Dễ,Anh,False,True,True,True,0.8314,0.592
+010426,014,Anh,Anh,Anh,True,True,True,True,0.3888,0.6137
+010427,014,Chị,Chị,Bút chì,True,True,False,True,0.3496,0.4612
+010428,014,Chị,Chị,Chị,True,True,True,True,0.927,0.7845
+010429,014,Chị,Chị,Chị,True,True,True,True,1.0,1.0
+010430,014,Em,Em,Em,True,True,True,True,0.997,0.9692
+010431,014,Em,Em,Em,True,True,True,True,0.9935,0.9912
+010432,014,Em,Em,Em,True,True,True,True,0.9998,0.9999
+010433,014,Em,Em,Em,True,True,True,True,0.4806,0.599
+010434,014,Em,Em,Em,True,True,True,True,0.9991,0.9963
+010435,014,Chú,Chú,Chú,True,True,True,True,0.9971,0.9917
+010436,014,Chú,Chú,Chú,True,True,True,True,0.9827,0.997
+010437,014,Cậu,Cậu,Cậu,True,True,True,True,0.9628,0.9841
+010438,014,Cậu,Cậu,Cậu,True,True,True,True,0.9994,0.9995
+010439,014,Bác,Kem,Chua,False,True,False,True,0.6048,0.5957
+010440,014,Bác,Già,Bác,False,False,True,True,0.7629,0.3692
+010441,014,Bác,Bác,Bác,True,True,True,True,0.9918,0.9912
+010442,014,Dì,Dì,Dì,True,True,True,True,0.8289,0.9573
+010443,014,Dì,Dì,Dì,True,True,True,True,1.0,1.0
+010444,014,Dì,Dì,Dì,True,True,True,True,0.9997,0.9306
+010445,014,Dì,Dì,Dì,True,True,True,True,0.9915,0.9843
+010446,014,Cô,Cô,Cô,True,True,True,True,0.8444,0.6751
+010447,014,Cô,Cô,Cô,True,True,True,True,0.9528,0.9547
+010448,014,Cháu,Cháu,Cháu,True,True,True,True,0.9573,0.7941
+010449,014,Cháu,Cháu,Cháu,True,True,True,True,0.9978,0.9875
+010450,014,Họ hàng,Họ hàng,Họ hàng,True,True,True,True,0.9926,0.9384
+010451,014,Họ hàng,Họ hàng,Họ hàng,True,True,True,True,0.9991,0.9991
+010452,014,Máy chiếu,Tháng năm,Máy chiếu,False,True,True,True,0.4698,0.709
+010453,014,Máy chiếu,Bình minh,Bình minh,False,True,False,True,0.7635,0.6832
+010454,014,Nồi cơm điện,Nồi cơm điện,Nồi cơm điện,True,True,True,True,0.8906,0.6338
+010455,014,Nồi cơm điện,Nồi cơm điện,Nồi cơm điện,True,True,True,True,0.9919,0.998
+010456,014,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.9955,0.9941
+010457,014,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.9972,0.9975
+010458,014,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,1.0,0.9999
+010459,014,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,0.9993,0.9994
+010460,014,Cái nồi,Cái nồi,Cái nồi,True,True,True,True,0.9425,0.9984
+010461,014,Cái nồi,Cái nồi,Cái nồi,True,True,True,True,0.6239,0.917
+010462,014,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,0.6322,0.9393
+010463,014,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,0.8368,0.8689
+010464,014,Tivi,Tivi,Tivi,True,True,True,True,0.5447,0.7696
+010465,014,Tivi,Từ chối,Tivi,False,True,True,True,0.5051,0.6136
+010466,014,Cái đèn,Cái đèn,Cái đèn,True,True,True,True,0.9995,0.9997
+010467,014,Cái đèn,Cái đèn,Cái đèn,True,True,True,True,0.8015,0.5216
+010468,014,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,1.0,1.0
+010469,014,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,1.0,1.0
+010470,014,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+010471,014,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+010472,014,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,1.0,1.0
+010473,014,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,1.0,1.0
+010474,014,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.9922,0.9759
+010475,014,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,1.0,0.9724
+010476,014,Tường,Tường,Tường,True,True,True,True,0.9965,0.9996
+010477,014,Tường,Tường,Tường,True,True,True,True,0.976,0.9685
+010478,014,Giường,Giường,Giường,True,True,True,True,0.9943,0.9996
+010479,014,Giường,Giường,Giường,True,True,True,True,0.9999,0.9999
+010480,014,Giường,Giường,Giường,True,True,True,True,0.9991,0.9997
+010481,014,Giường,Tết Âm lịch,Giường,False,True,True,True,0.2653,0.7156
+010482,014,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,0.9958,0.9971
+010483,014,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,0.9606,0.9668
+010484,014,Mền,Mền,Mền,True,True,True,True,0.9993,0.9998
+010485,014,Mền,Mền,Mền,True,True,True,True,1.0,1.0
+010486,014,Đồ dùng,Đồ dùng,Đồ dùng,True,True,True,True,0.9739,0.9951
+010487,014,Đồ dùng,Đồ dùng,Đồ dùng,True,True,True,True,0.9474,0.9816
+010488,014,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,0.9864,0.9989
+010489,014,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,0.9985,0.9999
+010490,014,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,1.0,1.0
+010491,014,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,0.998,0.9986
+010492,014,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,0.9986,0.9982
+010493,014,Tủ lạnh,Tủ lạnh,Đồ dùng,True,True,False,True,0.954,0.2393
+010494,014,Tủ lạnh,Tủ lạnh,Tủ lạnh,True,True,True,True,0.9939,0.8683
+010495,014,Thành phố,Thành phố,Thành phố,True,True,True,True,1.0,1.0
+010496,014,Thành phố,Thành phố,Thành phố,True,True,True,True,1.0,1.0
+010497,014,Tỉnh,Tỉnh,Tỉnh,True,True,True,True,1.0,1.0
+010498,014,Tỉnh,Tỉnh,Tỉnh,True,True,True,True,1.0,1.0
+010499,014,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,1.0
+010500,014,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,0.9999
+010501,014,Trường Cao đẳng,Trường Cao đẳng,Trường Cao đẳng,True,True,True,True,0.9998,0.9995
+010502,014,Trường Cao đẳng,Trường Cao đẳng,Trường Cao đẳng,True,True,True,True,0.9996,0.9979
+010503,014,Trường học,Trường học,Trường học,True,True,True,True,0.9992,0.9904
+010504,014,Trường học,Trường học,Trường học,True,True,True,True,0.9985,0.9984
+010505,014,Nhà,Nhà,Nhà,True,True,True,True,0.9992,0.9839
+010506,014,Nhà,Nhà,Nhà,True,True,True,True,1.0,1.0
+010507,014,Công ty,Công ty,Công ty,True,True,True,True,0.9938,0.9999
+010508,014,Công ty,Nhà,Nhà,False,True,False,True,0.5253,0.6067
+010509,014,Công viên,Công viên,Công viên,True,True,True,True,0.9985,0.9721
+010510,014,Công viên,Công viên,Công viên,True,True,True,True,0.9947,0.9971
+010511,014,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,1.0,1.0
+010512,014,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,0.998,0.9993
+010513,014,Quán cà phê,Quán cà phê,Quán cà phê,True,True,True,True,0.9998,0.9996
+010514,014,Quán cà phê,Quán cà phê,Quán cà phê,True,True,True,True,0.9965,0.9983
+010515,014,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,0.9995,0.999
+010516,014,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,0.9989,0.9996
+010517,014,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,0.9998,0.9999
+010518,014,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,1.0,1.0
+010519,014,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,1.0,1.0
+010520,014,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,0.9993,0.9995
+010521,014,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,0.9802,0.9694
+010522,014,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,0.9993,0.98
+010523,014,Chợ,Chợ,Chợ,True,True,True,True,0.9632,0.9924
+010524,014,Chợ,Chợ,Chợ,True,True,True,True,1.0,0.9967
+010525,014,Siêu thị,Siêu thị,Chợ,True,True,False,True,0.7649,0.7714
+010526,014,Siêu thị,Siêu thị,Siêu thị,True,True,True,True,0.7997,0.9863
+010527,014,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,0.9802,0.4317
+010528,014,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,0.9973,0.9518
+010529,014,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,0.9999,1.0
+010530,014,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,1.0,1.0
+010531,014,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,0.9998,0.9996
+010532,014,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,0.9994,0.9987
+010533,014,Mùa xuân,Mùa xuân,Mùa xuân,True,True,True,True,1.0,0.9992
+010534,014,Mùa xuân,Mùa xuân,Mùa xuân,True,True,True,True,1.0,1.0
+010535,014,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9911,0.9962
+010536,014,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.91,0.9621
+010537,014,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9991,0.9996
+010538,014,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9892,0.986
+010539,014,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,0.9999,0.9998
+010540,014,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,0.9999,0.9996
+010541,014,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,0.9999,0.9993
+010542,014,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,1.0,1.0
+010543,014,Mùa đông,Mùa đông,Mùa đông,True,True,True,True,0.9914,0.9989
+010544,014,Mùa đông,Mùa đông,Mùa đông,True,True,True,True,0.9798,0.9899
+010545,014,Mùa đông,Mạnh,Chạy,False,True,False,True,0.5129,0.6484
+010546,014,Mùa đông,Chạy,Chạy,False,False,False,False,0.8739,0.5803
+010547,014,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,1.0,0.9995
+010548,014,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,1.0,1.0
+010549,014,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,1.0,1.0
+010550,014,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,1.0,1.0
+010551,014,Nắng,Nắng,Nắng,True,True,True,True,0.9373,0.859
+010552,014,Nắng,Nắng,Nắng,True,True,True,True,0.977,0.9583
+010553,014,Nắng,Mùa hè,Mùa hè,False,True,False,True,0.7082,0.6034
+010554,014,Nắng,Nắng,Nắng,True,True,True,True,0.6617,0.621
+010555,014,Mưa,Mưa,Mưa,True,True,True,True,0.9673,0.8846
+010556,014,Mưa,Mưa,Mưa,True,True,True,True,0.9768,0.8796
+010557,014,Gió,Gió,Gió,True,True,True,True,0.9633,0.9804
+010558,014,Gió,Gió,Gió,True,True,True,True,0.9307,0.9803
+010559,014,Gió,Gió,Mẹ,True,True,False,True,0.9635,0.5285
+010560,014,Gió,Gió,Gió,True,True,True,True,0.9974,0.8929
+010561,014,Thứ hai,Chú ý,Chú ý,False,False,False,False,0.2582,0.3411
+010562,014,Thứ hai,Thứ hai,Thứ hai,True,True,True,True,0.9039,0.8499
+010563,014,Thứ ba,Cay,Xem,False,False,False,True,0.5495,0.7063
+010564,014,Thứ ba,Thứ ba,Thứ ba,True,True,True,True,0.9763,0.9809
+010565,014,Thứ tư,Dơ,Màu vàng,False,False,False,False,0.1685,0.188
+010566,014,Thứ tư,Thứ ba,Thứ ba,False,True,False,True,0.7063,0.8111
+010567,014,Thứ năm,Thứ năm,Thứ tư,True,True,False,True,0.6464,0.5642
+010568,014,Thứ năm,Thứ năm,Thứ năm,True,True,True,True,0.9645,0.9018
+010569,014,Thứ sáu,Màu vàng,Màu vàng,False,True,False,True,0.6442,0.5965
+010570,014,Thứ sáu,Thứ sáu,Kem,True,True,False,True,0.7769,0.4287
+010571,014,Thứ sáu,Màu vàng,Màu vàng,False,True,False,True,0.6761,0.727
+010572,014,Thứ sáu,Quả cam,Thứ sáu,False,True,True,True,0.4104,0.9683
+010573,014,Thứ sáu,Thứ sáu,Ăn,True,True,False,True,0.5547,0.7761
+010574,014,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.9564,0.3955
+010575,014,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.9934,0.5079
+010576,014,Chủ nhật,Rửa tay,Chủ nhật,False,True,True,True,0.4543,0.3715
+010577,014,Chủ nhật,Chủ nhật,Chủ nhật,True,True,True,True,0.9014,0.2843
+010578,014,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,1.0,1.0
+010579,014,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,0.9998,0.9963
+010580,014,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.9615,0.9998
+010581,014,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.9998,0.9902
+010582,014,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,True,True,True,True,1.0,1.0
+010583,014,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,True,True,True,True,1.0,1.0
+010584,014,Tháng một,Tháng một,Tháng một,True,True,True,True,0.9949,0.9982
+010585,014,Tháng một,Tháng một,Tháng một,True,True,True,True,0.9586,0.9729
+010586,014,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.9993,0.9998
+010587,014,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.9987,0.9993
+010588,014,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.9984,0.9962
+010589,014,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.9897,0.9964
+010590,014,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.9982,0.9987
+010591,014,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.9989,0.9982
+010592,014,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,0.9901,0.9411
+010593,014,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,0.9834,0.9905
+010594,014,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,0.994,0.9975
+010595,014,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,1.0,0.9996
+010596,014,Tháng bảy,Tháng bảy,Tháng bảy,True,True,True,True,0.9992,0.9997
+010597,014,Tháng bảy,Tháng bảy,Tháng bảy,True,True,True,True,0.9999,0.9876
+010598,014,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,0.9993,0.9994
+010599,014,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,1.0,1.0
+010600,014,Tháng chín,Tháng một,Tháng một,False,True,False,True,0.9834,0.9938
+010601,014,Tháng chín,Tháng,Tiếp tục,False,False,False,False,0.6222,0.7699
+010602,014,Tháng mười,Tháng bảy,Tháng bảy,False,True,False,True,0.5972,0.503
+010603,014,Tháng mười,Tháng bảy,Tháng mười,False,True,True,True,0.5344,0.5833
+010604,014,Tháng mười một,Tháng một,Tháng một,False,True,False,True,0.6179,0.5765
+010605,014,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.9739,0.9427
+010606,014,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,0.9815,0.5282
+010607,014,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,1.0,1.0
+010608,014,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,0.9997,0.9866
+010609,014,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,0.9934,0.5802
+010610,014,Ngày,Ngày,Ngày,True,True,True,True,1.0,0.9999
+010611,014,Ngày,Ngày,Ngày,True,True,True,True,1.0,0.9996
+010612,014,Ngày,Ngày,Ngày,True,True,True,True,1.0,1.0
+010613,014,Tháng,Thú vị,Thú vị,False,False,False,False,0.8839,0.7182
+010614,014,Tháng,Tháng,Nhà trọ,True,True,False,True,0.487,0.5034
+010615,014,Tháng,Tháng,Tháng,True,True,True,True,0.794,0.7469
+010616,014,Tháng,Tháng,Tháng,True,True,True,True,0.9974,0.9998
+010617,014,Năm,Làm việc,Làm việc,False,True,False,True,0.4983,0.9643
+010618,014,Năm,Chủ nhật,Chủ nhật,False,True,False,True,0.9178,0.9794
+010619,014,Giờ,Giờ,Giờ,True,True,True,True,0.7092,0.9816
+010620,014,Giờ,Giờ,Giờ,True,True,True,True,0.5973,0.9884
+010621,014,Phút,Phút,Phút,True,True,True,True,1.0,1.0
+010622,014,Phút,Phút,Phút,True,True,True,True,1.0,0.9998
+010623,014,Giây,Giây,Giây,True,True,True,True,0.7715,0.9962
+010624,014,Giây,Giây,Giây,True,True,True,True,0.9997,1.0
+010625,014,Bình minh,Bình minh,Bình minh,True,True,True,True,0.987,0.9427
+010626,014,Bình minh,Bình minh,Bình minh,True,True,True,True,0.9994,0.9988
+010627,014,Bình minh,Bình minh,Bình minh,True,True,True,True,0.9256,0.7092
+010628,014,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,1.0,1.0
+010629,014,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,1.0,1.0
+010630,014,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,1.0,1.0
+010631,014,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.9999,0.9995
+010632,014,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.9986,0.9985
+010633,014,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,0.9995,0.9999
+010634,014,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,0.9998,0.9999
+010635,014,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9768,0.9098
+010636,014,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9885,0.9996
+010637,014,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9182,0.8037
+010638,014,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,0.8885,0.9974
+010639,014,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,0.9996,0.9967
+010640,014,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,1.0,1.0
+010641,014,Bây giờ,Sách,Bây giờ,False,True,True,True,0.4171,0.6095
+010642,014,Bây giờ,Nhẹ,Nhẹ,False,True,False,True,0.8923,0.4385
+010643,014,Bây giờ,Nặng,Nặng,False,True,False,True,0.9758,0.5687
+010644,014,Bây giờ,Nhẹ,Nặng,False,True,False,True,0.549,0.9831
+010645,014,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9989,1.0
+010646,014,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9981,0.656
+010647,014,Trung thu,Trung thu,Trung thu,True,True,True,True,0.9677,0.9985
+010648,014,Trung thu,Trung thu,Trung thu,True,True,True,True,0.9982,0.8726
+010649,014,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,0.9999,0.9998
+010650,014,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,1.0,1.0
+010651,014,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9877,0.9349
+010652,014,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9996,0.9946
+010653,014,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+010654,014,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+010655,014,Thể dục (thể thao),Thể dục (thể thao),Thể dục (thể thao),True,True,True,True,0.9995,0.9813
+010656,014,Thể dục (thể thao),Thể dục (thể thao),Thể dục (thể thao),True,True,True,True,0.9999,0.9999
+010657,014,Bóng đá,Tàu hỏa,Tàu hỏa,False,True,False,True,0.8184,0.9484
+010658,014,Bóng đá,Tàu hỏa,Bóng đá,False,True,True,True,0.9896,0.5277
+010659,014,Cầu lông,Cầu lông,Cầu lông,True,True,True,True,0.9931,0.9996
+010660,014,Cầu lông,Cầu lông,Cầu lông,True,True,True,True,0.9997,0.9993
+010661,014,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,0.9293,0.9997
+010662,014,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,0.9987,0.9999
+010663,014,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.9494,0.8692
+010664,014,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.704,0.9765
+010665,014,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,0.9816,0.9986
+010666,014,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,1.0,1.0
+010667,014,Bơi lội,Bơi lội,Bơi lội,True,True,True,True,1.0,1.0
+010668,014,Bơi lội,Bơi lội,Bơi lội,True,True,True,True,0.9998,0.9994
+010669,014,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.9529,0.9572
+010670,014,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.9502,0.9152
+010671,014,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,1.0,1.0
+010672,014,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,0.9997,0.9996
+010673,014,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,0.9999,0.9998
+010674,014,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,1.0,1.0
+010675,014,Võ,Võ,Võ,True,True,True,True,0.9638,0.6946
+010676,014,Võ,Võ,Võ,True,True,True,True,0.9999,1.0
+010677,014,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9937,0.9976
+010678,014,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9997,0.9998
+010679,014,Nhảy cao,Nhảy cao,Nhảy cao,True,True,True,True,1.0,0.9876
+010680,014,Nhảy cao,Nhảy cao,Nhảy cao,True,True,True,True,1.0,0.9999
+010681,014,Đá cầu,Đá cầu,Đá cầu,True,True,True,True,0.9547,0.9965
+010682,014,Đá cầu,Đá cầu,Đá cầu,True,True,True,True,0.9836,0.8023
+010683,014,Gạo,Gạo,Gạo,True,True,True,True,1.0,0.9999
+010684,014,Gạo,Gạo,Gạo,True,True,True,True,1.0,0.9999
+010685,014,Thịt,Thịt,Thịt,True,True,True,True,0.8999,0.9835
+010686,014,Thịt,Thịt,Thịt,True,True,True,True,0.9736,0.9537
+010687,014,Xôi,Xôi,Xôi,True,True,True,True,0.9937,0.9938
+010688,014,Xôi,Xôi,Xôi,True,True,True,True,0.9819,0.9704
+010689,014,Xôi,Ướt,Ướt,False,True,False,True,0.9394,0.9315
+010690,014,Xôi,Ướt,Ướt,False,True,False,True,0.9621,0.8045
+010691,014,Bún,Bún,Bún,True,True,True,True,0.7781,0.9258
+010692,014,Bún,Bún,Bún,True,True,True,True,0.9067,0.9963
+010693,014,Phở,Phở,Phở,True,True,True,True,1.0,1.0
+010694,014,Phở,Phở,Phở,True,True,True,True,0.9999,1.0
+010695,014,Mì gói,Mì gói,Mì gói,True,True,True,True,0.9993,0.9985
+010696,014,Mì gói,Mì gói,Mì gói,True,True,True,True,0.9999,1.0
+010697,014,Mì gói,Mì gói,Mì gói,True,True,True,True,0.9953,0.9852
+010698,014,Bánh bao,Bánh bao,Bánh bao,True,True,True,True,0.994,0.9969
+010699,014,Bánh bao,Bánh bao,Bánh bao,True,True,True,True,0.6496,0.9809
+010700,014,Trứng,Trứng,Cái đèn,True,True,False,True,0.6517,0.7619
+010701,014,Trứng,Trứng,Trứng,True,True,True,True,0.9909,0.9851
+010702,014,Trứng,Trứng,Trứng,True,True,True,True,0.9936,0.9248
+010703,014,Trứng,Trứng,Trứng,True,True,True,True,0.9999,0.9998
+010704,014,Trứng,Trứng,Trứng,True,True,True,True,0.9922,0.9972
+010705,014,Bánh xèo,Cà phê,Xin lỗi,False,True,False,True,0.5645,0.5751
+010706,014,Bánh xèo,Xin lỗi,Bánh xèo,False,True,True,True,0.4798,0.8191
+010707,014,Kẹo,Kẹo,Kẹo,True,True,True,True,0.9998,0.9998
+010708,014,Kẹo,Kẹo,Kẹo,True,True,True,True,0.996,0.9934
+010709,014,Kem,Kem,Kem,True,True,True,True,0.9561,0.9841
+010710,014,Kem,Kem,Kem,True,True,True,True,0.987,0.924
+010711,014,Bánh chưng,Bánh chưng,Bánh chưng,True,True,True,True,0.7605,0.8978
+010712,014,Bánh chưng,Bánh tét,Bánh tét,False,True,False,True,0.8514,0.6632
+010713,014,Bánh chưng,Bánh tét,Bánh tét,False,True,False,False,0.7597,0.6782
+010714,014,Bánh chưng,Bánh tét,Bánh tét,False,True,False,True,0.9438,0.9185
+010715,014,Bánh tét,Bánh tét,Bánh tét,True,True,True,True,0.9682,0.7562
+010716,014,Bánh tét,Bánh tét,Bánh tét,True,True,True,True,0.9858,0.9842
+010717,014,Bánh tét,Đồng hồ đeo tay,Thịt,False,True,False,False,0.5544,0.6704
+010718,014,Bánh tét,Bánh tét,Bánh tét,True,True,True,True,0.9685,0.7891
+010719,014,Nước,Nước,Nước,True,True,True,True,0.9984,0.9996
+010720,014,Nước,Nước,Nước,True,True,True,True,0.9948,0.9947
+010721,014,Bia,Cay,Cay,False,False,False,False,0.454,0.6159
+010722,014,Bia,Bia,Bia,True,True,True,True,0.8483,0.6865
+010723,014,Rượu,Cay,Đau,False,False,False,True,0.6564,0.5021
+010724,014,Rượu,Rượu,Rượu,True,True,True,True,1.0,1.0
+010725,014,Cà phê,Cà phê,Cà phê,True,True,True,True,0.9567,0.9706
+010726,014,Cà phê,Cà phê,Xin lỗi,True,True,False,True,0.7861,0.7882
+010727,014,Trà,Quả dứa,Trà,False,True,True,True,0.4087,0.4462
+010728,014,Trà,Trà,Trà,True,True,True,True,0.985,0.9991
+010729,014,Sữa,Sữa,Sữa,True,True,True,True,0.9601,0.8696
+010730,014,Sữa,Sữa,Trà,True,True,False,True,0.5209,0.9361
+010731,014,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,0.9825,0.7701
+010732,014,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,0.9996,0.9993
+010733,014,Sách,Sách,Sách,True,True,True,True,0.9993,0.9818
+010734,014,Sách,Sách,Sách,True,True,True,True,0.9984,0.9988
+010735,014,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,0.9871,0.7554
+010736,014,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,0.6723,0.8745
+010737,014,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,1.0,1.0
+010738,014,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,0.9901,0.7673
+010739,014,Bút bi,Bút bi,Bút bi,True,True,True,True,0.8846,0.9103
+010740,014,Bút bi,Bút bi,Bút bi,True,True,True,True,0.9994,0.9995
+010741,014,Cục tẩy,Máy tính cầm tay,Cục tẩy,False,True,True,True,0.9433,0.7888
+010742,014,Cục tẩy,Tháng,Tháng,False,True,False,True,0.9006,0.7107
+010743,014,Bảng,Bảng,Bảng,True,True,True,True,0.9999,0.9999
+010744,014,Bảng,Bảng,Bảng,True,True,True,True,0.9998,1.0
+010745,014,Laptop,Laptop,Laptop,True,True,True,True,0.9792,0.9891
+010746,014,Laptop,Laptop,Laptop,True,True,True,True,0.9936,0.9668
+010747,014,Bút chì,Bút chì,Bút chì,True,True,True,True,0.9931,0.9941
+010748,014,Bút chì,Bút chì,Bút chì,True,True,True,True,0.9944,0.9977
+010749,014,Bút chì,Bút chì,Bút chì,True,True,True,True,0.9999,1.0
+010750,014,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.5568,0.9987
+010751,014,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.8952,0.9927
+010752,014,Ba lô,Ba lô,Ba lô,True,True,True,True,0.9908,0.8879
+010753,014,Ba lô,Làm bài tập,Làm bài tập,False,True,False,True,0.9763,0.4977
+010754,014,Vở,Vở,Vở,True,True,True,True,0.3824,0.5541
+010755,014,Vở,Vở,Vở,True,True,True,True,0.6552,0.9694
+010756,014,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.9999,0.9997
+010757,014,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.9996,0.9993
+010758,014,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,1.0,1.0
+010759,014,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,1.0,1.0
+010760,014,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,0.9985,0.9884
+010761,014,Máy tính cầm tay,Máy tính cầm tay,Máy tính cầm tay,True,True,True,True,0.9337,0.9965
+010762,014,Máy tính cầm tay,Máy tính cầm tay,Máy tính cầm tay,True,True,True,True,0.9842,0.9889
+010763,014,Máy tính cầm tay,Máy tính cầm tay,Máy tính cầm tay,True,True,True,True,0.9963,0.9923
+010764,014,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,0.9999,0.9999
+010765,014,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,0.9999,1.0
+010766,014,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9629,0.8596
+010767,014,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9997,0.9999
+010768,014,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,0.9998,0.9999
+010769,014,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,1.0,1.0
+010770,014,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,0.9985,0.999
+010771,014,Cái áo,Chú ý,Cho,False,False,False,False,0.1044,0.2605
+010772,014,Cái áo,Cái áo,Cái áo,True,True,True,True,0.9997,0.9992
+010773,014,Cái quần,Thấp (đồ vật),Sạch sẽ,False,False,False,False,0.4016,0.3755
+010774,014,Cái quần,Thơm,Thơm,False,False,False,False,0.9339,0.9269
+010775,014,Giày,Quả bơ,Quả bơ,False,True,False,True,0.467,0.5844
+010776,014,Giày,Quả bơ,Quả bơ,False,True,False,True,0.8153,0.8649
+010777,014,Giày,Giày,Giày,True,True,True,True,0.9997,0.9983
+010778,014,Đồng hồ đeo tay,Đồng hồ đeo tay,Đồng hồ đeo tay,True,True,True,True,0.9743,0.9554
+010779,014,Đồng hồ đeo tay,Đồng hồ đeo tay,Đồng hồ đeo tay,True,True,True,True,0.7564,0.5738
+010780,014,Áo thun,Áo thun,Áo thun,True,True,True,True,1.0,1.0
+010781,014,Áo thun,Áo thun,Áo thun,True,True,True,True,0.9998,0.9998
+010782,014,Áo thun,Áo thun,Áo thun,True,True,True,True,1.0,1.0
+010783,014,Quần thun,Quần thun,Quần thun,True,True,True,True,0.9985,0.9965
+010784,014,Quần thun,Quần thun,Quần thun,True,True,True,True,1.0,1.0
+010785,014,Quần thun,Quần thun,Quần thun,True,True,True,True,0.9905,0.9666
+010786,014,Dép,Dép,Dép,True,True,True,True,0.9994,0.9925
+010787,014,Dép,Dép,Dép,True,True,True,True,0.9997,0.9986
+010788,014,Túi xách,Túi xách,Túi xách,True,True,True,True,1.0,1.0
+010789,014,Túi xách,Túi xách,Túi xách,True,True,True,True,0.9998,0.9978
+010790,014,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,1.0,1.0
+010791,014,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,0.9998,0.9998
+010792,014,Quần tây,Quần tây,Quần tây,True,True,True,True,0.9374,0.8807
+010793,014,Quần tây,Nói,Quần tây,False,True,True,True,0.3223,0.3259
+010794,014,Quần tây,Quần tây,Quần tây,True,True,True,True,0.9997,1.0
+010795,014,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,0.9996,0.9987
+010796,014,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,1.0,0.9999
+010797,014,Dây chuyền,Dây chuyền,Dây chuyền,True,True,True,True,1.0,1.0
+010798,014,Dây chuyền,Dây chuyền,Dây chuyền,True,True,True,True,1.0,1.0
+010799,014,Mũ,Mũ,Mũ,True,True,True,True,1.0,1.0
+010800,014,Mũ,Mũ,Mũ,True,True,True,True,0.999,0.9999
+010801,014,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,1.0,0.9998
+010802,014,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,1.0,1.0
+010803,014,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9969,0.9968
+010804,014,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9982,0.9988
+010805,014,Đồ buộc tóc,Đồ buộc tóc,Đồ buộc tóc,True,True,True,True,1.0,0.9999
+010806,014,Đồ buộc tóc,Đồ buộc tóc,Đồ buộc tóc,True,True,True,True,1.0,1.0
+010807,014,Vòng tay,Vòng tay,Thú vị,True,True,False,True,0.8864,0.8252
+010808,014,Vòng tay,Vòng tay,Vòng tay,True,True,True,True,0.9991,0.9999
+010809,014,Vòng tay,Vòng tay,Vòng tay,True,True,True,True,1.0,1.0
+010810,014,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,0.9998,0.9994
+010811,014,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,0.9999,0.9998
+010812,014,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9869,0.9954
+010813,014,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9997,0.9985
+010814,014,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.6155,0.6673
+010815,014,Nghề nghiệp,Nghề nghiệp,Nghề nghiệp,True,True,True,True,0.9138,0.9912
+010816,014,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,1.0,1.0
+010817,014,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,1.0,1.0
+010818,014,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,0.9999,1.0
+010819,014,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,1.0,1.0
+010820,014,Y tá,Y tá,Y tá,True,True,True,True,0.9996,0.9997
+010821,014,Y tá,Y tá,Y tá,True,True,True,True,1.0,1.0
+010822,014,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,1.0,1.0
+010823,014,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,0.6277,0.7573
+010824,014,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,1.0,1.0
+010825,014,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,0.6421,0.9834
+010826,014,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,0.987,0.9928
+010827,014,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,1.0,1.0
+010828,014,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,0.9973,0.9964
+010829,014,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,1.0,1.0
+010830,014,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,1.0,1.0
+010831,014,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9991,0.9999
+010832,014,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9973,0.9994
+010833,014,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9996,0.9995
+010834,014,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,1.0,1.0
+010835,014,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,1.0,1.0
+010836,014,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9911,0.6243
+010837,014,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9986,0.9998
+010838,014,Ca sĩ,Ca sĩ,Ngủ,True,True,False,True,0.6065,0.5465
+010839,014,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9994,0.9981
+010840,014,Học sinh,Học sinh,Học sinh,True,True,True,True,1.0,0.9998
+010841,014,Học sinh,Học sinh,Học sinh,True,True,True,True,1.0,0.9907
+010842,014,Sinh viên,Sinh viên,Sinh viên,True,True,True,True,0.4969,0.7977
+010843,014,Sinh viên,Sinh viên,Sinh viên,True,True,True,True,0.9529,0.5765
+010844,014,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,0.9994,0.9448
+010845,014,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,0.9986,0.9923
+010846,014,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,0.9999,0.9974
+010847,014,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+010848,014,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+010849,014,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+010850,014,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+010851,014,Diễn viên,Diễn viên,Diễn viên,True,True,True,True,0.9995,0.6666
+010852,014,Diễn viên,Diễn viên,Diễn viên,True,True,True,True,0.915,0.6944
+010853,014,Nông dân,Nông dân,Mua bán,True,True,False,True,0.8762,0.8099
+010854,014,Nông dân,Nông dân,Nông dân,True,True,True,True,0.9993,0.9986
+010855,014,Luật sư,Luật sư,Luật sư,True,True,True,True,0.6475,0.8259
+010856,014,Luật sư,Luật sư,Luật sư,True,True,True,True,0.9963,0.9493
+010857,014,Thư ký,Mỹ,Mỹ,False,True,False,True,0.5219,0.889
+010858,014,Thư ký,Thư ký,Thư ký,True,True,True,True,0.9392,0.9937
+010859,014,Máy bay,Máy bay,Máy bay,True,True,True,True,0.9994,0.9997
+010860,014,Máy bay,Máy bay,Máy bay,True,True,True,True,0.9995,1.0
+010861,014,Trực thăng,Trực thăng,Trực thăng,True,True,True,True,0.4473,0.6692
+010862,014,Trực thăng,Gọi,Gọi,False,True,False,True,0.977,0.9533
+010863,014,Ô tô,Ô tô,Ô tô,True,True,True,True,0.9995,0.9999
+010864,014,Ô tô,Ô tô,Ô tô,True,True,True,True,0.9997,0.9992
+010865,014,Thuyền,Thuyền,Thuyền,True,True,True,True,0.9897,0.9745
+010866,014,Thuyền,Thuyền,Thuyền,True,True,True,True,1.0,1.0
+010867,014,Xe tải,Xe tải,Xe tải,True,True,True,True,0.9717,0.9967
+010868,014,Xe tải,Xe tải,Xe tải,True,True,True,True,0.9838,0.9942
+010869,014,Xe buýt,Xe buýt,Xe buýt,True,True,True,True,0.9995,0.999
+010870,014,Xe buýt,Xe buýt,Xe buýt,True,True,True,True,1.0,1.0
+010871,014,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,0.9999,0.9999
+010872,014,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,1.0,1.0
+010873,014,Taxi,Taxi,Taxi,True,True,True,True,0.9803,0.9505
+010874,014,Taxi,Taxi,Taxi,True,True,True,True,0.6698,0.7158
+010875,014,Taxi,Quả dứa,Quả dứa,False,True,False,True,0.8873,0.683
+010876,014,Taxi,Taxi,Taxi,True,True,True,True,0.9916,0.9992
+010877,014,Xe máy,Xe máy,Xe máy,True,True,True,True,1.0,1.0
+010878,014,Xe máy,Xe máy,Xe máy,True,True,True,True,0.9996,0.9987
+010879,014,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.9986,0.9985
+010880,014,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.9991,0.9986
+010881,014,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.982,0.9848
+010882,014,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.986,0.9951
+010883,014,Nghe,Nghe,Nghe,True,True,True,True,0.9943,0.9553
+010884,014,Nghe,Hôi,Hôi,False,False,False,False,0.6562,0.7141
+010885,014,Yêu thương,Chị,Chị,False,False,False,False,0.4022,0.6419
+010886,014,Yêu thương,Yêu thương,Yêu thương,True,True,True,True,0.9721,0.804
+010887,014,Viết,Viết,Viết,True,True,True,True,1.0,1.0
+010888,014,Viết,Viết,Viết,True,True,True,True,1.0,1.0
+010889,014,Khám bệnh,Khám bệnh,Khó,True,True,False,True,0.728,0.905
+010890,014,Khám bệnh,Khám bệnh,Khám bệnh,True,True,True,True,0.7707,0.7128
+010891,014,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.9621,0.969
+010892,014,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.9347,0.8052
+010893,014,Ngủ,Ngủ,Ngủ,True,True,True,True,0.9916,0.9618
+010894,014,Ngủ,Ngủ,Ngủ,True,True,True,True,0.9989,0.9957
+010895,014,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.9984,0.9932
+010896,014,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.9999,0.9998
+010897,014,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,0.9988,0.998
+010898,014,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,0.9997,0.9867
+010899,014,Muốn,Muốn,Muốn,True,True,True,True,0.942,0.9662
+010900,014,Muốn,Muốn,Muốn,True,True,True,True,0.902,0.9181
+010901,014,Muốn,Muốn,Muốn,True,True,True,True,0.8272,0.8306
+010902,014,Muốn,Muốn,Thích,True,True,False,True,0.5247,0.8953
+010903,014,Quen,Có,Quen,False,True,True,True,0.515,0.9875
+010904,014,Quen,Chìa khóa,Quen,False,True,True,True,0.5659,0.6412
+010905,014,Nói,Nói,Nói,True,True,True,True,0.9941,0.9864
+010906,014,Nói,Nói,Nói,True,True,True,True,0.9641,0.8113
+010907,014,Ghét,Ghét,Ghét,True,True,True,True,0.9933,0.9936
+010908,014,Ghét,Ghét,Ghét,True,True,True,True,0.9948,0.98
+010909,014,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.939,0.6942
+010910,014,Rửa tay,Tiếp tục,Tiếp tục,False,True,False,True,0.8866,0.6114
+010911,014,Xin,Xin,Xin,True,True,True,True,1.0,0.9996
+010912,014,Xin,Xin,Xin,True,True,True,True,1.0,1.0
+010913,014,Thức dậy,Màu nâu,Thức dậy,False,True,True,True,0.4893,0.6563
+010914,014,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.9965,0.9984
+010915,014,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.5252,0.7366
+010916,014,Thức dậy,Màu nâu,Thức dậy,False,True,True,True,0.7516,0.5188
+010917,014,Dừng lại,Dừng lại,Dừng lại,True,True,True,True,0.9508,0.8875
+010918,014,Dừng lại,Dừng lại,Tủ lạnh,True,True,False,True,0.5642,0.7788
+010919,014,Giặt đồ,Giặt đồ,Giặt đồ,True,True,True,True,0.9294,0.7471
+010920,014,Giặt đồ,Luật sư,Luật sư,False,True,False,True,0.9015,0.9291
+010921,014,Làm việc,Nghề nghiệp,Nghề nghiệp,False,True,False,True,0.91,0.9916
+010922,014,Làm việc,Làm việc,Làm việc,True,True,True,True,0.9077,0.8721
+010923,014,Làm việc,Làm việc,Làm việc,True,True,True,True,0.6355,0.5681
+010924,014,Làm việc,Nghề nghiệp,Nghề nghiệp,False,True,False,True,0.5256,0.5926
+010925,014,Làm việc,Nghề nghiệp,Làm việc,False,True,True,True,0.7415,0.944
+010926,014,Làm việc,Nghề nghiệp,Nghề nghiệp,False,True,False,True,0.8339,0.5779
+010927,014,Nên,Nên,Nên,True,True,True,True,0.9906,0.9941
+010928,014,Nên,Nên,Nên,True,True,True,True,0.9979,0.9961
+010929,014,Ngửi,Ngửi,Ngửi,True,True,True,True,0.9993,0.9982
+010930,014,Ngửi,Ngửi,Ngửi,True,True,True,True,0.9691,0.9932
+010931,014,Xin lỗi,Xin lỗi,Máy tính cầm tay,True,True,False,True,0.9983,0.5671
+010932,014,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.4155,0.5473
+010933,014,Đồng ý,Đồng ý,Đồng ý,True,True,True,True,0.9974,0.9956
+010934,014,Đồng ý,Cô,Đồng ý,False,True,True,True,0.5309,0.6707
+010935,014,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,0.9993,0.9886
+010936,014,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,1.0,1.0
+010937,014,Gọi,Trường học,Giới thiệu,False,True,False,False,0.4272,0.6906
+010938,014,Gọi,Giới thiệu,Giới thiệu,False,True,False,True,0.8541,0.7303
+010939,014,Chú ý,Chú ý,Chú ý,True,True,True,True,0.8975,0.96
+010940,014,Chú ý,Chú ý,Chú ý,True,True,True,True,0.9591,0.9114
+010941,014,Chú ý,Chú ý,Xem,True,True,False,True,0.8104,0.9733
+010942,014,Chú ý,Xem,Chú ý,False,True,True,True,0.5004,0.8474
+010943,014,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.99,0.996
+010944,014,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.9997,0.9978
+010945,014,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.9907,0.9953
+010946,014,Rửa chén,Xin lỗi,Xin lỗi,False,True,False,True,0.9735,0.9989
+010947,014,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.9943,0.999
+010948,014,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.999,0.9913
+010949,014,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9995,0.9999
+010950,014,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9991,0.9994
+010951,014,Cần,Cần,Cần,True,True,True,True,1.0,0.9999
+010952,014,Cần,Cần,Cần,True,True,True,True,0.9263,0.9853
+010953,014,Cần,Cần,Cần,True,True,True,True,0.9969,0.5538
+010954,014,Nếm,Nếm,Nếm,True,True,True,True,0.9667,0.9716
+010955,014,Nếm,Nếm,Nếm,True,True,True,True,0.9738,0.9983
+010956,014,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,1.0
+010957,014,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,0.9999
+010958,014,Từ chối,Từ chối,Từ chối,True,True,True,True,0.9991,0.9997
+010959,014,Từ chối,Từ chối,Từ chối,True,True,True,True,0.9996,0.9996
+010960,014,Từ chối,Từ chối,Từ chối,True,True,True,True,0.9997,0.9986
+010961,014,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9984,0.9997
+010962,014,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9955,0.9876
+010963,014,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,0.9979,0.9999
+010964,014,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,1.0,1.0
+010965,014,Hứa,Hứa,Hứa,True,True,True,True,0.9953,0.9885
+010966,014,Hứa,Hứa,Hứa,True,True,True,True,0.9998,0.9989
+010967,014,Thử,Thử,Sạch sẽ,True,True,False,True,0.5496,0.7913
+010968,014,Thử,Thử,Thử,True,True,True,True,0.9976,0.9967
+010969,014,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,1.0,0.9998
+010970,014,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,0.9769,1.0
+010971,014,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,1.0,1.0
+010972,014,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,1.0,1.0
+010973,014,Cho,Cho,Cho,True,True,True,True,0.7414,0.9246
+010974,014,Cho,Cho,Cho,True,True,True,True,0.7676,0.4004
+010975,014,Thích,Muốn,Anh,False,True,False,True,0.4125,0.5333
+010976,014,Thích,Thích,Thích,True,True,True,True,0.7106,0.8787
+010977,014,Thích,Thích,Thích,True,True,True,True,0.7985,0.6968
+010978,014,Thích,Thích,Thích,True,True,True,True,0.9482,0.9358
+010979,014,Thích,Thích,Thích,True,True,True,True,0.988,0.9771
+010980,014,Đọc,Đọc,Đọc,True,True,True,True,0.9998,1.0
+010981,014,Đọc,Đọc,Đọc,True,True,True,True,1.0,1.0
+010982,014,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,1.0,0.9995
+010983,014,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,0.9983,0.9995
+010984,014,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,1.0,1.0
+010985,014,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,1.0,0.9998
+010986,014,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9769,0.7748
+010987,014,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9809,0.9872
+010988,014,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,0.9992,0.9932
+010989,014,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,0.9998,0.9992
+010990,014,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,1.0,1.0
+010991,014,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,1.0,0.995
+010992,014,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,1.0,1.0
+010993,014,Tìm,Tìm,Tìm,True,True,True,True,0.9972,0.9995
+010994,014,Tìm,Tìm,Tìm,True,True,True,True,0.9995,0.9962
+010995,014,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9819,1.0
+010996,014,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9117,0.9822
+010997,014,Có,Có,Có,True,True,True,True,0.9145,0.9373
+010998,014,Có,Có,Có,True,True,True,True,0.9718,0.9318
+010999,014,Vâng lời,Vâng lời,Vâng lời,True,True,True,True,1.0,1.0
+011000,014,Vâng lời,Vâng lời,Vâng lời,True,True,True,True,0.9999,0.9998
+011001,014,Chua,Chua,Chua,True,True,True,True,0.8106,0.8239
+011002,014,Chua,Chua,Chua,True,True,True,True,0.7583,0.8806
+011003,014,Ngắn,Ngắn,Ngắn,True,True,True,True,0.5609,0.6349
+011004,014,Ngắn,Ngắn,Hẹp,True,True,False,True,0.671,0.8378
+011005,014,Ngu ngốc,Dở,Ngu ngốc,False,True,True,True,0.4301,0.6853
+011006,014,Ngu ngốc,Ngu ngốc,Ngu ngốc,True,True,True,True,0.9969,0.9982
+011007,014,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9975,0.9868
+011008,014,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9844,0.9852
+011009,014,Khó,Khó,Khó,True,True,True,True,0.9992,0.9994
+011010,014,Khó,Khó,Khó,True,True,True,True,1.0,0.9999
+011011,014,Ướt,Ướt,Ướt,True,True,True,True,0.9877,0.6299
+011012,014,Ướt,Xôi,Xôi,False,True,False,True,0.9198,0.7944
+011013,014,Ướt,Ướt,Ướt,True,True,True,True,0.9983,0.9996
+011014,014,Ướt,Ướt,Ướt,True,True,True,True,0.9904,0.9978
+011015,014,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+011016,014,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+011017,014,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9992,0.9958
+011018,014,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9991,0.9986
+011019,014,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9999,0.996
+011020,014,Rẻ,Rẻ,Rẻ,True,True,True,True,1.0,1.0
+011021,014,Đúng,Đúng,Ướt,True,True,False,True,0.9694,0.77
+011022,014,Đúng,Đúng,Đúng,True,True,True,True,0.9798,0.9383
+011023,014,Thơm,Thơm,Thơm,True,True,True,True,0.5443,0.6141
+011024,014,Thơm,Thơm,Thơm,True,True,True,True,0.8329,0.5848
+011025,014,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,0.9997,1.0
+011026,014,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,1.0,0.9999
+011027,014,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.8596,0.9843
+011028,014,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.5391,0.9969
+011029,014,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.9596,0.9762
+011030,014,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.995,0.9953
+011031,014,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9914,0.9991
+011032,014,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,1.0,0.9997
+011033,014,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9998,0.9999
+011034,014,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9999,0.9999
+011035,014,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,0.8519,0.7998
+011036,014,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,0.9999,0.9998
+011037,014,Khô,Khô,Khô,True,True,True,True,0.9989,0.9992
+011038,014,Khô,Khô,Tàu hỏa,True,True,False,True,0.9971,0.5222
+011039,014,Già,Già,Già,True,True,True,True,0.9759,0.9938
+011040,014,Già,Già,Già,True,True,True,True,0.9995,0.9997
+011041,014,Đắt,Đắt,Đắt,True,True,True,True,0.9977,0.998
+011042,014,Đắt,Đắt,Đắt,True,True,True,True,0.9999,0.9999
+011043,014,Sai,Sai,Sai,True,True,True,True,0.9496,0.3384
+011044,014,Sai,Sai,Sai,True,True,True,True,0.9531,0.9117
+011045,014,Hôi,Hôi,Hôi,True,True,True,True,0.9994,0.9971
+011046,014,Hôi,Hôi,Hôi,True,True,True,True,0.9998,0.9979
+011047,014,Thấp (đồ vật),Thấp (đồ vật),Thấp (đồ vật),True,True,True,True,0.9922,0.9272
+011048,014,Thấp (đồ vật),Thấp (đồ vật),Lùn,True,True,False,True,0.5185,0.3373
+011049,014,Dơ,Dơ,Dơ,True,True,True,True,0.6009,0.8162
+011050,014,Dơ,Con heo,Dơ,False,True,True,True,0.5025,0.4419
+011051,014,Yên tĩnh,Yên tĩnh,Yên tĩnh,True,True,True,True,0.8875,0.9896
+011052,014,Yên tĩnh,Yên tĩnh,Yên tĩnh,True,True,True,True,0.9069,0.7626
+011053,014,Mạnh,Mạnh,Mạnh,True,True,True,True,0.9991,0.9998
+011054,014,Mạnh,Mạnh,Mùa đông,True,True,False,True,0.6628,0.6654
+011055,014,Ấm,Ấm,Ấm,True,True,True,True,0.9729,0.5577
+011056,014,Ấm,Ấm,Ấm,True,True,True,True,0.9998,0.9993
+011057,014,Cũ,Cũ,Cũ,True,True,True,True,1.0,0.9999
+011058,014,Cũ,Cũ,Cũ,True,True,True,True,0.9988,0.9986
+011059,014,Giàu,Giàu,Giàu,True,True,True,True,0.9973,0.99
+011060,014,Giàu,Giàu,Giàu,True,True,True,True,1.0,1.0
+011061,014,Sớm,Sớm,Sớm,True,True,True,True,0.8518,0.5795
+011062,014,Sớm,Sớm,Sớm,True,True,True,True,0.9197,0.9287
+011063,014,Tham lam,Tham lam,Tham lam,True,True,True,True,0.9687,0.862
+011064,014,Tham lam,Tham lam,Tham lam,True,True,True,True,0.9832,0.9985
+011065,014,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,0.9999,1.0
+011066,014,Hay (khen),Hay (khen),Thứ sáu,True,True,False,True,0.9614,0.9684
+011067,014,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,0.9999,1.0
+011068,014,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,0.999,0.9834
+011069,014,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,0.9352,0.9051
+011070,014,Nặng,Nặng,Nặng,True,True,True,True,0.9999,0.9948
+011071,014,Nặng,Nặng,Nặng,True,True,True,True,0.9989,0.9979
+011072,014,Nặng,Nặng,Nặng,True,True,True,True,0.9998,1.0
+011073,014,Nặng,Nặng,Nặng,True,True,True,True,1.0,0.9995
+011074,014,Mềm,Mềm,Mềm,True,True,True,True,0.9999,0.9997
+011075,014,Mềm,Mềm,Mềm,True,True,True,True,0.982,0.9819
+011076,014,Yếu,Yếu,Yếu,True,True,True,True,0.8369,0.9802
+011077,014,Yếu,Yếu,Yếu,True,True,True,True,0.9453,0.9299
+011078,014,Nóng,Nóng,Nóng,True,True,True,True,0.9901,0.9709
+011079,014,Nóng,Nóng,Nóng,True,True,True,True,0.9823,0.9846
+011080,014,Mới,Mới,Mới,True,True,True,True,0.9954,0.9263
+011081,014,Mới,Mới,Mới,True,True,True,True,1.0,0.9998
+011082,014,Nghèo,Nghèo,Nghèo,True,True,True,True,0.9983,0.7546
+011083,014,Nghèo,Nghèo,Nghèo,True,True,True,True,0.9941,0.9959
+011084,014,Trễ,Trễ,Trễ,True,True,True,True,0.9358,0.9482
+011085,014,Trễ,Trễ,Trễ,True,True,True,True,0.9936,0.9862
+011086,014,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,1.0,0.998
+011087,014,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,1.0,1.0
+011088,014,Dở,Dở,Dở,True,True,True,True,0.9995,0.9998
+011089,014,Dở,Dở,Dở,True,True,True,True,0.9927,0.9406
+011090,014,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,0.9999,0.9986
+011091,014,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,1.0,0.9999
+011092,014,Nhẹ,Nhẹ,Nhẹ,True,True,True,True,0.8895,0.5495
+011093,014,Nhẹ,Nặng,Nhẹ,False,True,True,True,0.8608,0.5734
+011094,014,Nhẹ,Nhẹ,Nhẹ,True,True,True,True,0.7871,0.7927
+011095,014,Nhẹ,Nặng,Nhẹ,False,True,True,True,0.6635,0.7108
+011096,014,Nhẹ,Bây giờ,Bây giờ,False,True,False,True,0.6197,0.9495
+011097,014,Cứng,Cứng,Cứng,True,True,True,True,0.9977,0.9973
+011098,014,Cứng,Cứng,Cứng,True,True,True,True,1.0,0.9987
+011099,014,Dễ,Dễ,Dễ,True,True,True,True,0.953,0.9756
+011100,014,Dễ,Dễ,Dễ,True,True,True,True,0.9946,0.9588
+011101,014,Dễ,Dễ,Dễ,True,True,True,True,0.8643,0.9655
+011102,014,Dễ,Dễ,Dễ,True,True,True,True,0.8791,0.8339
+011103,014,Lạnh,Lạnh,Lạnh,True,True,True,True,0.9454,0.9389
+011104,014,Lạnh,Lạnh,Lạnh,True,True,True,True,0.8484,0.8178
+011105,014,Lạnh,Chạy,Chạy,False,True,False,True,0.6762,0.9788
+011106,014,Lạnh,Chạy,Chạy,False,True,False,True,0.6119,0.4895
+011107,014,Xa,Xa,Xa,True,True,True,True,0.991,0.999
+011108,014,Xa,Xa,Xa,True,True,True,True,0.9975,0.9985
+011109,014,Gần,Gần,Gần,True,True,True,True,0.9976,0.9994
+011110,014,Gần,Gần,Gần,True,True,True,True,0.9997,0.9999
+011111,014,Dữ,Nếm,Nếm,False,True,False,True,0.9681,0.8714
+011112,014,Dữ,Nếm,Nếm,False,True,False,True,0.8659,0.8854
+011113,014,Hiền,Hiền,Hiền,True,True,True,True,0.9985,0.9975
+011114,014,Hiền,Hiền,Hiền,True,True,True,True,0.9997,0.998
+011115,014,Thông minh,Thông minh,Thông minh,True,True,True,True,0.9982,0.9995
+011116,014,Thông minh,Thông minh,Thông minh,True,True,True,True,1.0,1.0
+011117,014,Thông minh,Thông minh,Thông minh,True,True,True,True,0.9999,0.9998
+011118,014,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.7553,0.8493
+011119,014,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.9877,0.9934
+011120,014,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,0.9967,0.7927
+011121,014,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,1.0,0.9998
+011122,014,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,1.0,1.0
+011123,014,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,0.9999,0.997
+011124,014,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,1.0,1.0
+011125,014,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.9918,0.9833
+011126,014,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.9545,0.9879
+011127,014,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,0.9626,0.8223
+011128,014,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,0.997,0.9981
+011129,014,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9999,1.0
+011130,014,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9999,1.0
+011131,014,Mỹ,Tháng một,Mỹ,False,True,True,True,0.9042,0.5475
+011132,014,Mỹ,Thư ký,Dũng cảm,False,True,False,True,0.4547,0.8538
+011133,014,Con chó,Con chó,Con chó,True,True,True,True,0.9997,0.9999
+011134,014,Con chó,Con chó,Con chó,True,True,True,True,0.9966,0.898
+011135,014,Con mèo,Con mèo,Con mèo,True,True,True,True,1.0,1.0
+011136,014,Con mèo,Con mèo,Con mèo,True,True,True,True,0.9998,0.9995
+011137,014,Con gà,Con gà,Con gà,True,True,True,True,0.9439,0.7151
+011138,014,Con gà,Con gà,Con gà,True,True,True,True,0.9264,0.9973
+011139,014,Con vịt,Uống,Uống,False,True,False,False,0.3528,0.3759
+011140,014,Con vịt,Con vịt,Con vịt,True,True,True,True,0.9981,0.9978
+011141,014,Con rùa,Con rùa,Con rùa,True,True,True,True,0.8815,0.9925
+011142,014,Con rùa,Con rùa,Con rùa,True,True,True,True,0.9996,0.9988
+011143,014,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,0.9999,1.0
+011144,014,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,0.9997,1.0
+011145,014,Con trâu,Con trâu,Con trâu,True,True,True,True,1.0,1.0
+011146,014,Con trâu,Con trâu,Con trâu,True,True,True,True,1.0,0.9999
+011147,014,Con bò,Con bò,Con bò,True,True,True,True,1.0,0.9999
+011148,014,Con bò,Con bò,Con bò,True,True,True,True,0.9999,1.0
+011149,014,Con dê,Con dê,Con dê,True,True,True,True,0.9203,0.8509
+011150,014,Con dê,Con dê,Con dê,True,True,True,True,0.8317,0.813
+011151,014,Con heo,Con heo,Con heo,True,True,True,True,0.592,0.7443
+011152,014,Con heo,Con heo,Con heo,True,True,True,True,0.8679,0.8848
+011153,014,Màu đen,Ngu ngốc,Ngu ngốc,False,True,False,True,0.5111,0.5069
+011154,014,Màu đen,Màu đen,Màu đen,True,True,True,True,0.9994,0.9971
+011155,014,Màu trắng,Màu trắng,Màu trắng,True,True,True,True,0.9782,0.9701
+011156,014,Màu trắng,Màu trắng,Màu trắng,True,True,True,True,0.9962,0.9792
+011157,014,Màu đỏ,Cay,Bận,False,False,False,False,0.4157,0.6548
+011158,014,Màu đỏ,Màu đỏ,Màu đỏ,True,True,True,True,0.9641,0.9753
+011159,014,Màu cam,Màu cam,Màu cam,True,True,True,True,0.9999,1.0
+011160,014,Màu cam,Màu cam,Màu cam,True,True,True,True,1.0,1.0
+011161,014,Màu vàng,Màu vàng,Màu vàng,True,True,True,True,0.333,0.7937
+011162,014,Màu vàng,Màu vàng,Màu vàng,True,True,True,True,0.9446,0.9919
+011163,014,Màu vàng,Già,Già,False,True,False,True,0.9643,0.9141
+011164,014,Màu vàng,Màu vàng,Màu vàng,True,True,True,True,0.9755,0.9879
+011165,014,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,0.9988,0.9994
+011166,014,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,1.0,1.0
+011167,014,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,1.0,0.9999
+011168,014,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,1.0,1.0
+011169,014,Màu hồng,Kem,Chú ý,False,False,False,False,0.3424,0.5207
+011170,014,Màu hồng,Màu hồng,Màu hồng,True,True,True,True,0.9978,0.9893
+011171,014,Màu tím,Màu tím,Học,True,True,False,False,0.8848,0.3929
+011172,014,Màu tím,Màu tím,Màu tím,True,True,True,True,0.9959,0.9978
+011173,014,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.9369,0.8904
+011174,014,Màu nâu,Màu nâu,Thức dậy,True,True,False,True,0.5302,0.5426
+011175,014,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,0.975,0.9851
+011176,014,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,1.0,1.0
+011177,014,Quả mận,Quả mận,Quả mận,True,True,True,True,0.9134,0.9911
+011178,014,Quả mận,Quả mận,Quả mận,True,True,True,True,1.0,1.0
+011179,014,Quả dứa,Quả dứa,Đồ dùng,True,True,False,True,0.6914,0.7578
+011180,014,Quả dứa,Quả dứa,Quả dứa,True,True,True,True,0.9625,0.9759
+011181,014,Quả đào,Quả đào,Quả đào,True,True,True,True,0.9997,0.9994
+011182,014,Quả đào,Quả đào,Quả đào,True,True,True,True,0.999,0.9986
+011183,014,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,1.0,1.0
+011184,014,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,1.0,1.0
+011185,014,Quả cam,Quả cam,Quả cam,True,True,True,True,1.0,1.0
+011186,014,Quả cam,Quả cam,Quả cam,True,True,True,True,1.0,1.0
+011187,014,Quả bơ,Quả bơ,Quả bơ,True,True,True,True,0.3909,0.4664
+011188,014,Quả bơ,Quả xoài,Dừng lại,False,True,False,False,0.6335,0.5029
+011189,014,Quả chuối,Quả chuối,Quả chuối,True,True,True,True,0.6615,0.8724
+011190,014,Quả chuối,Mùa xuân,Quả chuối,False,True,True,True,0.6986,0.7857
+011191,014,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,0.9998,0.9985
+011192,014,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,0.9983,0.9825
+011193,014,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,0.9982,0.9925
+011194,014,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,0.9915,0.9643
+011195,014,Bố,Bố,Bố,True,True,True,True,0.5922,0.3154
+011196,014,Bố,Bố,Bố,True,True,True,True,0.8783,0.9526
+011197,014,Mẹ,Mẹ,Mẹ,True,True,True,True,0.9242,0.4227
+011198,014,Mẹ,Mẹ,Mẹ,True,True,True,True,0.5423,0.5098
+011199,014,Con trai,Con trai,Con trai,True,True,True,True,0.9984,0.9928
+011200,014,Con trai,Con trai,Con trai,True,True,True,True,0.9993,0.9981
+011201,014,Con trai,Con trai,Con trai,True,True,True,True,1.0,0.9999
+011202,014,Con gái,Con gái,Con gái,True,True,True,True,0.9806,0.9267
+011203,014,Con gái,Con gái,Con gái,True,True,True,True,0.9957,0.995
+011204,014,Vợ,Vợ,Vợ,True,True,True,True,0.9929,0.6108
+011205,014,Vợ,Vợ,Vợ,True,True,True,True,0.9957,0.7668
+011206,014,Chồng,Chồng,Chồng,True,True,True,True,0.59,0.2716
+011207,014,Chồng,Quả dứa,Quán cà phê,False,True,False,True,0.4263,0.3726
+011208,014,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9857,0.9969
+011209,014,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9993,0.9999
+011210,014,Bà nội,Bà nội,Bà nội,True,True,True,True,0.6744,0.7597
+011211,014,Bà nội,Bà nội,Bà nội,True,True,True,True,1.0,0.9999
+011212,014,Ông ngoại,Ông ngoại,Kem,True,True,False,True,0.9965,0.7589
+011213,014,Ông ngoại,Ông ngoại,Ông ngoại,True,True,True,True,0.9999,0.9955
+011214,014,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.6732,0.8661
+011215,014,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.9999,0.9993
+011216,014,Ăn,Chua,Bận,False,False,False,False,0.7027,0.3041
+011217,014,Ăn,Ăn,Ăn,True,True,True,True,0.9986,0.9925
+011218,014,Uống,Uống,Uống,True,True,True,True,0.4895,0.7075
+011219,014,Uống,Uống,Uống,True,True,True,True,0.9691,0.5452
+011220,014,Xem,Chú ý,Xem,False,True,True,True,0.9403,0.5151
+011221,014,Xem,Xem,Khóc,True,True,False,True,0.8138,0.3623
+011222,014,Xem,Xem,Xem,True,True,True,True,0.5495,0.8362
+011223,014,Xem,Chú ý,Xem,False,True,True,True,0.7504,0.8517
+011224,014,Thèm,Nếm,Nếm,False,True,False,True,0.5091,0.559
+011225,014,Thèm,Thèm,Thèm,True,True,True,True,0.9034,0.6793
+011226,014,Mách,Viết,Quả dâu,False,True,False,True,0.7578,0.4321
+011227,014,Mách,Mách,Mách,True,True,True,True,0.9758,0.9813
+011228,014,Khóc,Chú ý,Chú ý,False,False,False,True,0.6007,0.7674
+011229,014,Khóc,Chú ý,Chú ý,False,True,False,True,0.857,0.7622
+011230,014,Cười,Uống,Uống,False,True,False,True,0.5064,0.3198
+011231,014,Cười,Cười,Cười,True,True,True,True,0.9317,0.9453
+011232,014,Học,Học,Yêu thương,True,True,False,False,0.5015,0.457
+011233,014,Học,Học,Học,True,True,True,True,0.9496,0.9885
+011234,014,Dỗi,Dỗi,Dỗi,True,True,True,True,0.9978,0.9998
+011235,014,Dỗi,Dỗi,Dỗi,True,True,True,True,1.0,0.9985
+011236,014,Chết,Chết,Chết,True,True,True,True,0.9997,0.9967
+011237,014,Chết,Chết,Chết,True,True,True,True,0.9926,0.9874
+011238,014,Đi,Đi,Đi,True,True,True,True,0.9535,0.5202
+011239,014,Đi,Đi,Đi,True,True,True,True,1.0,0.9999
+011241,014,Chạy,Chạy,Chạy,True,True,True,True,0.994,0.9885
+011242,014,Chạy,Chạy,Chạy,True,True,True,True,0.8857,0.9659
+011243,014,Bận,Học,Bận,False,True,True,True,0.8538,0.4531
+011244,014,Bận,Bận,Bận,True,True,True,True,0.634,0.6987
+011245,014,Hát,Hát,Nhầm lẫn,True,True,False,True,0.6548,0.5849
+011246,014,Hát,Hát,Hát,True,True,True,True,0.6172,0.6086
+011247,014,Hát,Hát,Hát,True,True,True,True,0.875,0.7228
+011248,014,Hát,Hát,Ăn,True,True,False,True,0.5148,0.9578
+011249,014,Múa,Múa,Múa,True,True,True,True,0.9998,1.0
+011250,014,Múa,Múa,Múa,True,True,True,True,1.0,1.0
+011251,014,Nấu,Nấu,Nấu,True,True,True,True,0.9997,0.9995
+011252,014,Nấu,Nấu,Nấu,True,True,True,True,0.9993,0.9987
+011253,014,Nướng,Nướng,Hay (khen),True,True,False,True,0.9669,0.6636
+011254,014,Nướng,Nướng,Nướng,True,True,True,True,0.9586,0.8258
+011255,014,Nhầm lẫn,Nhầm lẫn,Nhầm lẫn,True,True,True,True,0.4307,0.4572
+011256,014,Nhầm lẫn,Ăn,Ăn,False,True,False,True,0.3786,0.7477
+011257,014,Quan sát,Quan sát,Tìm,True,True,False,True,0.8111,0.5151
+011258,014,Quan sát,Quan sát,Quan sát,True,True,True,True,0.9997,0.9986
+011259,014,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,1.0,1.0
+011260,014,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,0.9998,0.9999
+011261,014,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,0.9284,0.6384
+011262,014,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,0.9998,0.9819
+011263,014,Bắt chước,Bắt chước,Bắt chước,True,True,True,True,0.9998,0.9995
+011264,014,Bắt chước,Bắt chước,Bắt chước,True,True,True,True,0.9998,1.0
+011265,014,Bắt buộc,Gọi,Gọi,False,True,False,True,0.5985,0.7009
+011266,014,Bắt buộc,Bắt buộc,Bắt buộc,True,True,True,True,0.9958,0.5418
+011267,014,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.9627,0.656
+011268,014,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.9996,0.9998
+011269,014,Mua bán,Mua bán,Mua bán,True,True,True,True,0.9817,0.9627
+011270,014,Mua bán,Quả dứa,Mua bán,False,True,True,True,0.2485,0.9965
+011271,014,Không quen,Không quen,Không quen,True,True,True,True,0.9999,0.9998
+011272,014,Không quen,Không quen,Không quen,True,True,True,True,1.0,1.0
+011273,014,Không nên,Không nên,Không nên,True,True,True,True,0.9695,0.903
+011274,014,Không nên,Nên,Nên,False,True,False,True,0.6492,0.823
+011275,014,Không cần,Không cần,Không cần,True,True,True,True,0.9982,0.8918
+011276,014,Không cần,Không cần,Không cần,True,True,True,True,0.9921,0.909
+011277,014,Không cho,Không cho,Không cho,True,True,True,True,0.9858,0.7774
+011278,014,Không cho,Không cho,Không cho,True,True,True,True,0.9484,0.8894
+011279,014,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,0.6282,0.5988
+011280,014,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,1.0,0.9998
+011281,014,Mặn,Mặn,Mặn,True,True,True,True,0.9988,0.9994
+011282,014,Mặn,Mặn,Mặn,True,True,True,True,0.9997,0.9996
+011283,014,Đắng,Chết,Chết,False,True,False,True,0.3619,0.6662
+011284,014,Đắng,Đắng,Đắng,True,True,True,True,0.9153,0.8991
+011285,014,Cay,Cay,Cay,True,True,True,True,0.998,0.9927
+011286,014,Cay,Cay,Cay,True,True,True,True,0.9784,0.8759
+011287,014,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9809,0.9746
+011288,014,Ngọt,Ngọt,Ngọt,True,True,True,True,0.991,0.9955
+011289,014,Ngọt,Ngọt,Chú ý,True,True,False,True,0.9576,0.5277
+011290,014,Ngọt,Ngọt,Ngọt,True,True,True,True,0.997,0.9996
+011291,014,Đậm,Đậm,Đậm,True,True,True,True,0.9125,0.9894
+011292,014,Đậm,Chủ nhật,Quả mận,False,True,False,True,0.1993,0.6984
+011293,014,Nhạt,Dễ,Anh,False,True,False,True,0.4963,0.4113
+011294,014,Nhạt,Nhạt,Nhạt,True,True,True,True,0.6703,0.6358
+011295,014,Nhạt,Anh,Dễ,False,True,False,True,0.3566,0.5718
+011296,014,Nhạt,Dễ,Thơm,False,True,False,True,0.7626,0.4996
+011297,014,Ngon miệng,Ngon miệng,Ngon miệng,True,True,True,True,0.9973,0.9982
+011298,014,Ngon miệng,Ngon miệng,Ngon miệng,True,True,True,True,0.999,0.9991
+011299,014,Xấu (vật),Hôi,Hôi,False,True,False,True,0.998,0.81
+011300,014,Xấu (vật),Hôi,Hôi,False,True,False,True,0.8817,0.6563
+011301,014,Đẹp (vật),Đẹp (vật),Đẹp (vật),True,True,True,True,0.9208,0.4835
+011302,014,Đẹp (vật),Đẹp (vật),Đẹp (vật),True,True,True,True,0.9673,0.6861
+011303,014,Chật,Chật,Quả mận,True,True,False,True,0.4506,0.49
+011304,014,Chật,Chật,Chật,True,True,True,True,0.4691,0.6768
+011305,014,Hẹp,Hẹp,Hẹp,True,True,True,True,0.9867,0.9356
+011306,014,Hẹp,Hẹp,Hẹp,True,True,True,True,0.998,0.9978
+011307,014,Rộng,Rộng,Rộng,True,True,True,True,0.9346,0.943
+011308,014,Rộng,Dài,Dài,False,True,False,True,0.9773,0.8166
+011309,014,Rộng,Rộng,Dài,True,True,False,True,0.65,0.651
+011310,014,Dài,Dài,Dài,True,True,True,True,0.9975,0.8581
+011311,014,Dài,Dài,Dài,True,True,True,True,0.9993,0.9943
+011312,014,Dài,Dài,Dài,True,True,True,True,0.9927,0.9946
+011313,014,Cao (người),Cao (người),Cao (người),True,True,True,True,1.0,1.0
+011314,014,Cao (người),Cao (người),Cao (người),True,True,True,True,1.0,1.0
+011315,014,Lùn,Lùn,Lùn,True,True,True,True,0.629,0.8449
+011316,014,Lùn,Lùn,Lùn,True,True,True,True,0.9598,0.967
+011317,014,Ốm,Ốm,Ốm,True,True,True,True,0.9956,0.9987
+011318,014,Ốm,Ốm,Ốm,True,True,True,True,1.0,1.0
+011319,014,Mập,Mập,Mập,True,True,True,True,0.9996,0.9993
+011320,014,Mập,Mập,Mập,True,True,True,True,1.0,1.0
+011321,014,Ngoan,Sạch sẽ,Sạch sẽ,False,True,False,True,0.415,0.6353
+011322,014,Ngoan,Đẹp (vật),Đẹp (vật),False,True,False,True,0.7867,0.5789
+011323,014,Hư,Hư,Hư,True,True,True,True,0.9998,0.9993
+011324,014,Hư,Hư,Hư,True,True,True,True,0.9983,0.9956
+011325,014,Khỏe,Khỏe,Khỏe,True,True,True,True,0.9999,1.0
+011326,014,Khỏe,Khỏe,Khỏe,True,True,True,True,1.0,1.0
+011327,014,Mệt,Mệt,Mệt,True,True,True,True,0.5705,0.7442
+011328,014,Mệt,Mệt,Nước,True,True,False,True,0.535,0.9978
+011329,014,Đau,Đau,Đau,True,True,True,True,1.0,1.0
+011330,014,Đau,Đau,Đau,True,True,True,True,1.0,1.0
+011331,014,Đau,Đau,Đau,True,True,True,True,0.9992,0.9987
+011332,014,Đau,Đau,Đau,True,True,True,True,0.9999,0.9993
+011333,014,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9994,0.9965
+011334,014,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9929,0.9734
+011335,014,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,1.0,0.9999
+011336,014,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,1.0,1.0
+011337,014,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9935,0.7161
+011338,014,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9995,0.9996
+011339,014,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9952,0.7543
+011340,014,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9659,0.9882
+011341,014,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,0.9999,0.9976
+011342,014,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,1.0,1.0
+011343,014,Thú vị,Thú vị,Thú vị,True,True,True,True,0.9083,0.8289
+011344,014,Thú vị,Thú vị,Thú vị,True,True,True,True,0.5662,0.5417
+011345,014,Hài hước,Hài hước,Hài hước,True,True,True,True,0.99,0.987
+011346,014,Hài hước,Hài hước,Hài hước,True,True,True,True,0.9579,0.8849
+011347,014,Dũng cảm,Dũng cảm,Dũng cảm,True,True,True,True,0.9958,0.9927
+011348,014,Dũng cảm,Dũng cảm,Dũng cảm,True,True,True,True,1.0,1.0
+011349,014,Sáng tạo,Sáng tạo,Sáng tạo,True,True,True,True,0.9986,0.9961
+011350,014,Sáng tạo,Sáng tạo,Sáng tạo,True,True,True,True,1.0,1.0
+012508,016,Anh,Anh,Anh,True,True,True,True,0.8331,0.9348
+012509,016,Anh,Anh,Anh,True,True,True,True,0.9946,0.9857
+012510,016,Chị,Chị,Chị,True,True,True,True,0.9999,0.9998
+012511,016,Chị,Chị,Chị,True,True,True,True,0.9934,0.9915
+012512,016,Em,Em,Em,True,True,True,True,0.6872,0.6815
+012513,016,Em,Lười biếng,Lười biếng,False,True,False,True,0.6679,0.447
+012514,016,Chú,Chú,Chú,True,True,True,True,0.8784,0.9984
+012515,016,Chú,Chú,Chú,True,True,True,True,0.9915,0.9963
+012516,016,Cậu,Cậu,Cậu,True,True,True,True,0.9916,0.9986
+012517,016,Cậu,Cậu,Cậu,True,True,True,True,0.9972,0.998
+012518,016,Bác,Màu hồng,Màu vàng,False,False,False,True,0.3587,0.4446
+012519,016,Bác,Bác,Bác,True,True,True,True,0.766,0.8665
+012520,016,Dì,Dì,Dì,True,True,True,True,1.0,1.0
+012521,016,Dì,Dì,Dì,True,True,True,True,1.0,1.0
+012522,016,Dì,Dì,Dì,True,True,True,True,0.999,0.9985
+012523,016,Dì,Dì,Dì,True,True,True,True,0.9999,0.9999
+012524,016,Cô,Cô,Cô,True,True,True,True,0.5581,0.6169
+012525,016,Cô,Cô,Cô,True,True,True,True,0.8949,0.8123
+012526,016,Cô,Cô,Cô,True,True,True,True,0.969,0.9754
+012527,016,Cháu,Cháu,Cháu,True,True,True,True,0.9999,0.9996
+012528,016,Cháu,Cháu,Cháu,True,True,True,True,0.9231,0.937
+012529,016,Cháu,Cháu,Rửa mặt,True,True,False,True,0.9533,0.684
+012530,016,Họ hàng,Họ hàng,Yên tĩnh,True,True,False,True,0.3748,0.6681
+012531,016,Họ hàng,Họ hàng,Họ hàng,True,True,True,True,0.9039,0.8323
+012532,016,Máy chiếu,Máy chiếu,Tàu hỏa,True,True,False,True,0.745,0.5544
+012533,016,Máy chiếu,Công viên,Công viên,False,True,False,True,0.8128,0.7151
+012534,016,Máy chiếu,Xe tải,Xe tải,False,False,False,True,0.4837,0.6842
+012535,016,Nồi cơm điện,Mỹ,Mỹ,False,False,False,False,0.7732,0.6098
+012536,016,Nồi cơm điện,Nồi cơm điện,Nồi cơm điện,True,True,True,True,0.9706,0.9282
+012537,016,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.9964,0.9972
+012538,016,Cái bàn,Cái bàn,Cái bàn,True,True,True,True,0.9922,0.9157
+012539,016,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,0.9852,0.9971
+012540,016,Cái ghế,Cái ghế,Cái ghế,True,True,True,True,0.9995,0.9993
+012541,016,Cái nồi,Cái nồi,Cái nồi,True,True,True,True,0.9982,0.9882
+012542,016,Cái nồi,Cái nồi,Cái nồi,True,True,True,True,0.941,0.7058
+012543,016,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,0.3981,0.6697
+012544,016,Cái chảo,Cái chảo,Cái chảo,True,True,True,True,0.9848,0.9432
+012545,016,Tivi,Hiền,Từ chối,False,True,False,True,0.5579,0.3928
+012546,016,Tivi,Tivi,Tivi,True,True,True,True,1.0,0.9993
+012547,016,Cái đèn,Trứng,Trứng,False,True,False,True,0.9566,0.8412
+012548,016,Cái đèn,Cái đèn,Cái đèn,True,True,True,True,0.9317,0.9626
+012549,016,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,0.9996,0.9999
+012550,016,Quạt (đứng),Quạt (đứng),Quạt (đứng),True,True,True,True,1.0,1.0
+012551,016,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+012552,016,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+012553,016,Cái cửa,Cái cửa,Cái cửa,True,True,True,True,1.0,1.0
+012554,016,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,0.9998,0.9993
+012555,016,Cửa sổ,Cửa sổ,Cửa sổ,True,True,True,True,0.9964,1.0
+012556,016,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.9155,0.7344
+012557,016,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.9961,0.9949
+012558,016,Chìa khóa,Chìa khóa,Chìa khóa,True,True,True,True,0.9997,0.9999
+012559,016,Tường,Tháng ba,Tường,False,True,True,True,0.513,0.274
+012560,016,Tường,Tường,Tường,True,True,True,True,0.9958,0.9233
+012561,016,Tường,Mới,Vâng lời,False,False,False,False,0.3642,0.6771
+012562,016,Giường,Mỹ,Trung thu,False,False,False,False,0.3133,0.2828
+012563,016,Giường,Nấu,Nấu,False,True,False,True,0.7784,0.675
+012564,016,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,0.9928,0.9094
+012565,016,Gối (đầu),Gối (đầu),Gối (đầu),True,True,True,True,0.8256,0.8468
+012566,016,Mền,Mền,Mền,True,True,True,True,1.0,1.0
+012567,016,Mền,Mền,Mền,True,True,True,True,1.0,0.9999
+012568,016,Đồ dùng,Quả dứa,Cà phê,False,True,False,True,0.7036,0.2733
+012569,016,Đồ dùng,Quả dứa,Quả dứa,False,True,False,True,0.6372,0.7594
+012570,016,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,0.9984,0.9964
+012571,016,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,0.9999,0.9997
+012572,016,Máy điều hòa,Máy điều hòa,Máy điều hòa,True,True,True,True,1.0,0.9998
+012573,016,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,0.634,0.6095
+012574,016,Máy giặt,Máy giặt,Máy giặt,True,True,True,True,0.9936,0.8929
+012575,016,Tủ lạnh,Mới,Mới,False,True,False,True,0.436,0.5248
+012576,016,Tủ lạnh,Tủ lạnh,Xin,True,True,False,True,0.2993,0.1924
+012577,016,Thành phố,Thành phố,Thành phố,True,True,True,True,0.9999,1.0
+012578,016,Thành phố,Thành phố,Thành phố,True,True,True,True,1.0,0.9998
+012579,016,Tỉnh,Tỉnh,Tỉnh,True,True,True,True,0.436,0.7231
+012580,016,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,0.9999
+012581,016,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,1.0
+012582,016,Trường Đại học,Trường Đại học,Trường Đại học,True,True,True,True,1.0,0.9999
+012584,016,Trường Cao đẳng,Quả dứa,Quả dứa,False,True,False,True,0.6686,0.7544
+012585,016,Trường Cao đẳng,Trường Cao đẳng,Trường Cao đẳng,True,True,True,True,0.9992,0.9988
+012586,016,Trường học,Trường học,Trường học,True,True,True,True,0.9964,0.9066
+012587,016,Trường học,Trường học,Trường học,True,True,True,True,0.9866,0.9858
+012588,016,Nhà,Nhà,Nhà,True,True,True,True,1.0,0.9999
+012589,016,Nhà,Nhà,Nhà,True,True,True,True,0.9994,0.9996
+012590,016,Công ty,Công ty,Công ty,True,True,True,True,0.9999,0.9998
+012591,016,Công ty,Công ty,Công ty,True,True,True,True,0.9947,0.9999
+012592,016,Công viên,Công viên,Công viên,True,True,True,True,0.9307,0.9847
+012593,016,Công viên,Công viên,Công viên,True,True,True,True,0.7148,0.7159
+012594,016,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,0.5625,0.6732
+012595,016,Ngân hàng,Ngân hàng,Ngân hàng,True,True,True,True,0.6392,0.9218
+012596,016,Quán cà phê,Nhà,Nhà,False,True,False,True,0.8991,0.8217
+012597,016,Quán cà phê,Nhà,Nhà,False,True,False,True,0.7134,0.7109
+012598,016,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,0.9976,0.9991
+012599,016,Nhà hàng,Nhà hàng,Nhà hàng,True,True,True,True,0.9858,0.9774
+012600,016,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,1.0,0.9999
+012601,016,Nhà sách,Nhà sách,Nhà sách,True,True,True,True,1.0,1.0
+012602,016,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,0.9998,1.0
+012603,016,Bệnh viện,Bệnh viện,Bệnh viện,True,True,True,True,0.9999,0.996
+012604,016,Chợ,Chợ,Chợ,True,True,True,True,1.0,1.0
+012605,016,Chợ,Chợ,Chợ,True,True,True,True,0.9997,1.0
+012606,016,Siêu thị,Siêu thị,Siêu thị,True,True,True,True,0.9311,0.8992
+012607,016,Siêu thị,Siêu thị,Siêu thị,True,True,True,True,0.9997,0.983
+012608,016,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,0.448,0.5409
+012609,016,Nhà trọ,Nhà trọ,Nhà trọ,True,True,True,True,0.7912,0.9455
+012610,016,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,0.9999,0.9985
+012611,016,Rạp chiếu phim,Rạp chiếu phim,Rạp chiếu phim,True,True,True,True,0.9986,0.9986
+012612,016,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,0.9998,0.9995
+012613,016,Thời tiết,Thời tiết,Thời tiết,True,True,True,True,1.0,0.9991
+012614,016,Mùa xuân,Mùa xuân,Mùa xuân,True,True,True,True,0.9999,0.9998
+012615,016,Mùa xuân,Mùa xuân,Giáng sinh,True,True,False,False,0.4255,0.788
+012616,016,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.7855,0.8945
+012617,016,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9938,0.9935
+012618,016,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9976,0.9976
+012619,016,Mùa hè,Mùa hè,Mùa hè,True,True,True,True,0.9978,0.9995
+012620,016,Mùa hè,Mùa hè,Nghe,True,True,False,True,0.7585,0.6443
+012621,016,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,0.9117,0.8819
+012622,016,Mùa thu,Mùa thu,Mùa thu,True,True,True,True,0.9994,0.9993
+012623,016,Mùa đông,Mùa đông,Mùa đông,True,True,True,True,0.9673,0.9797
+012624,016,Mùa đông,Mùa đông,Mùa đông,True,True,True,True,0.9458,0.7964
+012626,016,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,0.9969,0.9979
+012627,016,Mùa mưa,Mùa mưa,Mùa mưa,True,True,True,True,0.9994,0.999
+012628,016,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,0.9708,0.968
+012629,016,Mùa khô,Mùa khô,Mùa khô,True,True,True,True,0.9999,0.9998
+012630,016,Nắng,Nắng,Nắng,True,True,True,True,0.8756,0.6897
+012631,016,Nắng,Nắng,Nắng,True,True,True,True,0.9753,0.8405
+012632,016,Nắng,Nắng,Nắng,True,True,True,True,0.9995,0.9998
+012633,016,Nắng,Nắng,Nắng,True,True,True,True,0.9991,0.9966
+012634,016,Mưa,Mưa,Mưa,True,True,True,True,0.6691,0.4506
+012635,016,Mưa,Mưa,Mưa,True,True,True,True,0.6914,0.6097
+012636,016,Gió,Gió,Gió,True,True,True,True,0.9964,0.8961
+012637,016,Gió,Gió,Gió,True,True,True,True,0.9231,0.8875
+012638,016,Thứ hai,Thứ hai,Thứ hai,True,True,True,True,0.7725,0.9473
+012639,016,Thứ hai,Thứ ba,Thứ hai,False,True,True,True,0.8124,0.6381
+012640,016,Thứ ba,Cay,Cay,False,True,False,True,0.6559,0.3529
+012641,016,Thứ ba,Thứ hai,Thứ hai,False,True,False,True,0.6665,0.6328
+012642,016,Thứ tư,Thứ hai,Thứ hai,False,True,False,True,0.6341,0.7514
+012643,016,Thứ tư,Thứ ba,Thứ ba,False,True,False,True,0.6062,0.5223
+012644,016,Thứ năm,Thứ tư,Thứ tư,False,True,False,True,0.5058,0.8162
+012645,016,Thứ năm,Thứ năm,Thứ năm,True,True,True,True,0.7766,0.8104
+012646,016,Thứ sáu,Thứ sáu,Thứ sáu,True,True,True,True,0.9366,0.7719
+012647,016,Thứ sáu,Thứ sáu,Thứ sáu,True,True,True,True,0.9819,0.9965
+012648,016,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.5093,0.9845
+012649,016,Thứ bảy,Thứ bảy,Thứ bảy,True,True,True,True,0.9866,0.9981
+012650,016,Chủ nhật,Con rùa,Chủ nhật,False,False,True,True,0.0924,0.6272
+012651,016,Chủ nhật,Năm,Chủ nhật,False,True,True,True,0.7739,0.963
+012652,016,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,1.0,1.0
+012653,016,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,Ngày Quốc tế Thiếu nhi,True,True,True,True,1.0,1.0
+012654,016,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,1.0,1.0
+012655,016,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.9999,0.9997
+012656,016,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,Ngày Quốc tế Phụ nữ,True,True,True,True,0.9999,1.0
+012657,016,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Thiếu nhi,True,True,False,True,0.9686,0.7045
+012658,016,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,Ngày Quốc tế Lao động,True,True,True,True,0.8461,0.5011
+012659,016,Tháng một,Tháng mười một,Tháng mười một,False,True,False,True,0.9607,0.9545
+012660,016,Tháng một,Tháng một,Tháng một,True,True,True,True,0.9854,0.9999
+012661,016,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.956,0.8224
+012662,016,Tháng hai,Tháng hai,Tháng hai,True,True,True,True,0.9995,0.981
+012663,016,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.5521,0.6229
+012664,016,Tháng ba,Tháng ba,Tháng ba,True,True,True,True,0.9994,0.9998
+012665,016,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.9966,0.9989
+012666,016,Tháng tư,Tháng tư,Tháng tư,True,True,True,True,0.9999,0.9996
+012667,016,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,1.0,1.0
+012668,016,Tháng năm,Tháng năm,Tháng năm,True,True,True,True,0.9997,0.9991
+012669,016,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,1.0,1.0
+012670,016,Tháng sáu,Tháng sáu,Tháng sáu,True,True,True,True,1.0,1.0
+012671,016,Tháng bảy,Tháng bảy,Tháng bảy,True,True,True,True,0.9987,0.9995
+012672,016,Tháng bảy,Tháng bảy,Tháng bảy,True,True,True,True,0.9999,0.999
+012673,016,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,1.0,0.9992
+012674,016,Tháng tám,Tháng tám,Tháng tám,True,True,True,True,0.9996,0.994
+012675,016,Tháng chín,Tháng chín,Tháng chín,True,True,True,True,0.9998,1.0
+012676,016,Tháng chín,Tháng chín,Tháng chín,True,True,True,True,0.9999,0.9998
+012677,016,Tháng mười,Tháng mười,Tháng mười,True,True,True,True,0.9995,0.9992
+012678,016,Tháng mười,Tháng mười,Tháng mười,True,True,True,True,0.9999,0.9999
+012679,016,Tháng mười,Tháng mười,Tháng mười,True,True,True,True,0.9999,1.0
+012680,016,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.9999,0.9999
+012681,016,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.9995,0.9998
+012682,016,Tháng mười một,Tháng mười một,Tháng mười một,True,True,True,True,0.9999,0.9997
+012683,016,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,1.0,1.0
+012684,016,Tháng mười hai,Tháng mười hai,Tháng mười hai,True,True,True,True,1.0,1.0
+012685,016,Ngày,Ngày,Ngày,True,True,True,True,0.9999,0.9999
+012686,016,Ngày,Ngày,Ngày,True,True,True,True,0.9999,1.0
+012687,016,Ngày,Ngày,Ngày,True,True,True,True,1.0,1.0
+012688,016,Ngày,Ngày,Ngày,True,True,True,True,1.0,1.0
+012689,016,Tháng,Luật sư,Gạo,False,True,False,False,0.5178,0.411
+012690,016,Tháng,Tháng,Tháng,True,True,True,True,0.9983,0.9944
+012691,016,Tháng,Tháng,Tháng,True,True,True,True,0.9302,0.9173
+012692,016,Tháng,Tháng,Tháng,True,True,True,True,0.9967,0.9999
+012693,016,Năm,Năm,Năm,True,True,True,True,0.9989,0.9987
+012694,016,Năm,Năm,Năm,True,True,True,True,0.9995,0.8957
+012695,016,Giờ,Giờ,Giờ,True,True,True,True,0.9968,0.9991
+012696,016,Giờ,Giờ,Giờ,True,True,True,True,0.9881,0.9906
+012697,016,Phút,Phút,Phút,True,True,True,True,1.0,1.0
+012698,016,Phút,Phút,Phút,True,True,True,True,1.0,0.9999
+012699,016,Giây,Giây,Giây,True,True,True,True,0.9917,0.9944
+012700,016,Giây,Giây,Cục tẩy,True,True,False,True,0.4843,0.5091
+012701,016,Bình minh,Bình minh,Bình minh,True,True,True,True,0.7212,0.5621
+012702,016,Bình minh,Tháng năm,Tháng năm,False,True,False,True,0.5405,0.4956
+012703,016,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,0.595,0.3821
+012704,016,Hoàng hôn,Hoàng hôn,Hoàng hôn,True,True,True,True,0.766,0.7679
+012705,016,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.8067,0.9704
+012706,016,Buổi sáng,Buổi sáng,Buổi sáng,True,True,True,True,0.9781,0.9971
+012707,016,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,0.9458,0.9584
+012708,016,Buổi trưa,Buổi trưa,Buổi trưa,True,True,True,True,0.9775,0.9919
+012709,016,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.8613,0.8325
+012710,016,Buổi chiều,Buổi chiều,Buổi chiều,True,True,True,True,0.9318,0.436
+012711,016,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,1.0,1.0
+012712,016,Buổi tối,Buổi tối,Buổi tối,True,True,True,True,1.0,1.0
+012713,016,Bây giờ,Nhẹ,Nhẹ,False,True,False,True,0.9709,0.9937
+012714,016,Bây giờ,Nhẹ,Nhẹ,False,True,False,True,0.9461,0.9724
+012715,016,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9172,0.8357
+012716,016,Thời gian,Thời gian,Thời gian,True,True,True,True,0.9922,0.7888
+012717,016,Trung thu,Tủ lạnh,Trung thu,False,True,True,True,0.6883,0.4525
+012718,016,Trung thu,Trung thu,Thuyền,True,True,False,False,0.8637,0.2821
+012719,016,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,1.0,1.0
+012720,016,Giáng sinh,Giáng sinh,Giáng sinh,True,True,True,True,1.0,1.0
+012721,016,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9892,0.9478
+012722,016,Tết Âm lịch,Tết Âm lịch,Tết Âm lịch,True,True,True,True,0.9996,0.9984
+012723,016,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+012724,016,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+012725,016,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+012726,016,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,1.0,1.0
+012727,016,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,Ngày Nhà giáo Việt Nam,True,True,True,True,0.9999,1.0
+012728,016,Thể dục (thể thao),Thể dục (thể thao),Thể dục (thể thao),True,True,True,True,0.9891,0.9091
+012729,016,Thể dục (thể thao),Thể dục (thể thao),Thể dục (thể thao),True,True,True,True,0.9963,0.9918
+012730,016,Bóng đá,Bóng đá,Bóng đá,True,True,True,True,0.9803,0.9294
+012731,016,Bóng đá,Bóng đá,Bắt buộc,True,True,False,True,0.5071,0.5077
+012732,016,Cầu lông,Con thỏ,Con thỏ,False,True,False,True,0.8815,0.9629
+012733,016,Cầu lông,Cầu lông,Bác sĩ,True,True,False,True,0.8158,0.9446
+012734,016,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,1.0,0.9909
+012735,016,Bóng chuyền,Xin,Rửa tay,False,True,False,True,0.7715,0.6101
+012736,016,Bóng chuyền,Bóng chuyền,Bóng chuyền,True,True,True,True,0.9872,0.9207
+012737,016,Bóng bàn,Thay đổi,Ấm,False,True,False,True,0.3196,0.3556
+012738,016,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.5738,0.7422
+012739,016,Bóng bàn,Bóng bàn,Bóng bàn,True,True,True,True,0.6515,0.8688
+012740,016,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,0.9999,1.0
+012741,016,Bóng rổ,Bóng rổ,Bóng rổ,True,True,True,True,0.9999,0.9997
+012742,016,Bơi lội,Bơi lội,Bơi lội,True,True,True,True,0.9966,0.9999
+012743,016,Bơi lội,Bơi lội,Bàn phím,True,True,False,True,0.9894,0.362
+012744,016,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.9306,0.9929
+012745,016,Nhảy dây,Nhảy dây,Nhảy dây,True,True,True,True,0.9591,0.9982
+012746,016,Chơi cờ,Thước kẻ,Thước kẻ,False,True,False,False,0.7345,0.3262
+012747,016,Chơi cờ,Chơi cờ,Chơi cờ,True,True,True,True,0.9671,0.702
+012748,016,Võ,Võ,Võ,True,True,True,True,0.9973,0.9978
+012749,016,Võ,Võ,Võ,True,True,True,True,0.9987,0.9997
+012750,016,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9931,0.9993
+012751,016,Điền kinh,Điền kinh,Điền kinh,True,True,True,True,0.9971,0.6914
+012752,016,Nhảy cao,Giờ,Giờ,False,True,False,True,0.9141,0.9854
+012753,016,Nhảy cao,Giờ,Nhảy cao,False,True,True,True,0.4066,0.9763
+012754,016,Đá cầu,Đá cầu,Đá cầu,True,True,True,True,0.8423,0.772
+012755,016,Đá cầu,Bánh tét,Xe tải,False,True,False,True,0.2971,0.3641
+012756,016,Đá cầu,Gọi,Gọi,False,False,False,False,0.8786,0.5936
+012757,016,Gạo,Gạo,Gạo,True,True,True,True,0.2029,0.3371
+012758,016,Gạo,Gạo,Chật,True,True,False,True,0.2896,0.2567
+012759,016,Thịt,Bánh chưng,Bánh chưng,False,True,False,True,0.4388,0.9108
+012760,016,Thịt,Gọi,Cần,False,False,False,False,0.3989,0.3172
+012761,016,Xôi,Xôi,Xôi,True,True,True,True,1.0,1.0
+012762,016,Xôi,Xôi,Xôi,True,True,True,True,0.9998,0.9991
+012763,016,Bún,Bún,Bún,True,True,True,True,0.9998,1.0
+012764,016,Bún,Bún,Bún,True,True,True,True,0.7542,0.9206
+012765,016,Phở,Phở,Phở,True,True,True,True,1.0,1.0
+012766,016,Phở,Phở,Phở,True,True,True,True,1.0,1.0
+012767,016,Mì gói,Mì gói,Mì gói,True,True,True,True,0.8455,0.5487
+012768,016,Mì gói,Mì gói,Mì gói,True,True,True,True,1.0,1.0
+012769,016,Mì gói,Mì gói,Mì gói,True,True,True,True,1.0,0.9998
+012770,016,Bánh bao,Bánh bao,Bánh bao,True,True,True,True,0.9976,0.9997
+012771,016,Bánh bao,Thư ký,Xin lỗi,False,True,False,False,0.2528,0.2518
+012772,016,Trứng,Trứng,Trứng,True,True,True,True,0.9999,0.9997
+012773,016,Trứng,Trứng,Trứng,True,True,True,True,0.9987,0.991
+012774,016,Bánh xèo,Bánh xèo,Bánh xèo,True,True,True,True,0.9987,0.9717
+012775,016,Bánh xèo,Bánh xèo,Bánh xèo,True,True,True,True,0.9946,0.9942
+012776,016,Kẹo,Kẹo,Kẹo,True,True,True,True,0.9899,0.9925
+012777,016,Kẹo,Kẹo,Kẹo,True,True,True,True,0.9998,0.956
+012778,016,Kem,Màu đỏ,Màu hồng,False,True,False,True,0.5691,0.557
+012779,016,Kem,Màu hồng,Màu hồng,False,True,False,True,0.7314,0.752
+012780,016,Bánh chưng,Bánh chưng,Bánh chưng,True,True,True,True,0.889,0.6821
+012781,016,Bánh chưng,Bánh chưng,Bánh chưng,True,True,True,True,0.977,0.9431
+012782,016,Bánh tét,Bánh tét,Bánh chưng,True,True,False,True,0.5205,0.7629
+012783,016,Bánh tét,Bánh chưng,Bánh chưng,False,True,False,True,0.595,0.7553
+012784,016,Nước,Nước,Nước,True,True,True,True,0.9982,0.9973
+012785,016,Nước,Nước,Nước,True,True,True,True,1.0,1.0
+012786,016,Bia,Bia,Màu tím,True,True,False,True,0.8404,0.7338
+012787,016,Bia,Bia,Bia,True,True,True,True,0.9615,0.9517
+012788,016,Rượu,Rượu,Rượu,True,True,True,True,1.0,1.0
+012789,016,Rượu,Rượu,Rượu,True,True,True,True,0.9989,1.0
+012790,016,Cà phê,Đồ dùng,Đồ dùng,False,False,False,False,0.8105,0.9097
+012791,016,Cà phê,Cà phê,Cà phê,True,True,True,True,0.9911,0.9345
+012792,016,Trà,Trà,Trà,True,True,True,True,0.9996,1.0
+012793,016,Trà,Trà,Trà,True,True,True,True,1.0,1.0
+012794,016,Sữa,Sữa,Sữa,True,True,True,True,0.9833,0.9707
+012795,016,Sữa,Sữa,Sữa,True,True,True,True,0.9991,0.9983
+012796,016,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,0.9998,1.0
+012797,016,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,0.9999,0.9987
+012798,016,Dụng cụ học tập,Dụng cụ học tập,Dụng cụ học tập,True,True,True,True,1.0,1.0
+012799,016,Sách,Sách,Sách,True,True,True,True,1.0,1.0
+012800,016,Sách,Sách,Sách,True,True,True,True,0.9999,1.0
+012801,016,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,0.9974,0.9928
+012802,016,Viên phấn,Viên phấn,Viên phấn,True,True,True,True,0.9998,1.0
+012803,016,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,1.0,1.0
+012804,016,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,1.0,1.0
+012805,016,Bàn phím,Bàn phím,Bàn phím,True,True,True,True,1.0,1.0
+012806,016,Bút bi,Bút bi,Bút bi,True,True,True,True,0.9974,0.9963
+012807,016,Bút bi,Bút bi,Bút bi,True,True,True,True,0.9996,0.9988
+012808,016,Cục tẩy,Xin lỗi,Xin lỗi,False,True,False,True,0.7994,0.5567
+012809,016,Cục tẩy,Xin lỗi,Xin lỗi,False,True,False,True,0.9789,0.9731
+012810,016,Bảng,Bảng,Bảng,True,True,True,True,0.9999,0.9997
+012811,016,Bảng,Bảng,Bảng,True,True,True,True,0.9999,0.9995
+012812,016,Laptop,Laptop,Laptop,True,True,True,True,0.9991,0.998
+012813,016,Laptop,Laptop,Laptop,True,True,True,True,0.9949,0.9966
+012814,016,Bút chì,Bút chì,Bút chì,True,True,True,True,1.0,1.0
+012815,016,Bút chì,Bút chì,Bút chì,True,True,True,True,1.0,1.0
+012816,016,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,1.0,1.0
+012817,016,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.8041,0.9999
+012818,016,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,1.0,1.0
+012819,016,Thước kẻ,Thước kẻ,Thước kẻ,True,True,True,True,0.9999,0.9999
+012820,016,Ba lô,Ba lô,Ba lô,True,True,True,True,0.9878,0.9979
+012821,016,Ba lô,Ba lô,Ba lô,True,True,True,True,0.9945,0.8994
+012822,016,Vở,Vở,Vở,True,True,True,True,0.9106,0.9241
+012823,016,Vở,Lười biếng,Thái Lan,False,True,False,True,0.8194,0.6424
+012824,016,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.9998,0.9998
+012825,016,Điện thoại,Điện thoại,Điện thoại,True,True,True,True,0.9999,0.9999
+012826,016,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,0.9921,0.9746
+012827,016,Giấy nháp,Giấy nháp,Giấy nháp,True,True,True,True,1.0,0.9984
+012828,016,Máy tính cầm tay,Bánh bao,Bánh bao,False,True,False,True,0.858,0.8147
+012829,016,Máy tính cầm tay,Máy tính cầm tay,Xin lỗi,True,True,False,True,0.7743,0.5667
+012830,016,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,0.9992,0.9996
+012831,016,Cái kéo,Cái kéo,Cái kéo,True,True,True,True,1.0,1.0
+012832,016,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9995,0.988
+012833,016,Kính lúp,Kính lúp,Kính lúp,True,True,True,True,0.9996,0.9977
+012834,016,Kính lúp,Kính lúp,Tủ lạnh,True,True,False,True,0.9463,0.3612
+012835,016,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,0.9982,0.9973
+012836,016,Quả địa cầu,Quả địa cầu,Quả địa cầu,True,True,True,True,0.9819,0.9355
+012837,016,Cái áo,Cái áo,Cái áo,True,True,True,True,0.9983,0.9992
+012838,016,Cái áo,Cái áo,Cái áo,True,True,True,True,1.0,1.0
+012839,016,Cái quần,Cái quần,Cái quần,True,True,True,True,0.8641,0.8783
+012840,016,Cái quần,Quần đùi,Quần đùi,False,True,False,True,0.852,0.8456
+012841,016,Giày,Tết Âm lịch,Thay đổi,False,False,False,True,0.418,0.3309
+012842,016,Giày,Tết Âm lịch,Tết Âm lịch,False,True,False,True,0.909,0.901
+012843,016,Đồng hồ đeo tay,Buổi chiều,Đồng hồ đeo tay,False,True,True,True,0.9356,0.6539
+012844,016,Đồng hồ đeo tay,Đồng hồ đeo tay,Đồng hồ đeo tay,True,True,True,True,0.7921,0.9619
+012845,016,Áo thun,Áo thun,Áo thun,True,True,True,True,0.9887,0.9993
+012846,016,Áo thun,Áo thun,Áo thun,True,True,True,True,0.9995,0.9996
+012847,016,Quần thun,Quần thun,Quần thun,True,True,True,True,0.9991,0.9992
+012848,016,Quần thun,Quần thun,Quần thun,True,True,True,True,0.5346,0.4726
+012849,016,Dép,Dép,Dép,True,True,True,True,0.9998,0.9981
+012850,016,Dép,Dép,Dép,True,True,True,True,0.9995,0.9989
+012851,016,Túi xách,Ngọt,Túi xách,False,True,True,True,0.3012,0.6788
+012852,016,Túi xách,Túi xách,Túi xách,True,True,True,True,0.9957,0.9867
+012853,016,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,0.9999,0.9997
+012854,016,Áo sơ mi,Áo sơ mi,Áo sơ mi,True,True,True,True,0.9982,0.9994
+012855,016,Quần tây,Hôi,Khóc,False,False,False,False,0.8183,0.6777
+012856,016,Quần tây,Khóc,Khóc,False,True,False,False,0.5149,0.707
+012857,016,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,1.0,1.0
+012858,016,Áo đầm,Áo đầm,Áo đầm,True,True,True,True,0.9998,1.0
+012859,016,Dây chuyền,Dây chuyền,Dây chuyền,True,True,True,True,0.9981,0.9897
+012860,016,Dây chuyền,Dây chuyền,Dây chuyền,True,True,True,True,0.9944,0.9915
+012861,016,Mũ,Mũ,Mũ,True,True,True,True,0.9999,1.0
+012862,016,Mũ,Mũ,Mũ,True,True,True,True,1.0,1.0
+012863,016,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,1.0,0.9995
+012864,016,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,0.9761,0.9478
+012865,016,Mũ bảo hiểm,Mũ bảo hiểm,Mũ bảo hiểm,True,True,True,True,0.9998,0.9999
+012866,016,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9995,1.0
+012867,016,Kẹp tóc,Kẹp tóc,Kẹp tóc,True,True,True,True,0.9981,0.9954
+012868,016,Đồ buộc tóc,Đồ buộc tóc,Đồ buộc tóc,True,True,True,True,0.994,0.9785
+012869,016,Đồ buộc tóc,Đồ buộc tóc,Đồ buộc tóc,True,True,True,True,0.9961,0.9688
+012870,016,Vòng tay,Tháng,Tháng,False,True,False,True,0.9945,0.8655
+012871,016,Vòng tay,Tháng,Rửa tay,False,True,False,False,0.7733,0.7066
+012872,016,Khăn quàng cổ,Thú vị,Quả mận,False,False,False,True,0.5919,0.2548
+012873,016,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,0.9991,0.9999
+012874,016,Khăn quàng cổ,Khăn quàng cổ,Khăn quàng cổ,True,True,True,True,0.6438,0.3664
+012875,016,Nghề nghiệp,Nông dân,Chạy,False,True,False,False,0.6021,0.7722
+012876,016,Nghề nghiệp,Nông dân,Nghề nghiệp,False,True,True,True,0.3144,0.2887
+012877,016,Nghề nghiệp,Năm,Năm,False,False,False,True,0.6907,0.4724
+012878,016,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,1.0,1.0
+012879,016,Nhân viên văn phòng,Nhân viên văn phòng,Nhân viên văn phòng,True,True,True,True,0.9993,0.9956
+012880,016,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,1.0,1.0
+012881,016,Nhân viên phục vụ,Nhân viên phục vụ,Nhân viên phục vụ,True,True,True,True,1.0,1.0
+012882,016,Y tá,Y tá,Y tá,True,True,True,True,0.9999,0.9999
+012883,016,Y tá,Y tá,Y tá,True,True,True,True,1.0,1.0
+012884,016,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,0.8097,0.6546
+012885,016,Bác sĩ,Bác sĩ,Bác sĩ,True,True,True,True,0.9995,0.9997
+012886,016,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,1.0,1.0
+012887,016,Bảo vệ,Bảo vệ,Bảo vệ,True,True,True,True,1.0,1.0
+012888,016,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,0.5733,0.695
+012889,016,Hiệu trưởng,Hiệu trưởng,Hiệu trưởng,True,True,True,True,0.9774,0.9991
+012890,016,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9886,0.982
+012891,016,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9961,0.9978
+012892,016,Lễ tân,Lễ tân,Lễ tân,True,True,True,True,0.9993,0.9994
+012893,016,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,1.0,1.0
+012894,016,Đầu bếp,Đầu bếp,Đầu bếp,True,True,True,True,1.0,1.0
+012895,016,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.5768,0.9666
+012896,016,Ca sĩ,Ca sĩ,Ca sĩ,True,True,True,True,0.9993,0.9996
+012897,016,Học sinh,Học sinh,Học sinh,True,True,True,True,1.0,0.9997
+012898,016,Học sinh,Học sinh,Học sinh,True,True,True,True,1.0,1.0
+012899,016,Sinh viên,Sinh viên,Sinh viên,True,True,True,True,0.9988,0.9999
+012900,016,Sinh viên,Sinh viên,Sinh viên,True,True,True,True,0.9923,0.9735
+012901,016,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,1.0,1.0
+012902,016,Giám đốc,Giám đốc,Giám đốc,True,True,True,True,1.0,1.0
+012903,016,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+012904,016,Kế toán,Kế toán,Kế toán,True,True,True,True,1.0,1.0
+012905,016,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+012906,016,Chủ tịch,Chủ tịch,Chủ tịch,True,True,True,True,1.0,1.0
+012907,016,Diễn viên,Lễ tân,Diễn viên,False,True,True,True,0.452,0.7918
+012908,016,Diễn viên,Công viên,Công viên,False,True,False,True,0.6252,0.3554
+012909,016,Diễn viên,Lễ tân,Giúp đỡ,False,True,False,True,0.6735,0.4473
+012910,016,Nông dân,Năm,Năm,False,True,False,True,0.5232,0.35
+012911,016,Nông dân,Nông dân,Nông dân,True,True,True,True,0.4009,0.645
+012912,016,Luật sư,Luật sư,Bắt buộc,True,True,False,False,0.4981,0.3886
+012913,016,Luật sư,Luật sư,Con rùa,True,True,False,True,0.8795,0.6614
+012914,016,Thư ký,Thư ký,Cần,True,True,False,False,0.3888,0.4389
+012915,016,Thư ký,Hiền,Hiền,False,True,False,True,0.4367,0.6142
+012916,016,Máy bay,Máy bay,Máy bay,True,True,True,True,1.0,0.9999
+012917,016,Máy bay,Máy bay,Máy bay,True,True,True,True,0.9993,0.9982
+012918,016,Trực thăng,Trực thăng,Trực thăng,True,True,True,True,0.8601,0.6426
+012919,016,Trực thăng,Trực thăng,Trực thăng,True,True,True,True,0.9666,0.9735
+012920,016,Ô tô,Ô tô,Ô tô,True,True,True,True,0.9713,0.9835
+012921,016,Ô tô,Ô tô,Ô tô,True,True,True,True,0.9754,0.8707
+012922,016,Thuyền,Thuyền,Thuyền,True,True,True,True,0.9945,0.556
+012923,016,Thuyền,Thuyền,Thuyền,True,True,True,True,0.9769,0.9979
+012924,016,Xe tải,Xe tải,Xe tải,True,True,True,True,0.9983,0.9961
+012925,016,Xe tải,Xe tải,Xe tải,True,True,True,True,0.746,0.9835
+012926,016,Xe buýt,Xe buýt,Xe buýt,True,True,True,True,0.7156,0.827
+012927,016,Xe buýt,Xe buýt,Xe buýt,True,True,True,True,0.9815,0.94
+012928,016,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,0.9932,0.9146
+012929,016,Xe đạp,Xe đạp,Xe đạp,True,True,True,True,0.9989,0.9987
+012930,016,Taxi,Taxi,Taxi,True,True,True,True,0.9727,0.9748
+012931,016,Taxi,Taxi,Taxi,True,True,True,True,0.9999,0.9994
+012932,016,Xe máy,Xe máy,Xe máy,True,True,True,True,0.9992,0.9821
+012933,016,Xe máy,Xe máy,Xe máy,True,True,True,True,0.9877,0.8926
+012934,016,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.998,0.9995
+012935,016,Tàu hỏa,Tàu hỏa,Tàu hỏa,True,True,True,True,0.9997,0.5128
+012936,016,Nghe,Bút chì,Bút chì,False,True,False,True,0.8129,0.9931
+012937,016,Nghe,Nghe,Nghe,True,True,True,True,0.9894,0.7101
+012938,016,Nghe,Nghe,Nghe,True,True,True,True,0.9743,0.8849
+012939,016,Nghe,Nghe,Nghe,True,True,True,True,0.9384,0.9927
+012940,016,Nghe,Nghe,Nghe,True,True,True,True,0.9503,0.8706
+012941,016,Yêu thương,Yêu thương,Yêu thương,True,True,True,True,0.9993,0.9968
+012942,016,Yêu thương,Yêu thương,Yêu thương,True,True,True,True,0.9993,0.9992
+012943,016,Viết,Ông ngoại,Viết,False,False,True,True,0.3682,0.6539
+012944,016,Viết,Viết,Viết,True,True,True,True,0.9999,0.9873
+012945,016,Khám bệnh,Khám bệnh,Khám bệnh,True,True,True,True,1.0,1.0
+012946,016,Khám bệnh,Khám bệnh,Khám bệnh,True,True,True,True,1.0,0.9998
+012947,016,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.999,0.9982
+012948,016,Khoe khoang,Khoe khoang,Khoe khoang,True,True,True,True,0.9982,0.9891
+012949,016,Ngủ,Màu nâu,Màu nâu,False,True,False,True,0.9609,0.8632
+012950,016,Ngủ,Màu nâu,Màu nâu,False,True,False,True,0.9437,0.874
+012951,016,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.9999,0.9993
+012952,016,Giới thiệu,Giới thiệu,Giới thiệu,True,True,True,True,0.8295,0.9556
+012953,016,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,1.0,1.0
+012954,016,Hy vọng,Hy vọng,Hy vọng,True,True,True,True,1.0,0.9999
+012955,016,Muốn,Muốn,Muốn,True,True,True,True,0.9481,0.9446
+012956,016,Muốn,Thích,Thích,False,True,False,True,0.4929,0.7107
+012957,016,Muốn,Thích,Thích,False,True,False,True,0.7296,0.7345
+012958,016,Quen,Quen,Quen,True,True,True,True,0.9146,0.9113
+012959,016,Quen,Quen,Quen,True,True,True,True,0.863,0.9096
+012960,016,Nói,Dữ,Dữ,False,True,False,True,0.8031,0.5195
+012961,016,Nói,Nói,Nói,True,True,True,True,0.9502,0.9371
+012962,016,Ghét,Ghét,Ghét,True,True,True,True,0.9965,0.9943
+012963,016,Ghét,Ghét,Ghét,True,True,True,True,0.9999,0.9965
+012964,016,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9745,0.8715
+012965,016,Rửa tay,Rửa tay,Rửa tay,True,True,True,True,0.9968,0.9871
+012966,016,Xin,Xin,Xin,True,True,True,True,1.0,1.0
+012967,016,Xin,Xin,Xin,True,True,True,True,0.9998,0.9999
+012968,016,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.9844,0.982
+012969,016,Thức dậy,Thức dậy,Thức dậy,True,True,True,True,0.9932,0.9967
+012970,016,Dừng lại,Dừng lại,Dừng lại,True,True,True,True,0.5133,0.8148
+012971,016,Dừng lại,Dừng lại,Dừng lại,True,True,True,True,0.9991,0.998
+012972,016,Giặt đồ,Giặt đồ,Giặt đồ,True,True,True,True,0.7066,0.8799
+012973,016,Giặt đồ,Giặt đồ,Giặt đồ,True,True,True,True,0.9989,0.9952
+012974,016,Làm việc,Nông dân,Nông dân,False,True,False,True,0.9015,0.5182
+012975,016,Làm việc,Năm,Năm,False,True,False,True,0.6593,0.5762
+012976,016,Làm việc,Chủ nhật,Chủ nhật,False,True,False,True,0.6056,0.7312
+012977,016,Nên,Nên,Nên,True,True,True,True,0.9875,0.988
+012978,016,Nên,Nên,Nên,True,True,True,True,0.888,0.842
+012979,016,Ngửi,Ngửi,Ngửi,True,True,True,True,0.995,0.9934
+012980,016,Ngửi,Ngửi,Ngửi,True,True,True,True,0.9752,0.957
+012981,016,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.8664,0.9738
+012982,016,Xin lỗi,Xin lỗi,Xin lỗi,True,True,True,True,0.9985,0.9991
+012983,016,Đồng ý,Đồng ý,Đồng ý,True,True,True,True,0.9821,0.9985
+012984,016,Đồng ý,Đồng ý,Đồng ý,True,True,True,True,0.9906,0.9985
+012985,016,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,1.0,0.9999
+012986,016,Rửa mặt,Rửa mặt,Rửa mặt,True,True,True,True,1.0,1.0
+012987,016,Gọi,Gọi,Gọi,True,True,True,True,0.4799,0.6495
+012988,016,Gọi,Gọi,Gọi,True,True,True,True,0.6832,0.9131
+012989,016,Chú ý,Xem,Xem,False,True,False,True,0.7599,0.7769
+012990,016,Chú ý,Chú ý,Chú ý,True,True,True,True,0.7418,0.5424
+012991,016,Tiếp tục,Tiếp tục,Dài,True,True,False,True,0.7802,0.7521
+012992,016,Tiếp tục,Tiếp tục,Tiếp tục,True,True,True,True,0.9776,0.597
+012993,016,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.9658,0.9968
+012994,016,Rửa chén,Rửa chén,Rửa chén,True,True,True,True,0.9979,0.999
+012995,016,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9974,0.9968
+012996,016,Cảm thấy,Cảm thấy,Cảm thấy,True,True,True,True,0.9996,0.9987
+012997,016,Cần,Cần,Cần,True,True,True,True,1.0,1.0
+012998,016,Cần,Cần,Cần,True,True,True,True,1.0,1.0
+012999,016,Nếm,Nếm,Nếm,True,True,True,True,0.6636,0.8821
+013000,016,Nếm,Nếm,Nếm,True,True,True,True,0.966,0.5762
+013001,016,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,1.0
+013002,016,Cảm ơn,Cảm ơn,Cảm ơn,True,True,True,True,1.0,1.0
+013003,016,Từ chối,Từ chối,Từ chối,True,True,True,True,0.9982,0.9993
+013004,016,Từ chối,Từ chối,Từ chối,True,True,True,True,1.0,1.0
+013005,016,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9977,0.9993
+013006,016,Tắm rửa,Tắm rửa,Tắm rửa,True,True,True,True,0.9984,0.9965
+013007,016,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,0.7862,0.9909
+013008,016,Làm bài tập,Làm bài tập,Làm bài tập,True,True,True,True,0.9873,0.9847
+013009,016,Hứa,Hứa,Hứa,True,True,True,True,0.9393,0.9868
+013010,016,Hứa,Hứa,Hứa,True,True,True,True,0.9965,0.9955
+013011,016,Thử,Thử,Thử,True,True,True,True,0.9348,0.9757
+013012,016,Thử,Thử,Thử,True,True,True,True,0.9978,0.9914
+013013,016,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,0.6699,0.8205
+013014,016,Phơi đồ,Phơi đồ,Phơi đồ,True,True,True,True,0.9966,0.9934
+013015,016,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,1.0,1.0
+013016,016,Chụp hình,Chụp hình,Chụp hình,True,True,True,True,1.0,1.0
+013017,016,Cho,Túi xách,Bút bi,False,True,False,False,0.2836,0.279
+013018,016,Cho,Giường,Trung thu,False,False,False,False,0.2563,0.2383
+013019,016,Thích,Anh,Thích,False,True,True,True,0.4535,0.4569
+013020,016,Thích,Anh,Anh,False,True,False,True,0.5389,0.6564
+013021,016,Thích,Thích,Thích,True,True,True,True,0.9344,0.9714
+013022,016,Đọc,Đọc,Đọc,True,True,True,True,0.9985,0.9999
+013023,016,Đọc,Đọc,Đọc,True,True,True,True,0.9986,0.9766
+013024,016,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,0.9999,1.0
+013025,016,Giúp đỡ,Giúp đỡ,Giúp đỡ,True,True,True,True,1.0,1.0
+013026,016,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9927,0.9701
+013027,016,Gội đầu,Gội đầu,Gội đầu,True,True,True,True,0.9985,0.9981
+013028,016,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,1.0,1.0
+013029,016,Thay đổi,Thay đổi,Thay đổi,True,True,True,True,1.0,1.0
+013030,016,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,0.999,0.998
+013031,016,Nói chuyện,Nói chuyện,Nói chuyện,True,True,True,True,0.9997,0.9997
+013032,016,Tìm,Tìm,Quan sát,True,True,False,True,0.9518,0.482
+013033,016,Tìm,Tìm,Tìm,True,True,True,True,0.9959,0.7477
+013034,016,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9999,0.9997
+013035,016,Nghỉ ngơi,Nghỉ ngơi,Nghỉ ngơi,True,True,True,True,0.9987,0.9998
+013036,016,Có,Có,Có,True,True,True,True,0.9986,0.9548
+013037,016,Có,Có,Có,True,True,True,True,0.9963,0.9994
+013038,016,Vâng lời,Vâng lời,Mới,True,True,False,True,0.4013,0.5001
+013039,016,Vâng lời,Mới,Mới,False,True,False,True,0.4739,0.3687
+013040,016,Chua,Chua,Chua,True,True,True,True,0.7172,0.7603
+013041,016,Chua,Chua,Chua,True,True,True,True,0.9997,0.9993
+013042,016,Ngắn,Ngắn,Ngắn,True,True,True,True,0.927,0.9555
+013043,016,Ngắn,Hẹp,Ngắn,False,True,True,True,0.6031,0.6312
+013044,016,Ngu ngốc,Ngu ngốc,Học,True,True,False,True,0.9689,0.3494
+013045,016,Ngu ngốc,Ngu ngốc,Ngu ngốc,True,True,True,True,0.9999,0.9998
+013046,016,Nhanh,Nhanh,Nhanh,True,True,True,True,0.821,0.9987
+013047,016,Nhanh,Nhanh,Nhanh,True,True,True,True,0.9995,0.9994
+013048,016,Khó,Khó,Khó,True,True,True,True,0.9983,0.997
+013049,016,Khó,Khó,Khó,True,True,True,True,0.7722,0.8873
+013050,016,Ướt,Cho,Cho,False,True,False,True,0.5829,0.7068
+013051,016,Ướt,Ướt,Ô tô,True,True,False,True,0.4344,0.432
+013052,016,Ướt,Ướt,Ướt,True,True,True,True,0.9636,0.8496
+013053,016,Ướt,Ướt,Ướt,True,True,True,True,0.9888,0.9847
+013054,016,Ướt,Ướt,Ướt,True,True,True,True,0.9778,0.9731
+013055,016,Ướt,Ướt,Ướt,True,True,True,True,0.9693,0.9913
+013056,016,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+013057,016,Trẻ,Trẻ,Trẻ,True,True,True,True,1.0,1.0
+013058,016,Rẻ,Rẻ,Rẻ,True,True,True,True,1.0,1.0
+013059,016,Rẻ,Rẻ,Rẻ,True,True,True,True,0.9705,0.8094
+013060,016,Đúng,Đúng,Đúng,True,True,True,True,0.9993,0.9865
+013061,016,Đúng,Đúng,Đúng,True,True,True,True,0.9999,0.9999
+013062,016,Thơm,Anh,Anh,False,True,False,True,0.4541,0.523
+013063,016,Thơm,Nhạt,Nhạt,False,True,False,True,0.6498,0.7488
+013064,016,Thơm,Nhạt,Anh,False,True,False,True,0.4477,0.738
+013065,016,Thơm,Nhạt,Ngửi,False,True,False,True,0.5386,0.5035
+013066,016,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,1.0,1.0
+013067,016,Cao (đồ vật),Cao (đồ vật),Cao (đồ vật),True,True,True,True,0.9999,1.0
+013068,016,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.9552,0.8816
+013069,016,Sạch sẽ,Sạch sẽ,Sạch sẽ,True,True,True,True,0.9722,0.8807
+013070,016,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.975,0.8649
+013071,016,Ồn ào,Ồn ào,Ồn ào,True,True,True,True,0.9785,0.9863
+013072,016,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,0.9994,0.9985
+013073,016,Chậm chạp,Chậm chạp,Chậm chạp,True,True,True,True,1.0,0.9999
+013074,016,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,0.9999,1.0
+013075,016,Mát mẻ,Mát mẻ,Mát mẻ,True,True,True,True,1.0,1.0
+013076,016,Khô,Khô,Khô,True,True,True,True,0.9569,0.8811
+013077,016,Khô,Khô,Khô,True,True,True,True,0.9975,0.8686
+013078,016,Già,Già,Già,True,True,True,True,1.0,0.9999
+013079,016,Già,Già,Già,True,True,True,True,0.7359,0.9185
+013080,016,Đắt,Đắt,Đắt,True,True,True,True,0.9977,0.9977
+013081,016,Đắt,Đắt,Đắt,True,True,True,True,0.9867,0.9839
+013082,016,Sai,Ăn,Dữ,False,True,False,True,0.4725,0.7519
+013083,016,Sai,Ăn,Ăn,False,True,False,False,0.7721,0.746
+013084,016,Hôi,Hôi,Hôi,True,True,True,True,0.981,0.9476
+013085,016,Hôi,Hôi,Hôi,True,True,True,True,0.9977,0.912
+013086,016,Thấp (đồ vật),Thấp (đồ vật),Thấp (đồ vật),True,True,True,True,0.9971,0.9742
+013087,016,Thấp (đồ vật),Thấp (đồ vật),Thấp (đồ vật),True,True,True,True,0.9921,0.9324
+013088,016,Dơ,Cay,Dơ,False,True,True,True,0.6317,0.8284
+013089,016,Dơ,Dơ,Dơ,True,True,True,True,0.7072,0.854
+013090,016,Yên tĩnh,Cái bàn,Cái bàn,False,True,False,True,0.9844,0.9832
+013091,016,Yên tĩnh,Yên tĩnh,Yên tĩnh,True,True,True,True,0.9161,0.9142
+013092,016,Mạnh,Mạnh,Mạnh,True,True,True,True,0.9977,0.9947
+013093,016,Mạnh,Mạnh,Mạnh,True,True,True,True,0.9987,0.9996
+013094,016,Ấm,Ấm,Ấm,True,True,True,True,0.9966,0.995
+013095,016,Ấm,Ấm,Ấm,True,True,True,True,1.0,0.9999
+013096,016,Cũ,Cũ,Cũ,True,True,True,True,0.9602,0.974
+013097,016,Cũ,Cũ,Cũ,True,True,True,True,1.0,1.0
+013098,016,Giàu,Sớm,Sớm,False,True,False,True,0.9292,0.9565
+013099,016,Giàu,Sớm,Sớm,False,True,False,True,0.9523,0.6554
+013100,016,Sớm,Sớm,Sớm,True,True,True,True,0.8134,0.5302
+013101,016,Sớm,Sớm,Sớm,True,True,True,True,0.9945,0.9842
+013102,016,Tham lam,Tham lam,Tham lam,True,True,True,True,0.9977,0.9513
+013103,016,Tham lam,Tham lam,Tham lam,True,True,True,True,0.995,0.9962
+013104,016,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,1.0,1.0
+013105,016,Hay (khen),Hay (khen),Hay (khen),True,True,True,True,1.0,1.0
+013106,016,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,0.9993,0.9938
+013107,016,Xấu (người),Xấu (người),Xấu (người),True,True,True,True,1.0,1.0
+013108,016,Nặng,Nặng,Nặng,True,True,True,True,0.9987,0.9963
+013109,016,Nặng,Nặng,Nặng,True,True,True,True,0.9994,0.9983
+013110,016,Mềm,Mềm,Mềm,True,True,True,True,1.0,1.0
+013111,016,Mềm,Mềm,Mềm,True,True,True,True,0.9987,0.9971
+013112,016,Yếu,Dữ,Dữ,False,True,False,True,0.791,0.8866
+013113,016,Yếu,Yếu,Yếu,True,True,True,True,0.9993,0.9998
+013114,016,Nóng,Nóng,Nóng,True,True,True,True,0.9999,0.9997
+013115,016,Nóng,Nóng,Nóng,True,True,True,True,0.9928,0.9395
+013116,016,Mới,Mới,Mới,True,True,True,True,1.0,0.9997
+013117,016,Mới,Mới,Mới,True,True,True,True,1.0,1.0
+013118,016,Nghèo,Nghèo,Nghèo,True,True,True,True,0.9999,0.9999
+013119,016,Nghèo,Nghèo,Nghèo,True,True,True,True,1.0,1.0
+013120,016,Nghèo,Nghèo,Nghèo,True,True,True,True,1.0,0.9993
+013121,016,Trễ,Trễ,Trễ,True,True,True,True,0.864,0.8512
+013122,016,Trễ,Trễ,Trễ,True,True,True,True,0.8901,0.9474
+013123,016,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,1.0,1.0
+013124,016,Tham ăn,Tham ăn,Tham ăn,True,True,True,True,0.998,0.9964
+013125,016,Dở,Dở,Dở,True,True,True,True,0.9998,0.9996
+013126,016,Dở,Dở,Dở,True,True,True,True,0.9958,0.8178
+013127,016,Đẹp (người),Ngu ngốc,Giỏi,False,True,False,True,0.4569,0.8628
+013128,016,Đẹp (người),Đẹp (người),Đẹp (người),True,True,True,True,1.0,1.0
+013129,016,Nhẹ,Nhẹ,Nhẹ,True,True,True,True,0.9958,0.9617
+013130,016,Nhẹ,Nhẹ,Nhẹ,True,True,True,True,0.8998,0.8822
+013131,016,Cứng,Cứng,Cứng,True,True,True,True,0.9732,0.9232
+013132,016,Cứng,Cứng,Cứng,True,True,True,True,0.9878,0.9201
+013133,016,Dễ,Nhạt,Nhạt,False,True,False,True,0.5693,0.7242
+013134,016,Dễ,Nhạt,Nhạt,False,True,False,True,0.8375,0.5891
+013135,016,Lạnh,Mạnh,Mạnh,False,True,False,True,0.9349,0.9767
+013136,016,Lạnh,Lạnh,Lạnh,True,True,True,True,0.4754,0.6929
+013137,016,Xa,Xa,Xa,True,True,True,True,1.0,0.9998
+013138,016,Xa,Xa,Xa,True,True,True,True,1.0,1.0
+013139,016,Gần,Gần,Gần,True,True,True,True,0.9839,0.9955
+013140,016,Gần,Gần,Gần,True,True,True,True,0.9918,0.9998
+013141,016,Dữ,Dữ,Dữ,True,True,True,True,0.8283,0.5483
+013142,016,Dữ,Nếm,Nếm,False,True,False,True,0.7239,0.9358
+013143,016,Hiền,Hiền,Hiền,True,True,True,True,0.9999,0.9999
+013144,016,Hiền,Hiền,Hiền,True,True,True,True,0.9999,0.9999
+013145,016,Thông minh,Thông minh,Học,True,True,False,True,0.5678,0.5607
+013146,016,Thông minh,Thông minh,Thông minh,True,True,True,True,0.9999,1.0
+013147,016,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.9978,0.9996
+013148,016,Quần đùi,Quần đùi,Quần đùi,True,True,True,True,0.9944,0.9984
+013149,016,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,1.0,1.0
+013150,016,Việt Nam,Việt Nam,Việt Nam,True,True,True,True,1.0,1.0
+013151,016,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,1.0,1.0
+013152,016,Trung Quốc,Trung Quốc,Trung Quốc,True,True,True,True,1.0,1.0
+013153,016,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.989,0.9992
+013154,016,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.9995,0.9987
+013155,016,Hàn Quốc,Hàn Quốc,Hàn Quốc,True,True,True,True,0.9996,0.9999
+013156,016,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,1.0,1.0
+013157,016,Nhật Bản,Nhật Bản,Nhật Bản,True,True,True,True,0.9999,0.9354
+013158,016,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9997,1.0
+013159,016,Thái Lan,Thái Lan,Thái Lan,True,True,True,True,0.9999,0.9984
+013160,016,Mỹ,Mỹ,Mỹ,True,True,True,True,0.9084,0.8404
+013161,016,Mỹ,Mỹ,Mỹ,True,True,True,True,0.6579,0.6858
+013162,016,Con chó,Con chó,Con chó,True,True,True,True,0.9997,0.9998
+013163,016,Con chó,Con chó,Con chó,True,True,True,True,1.0,1.0
+013164,016,Con mèo,Con mèo,Con mèo,True,True,True,True,1.0,1.0
+013165,016,Con mèo,Con mèo,Con mèo,True,True,True,True,1.0,1.0
+013166,016,Con gà,Con gà,Con gà,True,True,True,True,0.6535,0.923
+013167,016,Con gà,Con gà,Con gà,True,True,True,True,0.9838,0.9906
+013168,016,Con vịt,Con vịt,Con vịt,True,True,True,True,0.8432,0.9808
+013169,016,Con vịt,Màu hồng,Màu vàng,False,True,False,True,0.363,0.4386
+013170,016,Con rùa,Con rùa,Quả mận,True,True,False,True,0.6716,0.5705
+013171,016,Con rùa,Quả mận,Quả mận,False,True,False,True,0.2993,0.3376
+013172,016,Con rùa,Con rùa,Con rùa,True,True,True,True,0.9776,0.9989
+013173,016,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,1.0,1.0
+013174,016,Con thỏ,Con thỏ,Con thỏ,True,True,True,True,1.0,1.0
+013175,016,Con trâu,Con trâu,Con trâu,True,True,True,True,1.0,1.0
+013176,016,Con trâu,Con trâu,Con trâu,True,True,True,True,1.0,1.0
+013177,016,Con bò,Con bò,Con bò,True,True,True,True,0.9999,1.0
+013178,016,Con bò,Con bò,Con bò,True,True,True,True,1.0,0.9999
+013179,016,Con dê,Con dê,Con dê,True,True,True,True,0.999,0.9985
+013180,016,Con dê,Con dê,Con dê,True,True,True,True,0.9087,0.9715
+013181,016,Con heo,Màu trắng,Cay,False,True,False,True,0.4934,0.9107
+013182,016,Con heo,Con heo,Cay,True,True,False,True,0.4402,0.6481
+013183,016,Màu đen,Màu đen,Màu đen,True,True,True,True,0.9942,0.981
+013184,016,Màu đen,Màu đen,Màu đen,True,True,True,True,0.9992,0.9994
+013185,016,Màu trắng,Màu trắng,Màu trắng,True,True,True,True,0.6848,0.6732
+013186,016,Màu trắng,Ăn,Ăn,False,True,False,False,0.7521,0.6751
+013187,016,Màu đỏ,Đẹp (vật),Khóc,False,True,False,False,0.3255,0.4523
+013188,016,Màu đỏ,Màu đỏ,Màu đỏ,True,True,True,True,0.4869,0.4467
+013189,016,Màu cam,Màu cam,Màu cam,True,True,True,True,1.0,1.0
+013190,016,Màu cam,Màu cam,Màu cam,True,True,True,True,0.9999,0.9941
+013191,016,Màu vàng,Hôi,Màu vàng,False,True,True,True,0.7914,0.2563
+013192,016,Màu vàng,Màu hồng,Màu vàng,False,False,True,True,0.444,0.4652
+013193,016,Màu vàng,Màu hồng,Màu hồng,False,True,False,True,0.5924,0.3038
+013194,016,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,1.0,1.0
+013195,016,Màu xanh lá cây,Màu xanh lá cây,Màu xanh lá cây,True,True,True,True,1.0,1.0
+013196,016,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,0.9995,1.0
+013197,016,Màu xanh da trời,Màu xanh da trời,Màu xanh da trời,True,True,True,True,1.0,1.0
+013198,016,Màu hồng,Nhạt,Ăn,False,True,False,True,0.4282,0.3542
+013199,016,Màu hồng,Màu hồng,Màu vàng,True,True,False,True,0.4072,0.6433
+013200,016,Màu tím,Màu tím,Màu tím,True,True,True,True,0.6895,0.9858
+013201,016,Màu tím,Màu tím,Màu tím,True,True,True,True,1.0,1.0
+013202,016,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.9725,0.9824
+013203,016,Màu nâu,Màu nâu,Màu nâu,True,True,True,True,0.8766,0.9311
+013204,016,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,1.0,1.0
+013205,016,Quả dâu,Quả dâu,Quả dâu,True,True,True,True,1.0,1.0
+013206,016,Quả mận,Quả mận,Quả mận,True,True,True,True,0.9989,0.9998
+013207,016,Quả mận,Quả mận,Quả mận,True,True,True,True,0.9931,0.9699
+013208,016,Quả dứa,Quả dứa,Quả dứa,True,True,True,True,0.6658,0.7341
+013209,016,Quả dứa,Đồ dùng,Đồ dùng,False,True,False,True,0.8929,0.98
+013210,016,Quả đào,Quả đào,Quả đào,True,True,True,True,0.9935,0.9886
+013211,016,Quả đào,Công ty,Công ty,False,False,False,False,0.7969,0.948
+013212,016,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,0.9794,0.9823
+013213,016,Quả đu đủ,Quả đu đủ,Quả đu đủ,True,True,True,True,0.9999,1.0
+013214,016,Quả cam,Quả cam,Quả cam,True,True,True,True,0.9998,0.9999
+013215,016,Quả cam,Quả cam,Quả cam,True,True,True,True,1.0,1.0
+013216,016,Quả bơ,Quả bơ,Quả chuối,True,True,False,True,0.6251,0.7611
+013217,016,Quả bơ,Quả bơ,Quả bơ,True,True,True,True,0.9754,0.9915
+013218,016,Quả chuối,Quả chuối,Quả chuối,True,True,True,True,0.886,0.996
+013219,016,Quả chuối,Quả chuối,Quả chuối,True,True,True,True,0.9282,0.9057
+013220,016,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,0.9999,0.9992
+013221,016,Quả xoài,Quả xoài,Quả xoài,True,True,True,True,1.0,0.9997
+013222,016,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,0.9995,1.0
+013223,016,Quả dừa,Quả dừa,Quả dừa,True,True,True,True,1.0,1.0
+013224,016,Bố,Nhạt,Nhạt,False,True,False,True,0.5604,0.5626
+013225,016,Bố,Dễ,Dễ,False,True,False,True,0.5138,0.6524
+013226,016,Mẹ,Mẹ,Mẹ,True,True,True,True,0.9984,0.9992
+013227,016,Mẹ,Mẹ,Mẹ,True,True,True,True,0.9996,0.9989
+013228,016,Con trai,Con trai,Con trai,True,True,True,True,1.0,1.0
+013229,016,Con trai,Con trai,Con trai,True,True,True,True,0.9999,0.9999
+013230,016,Con gái,Con gái,Con gái,True,True,True,True,1.0,1.0
+013231,016,Con gái,Con gái,Con gái,True,True,True,True,1.0,0.9973
+013232,016,Vợ,Vợ,Vợ,True,True,True,True,1.0,1.0
+013233,016,Vợ,Vợ,Vợ,True,True,True,True,1.0,1.0
+013234,016,Chồng,Chồng,Chồng,True,True,True,True,0.9985,0.9999
+013235,016,Chồng,Chồng,Chồng,True,True,True,True,0.9966,0.9997
+013236,016,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9999,0.9985
+013237,016,Ông nội,Ông nội,Ông nội,True,True,True,True,0.9807,0.9984
+013238,016,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9993,0.9965
+013239,016,Bà nội,Bà nội,Bà nội,True,True,True,True,0.9945,0.9936
+013240,016,Ông ngoại,Ông ngoại,Ông ngoại,True,True,True,True,0.9507,0.9162
+013241,016,Ông ngoại,Ông ngoại,Ông ngoại,True,True,True,True,0.9384,0.9665
+013242,016,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.971,0.7402
+013243,016,Bà ngoại,Bà ngoại,Bà ngoại,True,True,True,True,0.9999,0.9968
+013244,016,Ăn,Ăn,Ăn,True,True,True,True,1.0,0.9999
+013245,016,Ăn,Ăn,Ăn,True,True,True,True,0.9827,0.9928
+013246,016,Uống,Cay,Uống,False,True,True,True,0.3539,0.6733
+013247,016,Uống,Uống,Uống,True,True,True,True,0.9683,0.9744
+013248,016,Xem,Xem,Ăn,True,True,False,True,0.763,0.7469
+013249,016,Xem,Xem,Xem,True,True,True,True,0.8852,0.8235
+013250,016,Thèm,Thèm,Nếm,True,True,False,True,0.4476,0.549
+013251,016,Thèm,Nếm,Nếm,False,True,False,True,0.5893,0.4839
+013252,016,Mách,Mách,Mách,True,True,True,True,0.9985,0.999
+013253,016,Mách,Mách,Mách,True,True,True,True,0.9995,0.9994
+013254,016,Khóc,Nhầm lẫn,Nhầm lẫn,False,True,False,True,0.7693,0.4657
+013255,016,Khóc,Nhầm lẫn,Khóc,False,True,True,True,0.5079,0.3928
+013256,016,Cười,Uống,Uống,False,True,False,True,0.534,0.6063
+013257,016,Cười,Cười,Cười,True,True,True,True,0.9999,0.9999
+013258,016,Học,Mẹ,Mẹ,False,True,False,True,0.2569,0.3752
+013259,016,Học,Học,Học,True,True,True,True,0.9707,0.9254
+013260,016,Dỗi,Dỗi,Dỗi,True,True,True,True,0.9135,0.9837
+013261,016,Dỗi,Dỗi,Dỗi,True,True,True,True,0.9403,0.8839
+013262,016,Chết,Chết,Chết,True,True,True,True,0.5528,0.9531
+013263,016,Chết,Học,Xem,False,False,False,False,0.3982,0.7351
+013264,016,Đi,Đi,Đi,True,True,True,True,0.9989,0.998
+013265,016,Đi,Đi,Đi,True,True,True,True,1.0,1.0
+013266,016,Chạy,Chạy,Chạy,True,True,True,True,0.7345,0.4842
+013267,016,Chạy,Khám bệnh,Năm,False,True,False,True,0.279,0.2939
+013268,016,Bận,Bận,Bận,True,True,True,True,0.6278,0.8489
+013269,016,Bận,Ngu ngốc,Học,False,True,False,True,0.4588,0.6365
+013270,016,Hát,Hát,Hát,True,True,True,True,0.9869,0.9892
+013271,016,Hát,Hát,Hát,True,True,True,True,0.9994,0.9993
+013272,016,Múa,Múa,Múa,True,True,True,True,1.0,1.0
+013273,016,Múa,Múa,Múa,True,True,True,True,0.9994,0.9971
+013274,016,Nấu,Nấu,Nấu,True,True,True,True,0.9961,0.9991
+013275,016,Nấu,Nấu,Nấu,True,True,True,True,0.937,0.8424
+013276,016,Nướng,Nướng,Nướng,True,True,True,True,0.9999,0.9964
+013277,016,Nướng,Nướng,Nướng,True,True,True,True,0.9971,0.9776
+013278,016,Nhầm lẫn,Nhầm lẫn,Nhầm lẫn,True,True,True,True,0.9126,0.9468
+013279,016,Nhầm lẫn,Nhầm lẫn,Nhầm lẫn,True,True,True,True,0.9248,0.8946
+013280,016,Quan sát,Quan sát,Quan sát,True,True,True,True,1.0,1.0
+013281,016,Quan sát,Tìm,Quan sát,False,True,True,True,0.7486,0.9421
+013282,016,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,1.0,1.0
+013283,016,Cắm trại,Cắm trại,Cắm trại,True,True,True,True,1.0,1.0
+013284,016,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,1.0,1.0
+013285,016,Cung cấp,Cung cấp,Cung cấp,True,True,True,True,1.0,1.0
+013286,016,Bắt chước,Bắt chước,Bắt chước,True,True,True,True,0.9997,0.9997
+013287,016,Bắt chước,Bắt chước,Bắt chước,True,True,True,True,1.0,0.9999
+013288,016,Bắt buộc,Bắt buộc,Bắt buộc,True,True,True,True,0.9227,0.9679
+013289,016,Bắt buộc,Bắt buộc,Bắt buộc,True,True,True,True,0.9916,0.9143
+013290,016,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.9998,0.9998
+013291,016,Báo cáo,Báo cáo,Báo cáo,True,True,True,True,0.9998,0.9895
+013292,016,Mua bán,Mua bán,Mua bán,True,True,True,True,1.0,1.0
+013293,016,Mua bán,Mua bán,Mua bán,True,True,True,True,1.0,0.9999
+013294,016,Không quen,Không quen,Không quen,True,True,True,True,0.9999,1.0
+013295,016,Không quen,Không quen,Không quen,True,True,True,True,1.0,0.9999
+013296,016,Không nên,Không nên,Không nên,True,True,True,True,0.9984,0.9959
+013297,016,Không nên,Nên,Nên,False,True,False,True,0.7537,0.6293
+013298,016,Không cần,Không cần,Không cần,True,True,True,True,0.892,0.7714
+013299,016,Không cần,Không cần,Không cần,True,True,True,True,0.9933,0.9603
+013300,016,Không cho,Không cho,Không cho,True,True,True,True,0.9998,0.9972
+013301,016,Không cho,Không cho,Không cho,True,True,True,True,0.9941,0.9962
+013302,016,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,1.0,1.0
+013303,016,Không nghe lời,Không nghe lời,Không nghe lời,True,True,True,True,1.0,1.0
+013304,016,Mặn,Mặn,Mặn,True,True,True,True,0.9969,0.9972
+013305,016,Mặn,Mặn,Màu tím,True,True,False,True,0.7637,0.8578
+013306,016,Đắng,Đắng,Đắng,True,True,True,True,0.9943,0.9941
+013307,016,Đắng,Đắng,Đắng,True,True,True,True,0.9978,0.9979
+013308,016,Cay,Cay,Cay,True,True,True,True,1.0,1.0
+013309,016,Cay,Cay,Cay,True,True,True,True,0.9997,0.9998
+013310,016,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9944,0.9403
+013311,016,Ngọt,Ngọt,Ngọt,True,True,True,True,0.9826,0.9842
+013312,016,Đậm,Đậm,Đậm,True,True,True,True,0.9998,0.7707
+013313,016,Đậm,Đậm,Đậm,True,True,True,True,1.0,1.0
+013314,016,Nhạt,Nhạt,Anh,True,True,False,True,0.4191,0.6805
+013315,016,Nhạt,Nhạt,Anh,True,True,False,True,0.5516,0.552
+013316,016,Ngon miệng,Ngon miệng,Ngon miệng,True,True,True,True,1.0,0.9997
+013317,016,Ngon miệng,Nếm,Ngon miệng,False,True,True,True,0.5269,0.8771
+013318,016,Xấu (vật),Cay,Cay,False,True,False,True,0.5356,0.8082
+013319,016,Xấu (vật),Xấu (vật),Xấu (vật),True,True,True,True,0.9999,1.0
+013320,016,Đẹp (vật),Đẹp (vật),Đẹp (vật),True,True,True,True,0.9709,0.5774
+013321,016,Đẹp (vật),Đẹp (vật),Mẹ,True,True,False,True,0.4929,0.6205
+013322,016,Chật,Chật,Chật,True,True,True,True,0.9995,0.9978
+013323,016,Chật,Chật,Chật,True,True,True,True,0.9919,0.9899
+013324,016,Hẹp,Hẹp,Hẹp,True,True,True,True,0.6081,0.6251
+013325,016,Hẹp,Hẹp,Ngắn,True,True,False,True,0.6059,0.7824
+013326,016,Rộng,Dài,Dài,False,True,False,True,0.7073,0.8495
+013327,016,Rộng,Rộng,Rộng,True,True,True,True,0.8208,0.7924
+013328,016,Dài,Dài,Dài,True,True,True,True,0.9707,0.9923
+013329,016,Dài,Dài,Dài,True,True,True,True,0.9663,0.8766
+013330,016,Cao (người),Cao (người),Cao (người),True,True,True,True,0.9999,0.9999
+013331,016,Cao (người),Cao (người),Cao (người),True,True,True,True,0.9989,0.9997
+013332,016,Lùn,Lùn,Lùn,True,True,True,True,0.8906,0.7814
+013333,016,Lùn,Lùn,Lùn,True,True,True,True,0.9987,0.9943
+013334,016,Lùn,Lùn,Lùn,True,True,True,True,0.9136,0.5224
+013335,016,Ốm,Ốm,Ốm,True,True,True,True,0.9426,0.8994
+013336,016,Ốm,Ốm,Ốm,True,True,True,True,0.9998,1.0
+013337,016,Mập,Mập,Mập,True,True,True,True,0.9989,0.9993
+013338,016,Mập,Mập,Mập,True,True,True,True,0.9901,0.9955
+013339,016,Ngoan,Ngoan,Ngoan,True,True,True,True,0.9999,0.9991
+013340,016,Ngoan,Ngoan,Ngoan,True,True,True,True,0.9997,0.9996
+013341,016,Hư,Hư,Hư,True,True,True,True,0.9999,0.9999
+013342,016,Hư,Hư,Hư,True,True,True,True,1.0,1.0
+013343,016,Hư,Hư,Hư,True,True,True,True,1.0,1.0
+013344,016,Khỏe,Khỏe,Khỏe,True,True,True,True,0.5311,0.945
+013345,016,Khỏe,Khỏe,Khỏe,True,True,True,True,0.997,0.9987
+013346,016,Mệt,Mệt,Mệt,True,True,True,True,1.0,1.0
+013347,016,Mệt,Mệt,Mệt,True,True,True,True,1.0,1.0
+013348,016,Đau,Đau,Đau,True,True,True,True,1.0,1.0
+013349,016,Đau,Đau,Đau,True,True,True,True,0.9999,1.0
+013350,016,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9969,0.9891
+013351,016,Giỏi,Giỏi,Giỏi,True,True,True,True,0.9998,0.9999
+013352,016,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,0.994,0.9866
+013353,016,Chăm chỉ,Chăm chỉ,Chăm chỉ,True,True,True,True,0.7299,0.5415
+013354,016,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9995,0.999
+013355,016,Lười biếng,Lười biếng,Lười biếng,True,True,True,True,0.9999,0.9997
+013356,016,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,1.0,1.0
+013357,016,Tốt bụng,Tốt bụng,Tốt bụng,True,True,True,True,1.0,1.0
+013358,016,Thú vị,Rửa tay,Rửa tay,False,True,False,True,0.7626,0.7313
+013359,016,Thú vị,Thú vị,Thú vị,True,True,True,True,0.9803,0.9957
+013360,016,Hài hước,Hài hước,Hài hước,True,True,True,True,0.928,0.9746
+013361,016,Hài hước,Hài hước,Hài hước,True,True,True,True,0.9843,0.987
+013362,016,Dũng cảm,Thư ký,Thư ký,False,True,False,True,0.7351,0.8913
+013363,016,Dũng cảm,Thư ký,Thư ký,False,True,False,True,0.5529,0.7909
+013364,016,Sáng tạo,Sáng tạo,Buổi sáng,True,True,False,True,0.6508,0.6231
+013365,016,Sáng tạo,Sáng tạo,Buổi sáng,True,True,False,True,0.6944,0.5711

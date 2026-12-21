@@ -131,6 +131,7 @@ def main():
     ap.add_argument("--crf", type=int, default=28)
     ap.add_argument("--workers", type=int, default=os.cpu_count())
     ap.add_argument("--estimate", type=int, default=0, help="chỉ nén N video đầu để ước lượng dung lượng")
+    ap.add_argument("--bg", default="", help="configs/data/video_bg.csv: chỉ chọn video phông xanh")
     ap.add_argument("--pairs", default="", help="csv cặp nghi trùng (similar_signs.py) -> pairs.html")
     a = ap.parse_args()
 
@@ -140,6 +141,9 @@ def main():
           for f in glob.glob(os.path.join(d, "**", "manifest.csv"), recursive=True)]
     man = (pd.concat(ms).drop_duplicates("video_id", keep="last").set_index("video_id") if ms
            else pd.DataFrame(columns=["ratio_ge1_hand"]))
+    if a.bg:
+        bg = pd.read_csv(a.bg, dtype={"video_id": str}, encoding="utf-8-sig").set_index("video_id")["bg"]
+        df = df[df.video_id.map(bg).eq("green")]
     sel = pick(df, man, sp)
     sel["file"] = [f"{l:03d}_{slug(g)}_{s}.mp4" for l, g, s in zip(sel.label, sel.gloss, sel.signer_id)]
     os.makedirs(os.path.join(a.out, "videos"), exist_ok=True)

@@ -1,0 +1,21 @@
+﻿gloss,val_acc,val_acc_pi,conf_pi,n_val,example_1,example_2
+Chủ tịch,1.0,1.0,1.0,9,001:Part_1/split_1/front_view/000385.mp4,002:Part_1/split_1/front_view/001240.mp4
+Trẻ,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000539.mp4,002:Part_1/split_1/front_view/001387.mp4
+Nhân viên phục vụ,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000361.mp4,002:Part_1/split_1/front_view/001215.mp4
+Chụp hình,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000498.mp4,002:Part_1/split_1/front_view/001349.mp4
+Con bò,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000665.mp4,002:Part_1/split_1/front_view/001510.mp4
+Con trâu,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000663.mp4,002:Part_1/split_1/front_view/001508.mp4
+Múa,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000762.mp4,002:Part_1/split_1/front_view/001610.mp4
+Cao (đồ vật),1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000547.mp4,002:Part_1/split_1/front_view/001396.mp4
+Tháng mười hai,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000170.mp4,002:Part_1/split_1/front_view/001031.mp4
+Mũ bảo hiểm,1.0,1.0,1.0,11,001:Part_1/split_1/front_view/000345.mp4,002:Part_1/split_1/front_view/001201.mp4
+Ngày Quốc tế Thiếu nhi,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000139.mp4,002:Part_1/split_1/front_view/001001.mp4
+Dây chuyền,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000340.mp4,002:Part_1/split_1/front_view/001197.mp4
+Hoàng hôn,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000188.mp4,002:Part_1/split_1/front_view/001049.mp4
+Mùa khô,1.0,1.0,1.0,9,001:Part_1/split_1/front_view/000114.mp4,002:Part_1/split_1/front_view/000972.mp4
+Cắm trại,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000772.mp4,002:Part_1/split_1/front_view/001620.mp4
+Bảo vệ,1.0,1.0,1.0,10,001:Part_1/split_1/front_view/000367.mp4,002:Part_1/split_1/front_view/001222.mp4
+Trường Đại học,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000068.mp4,002:Part_1/split_1/front_view/000926.mp4
+Không nghe lời,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000792.mp4,002:Part_1/split_1/front_view/001640.mp4
+Cái cửa,1.0,1.0,1.0,8,001:Part_1/split_1/front_view/000040.mp4,002:Part_1/split_1/front_view/000900.mp4
+Áo đầm,1.0,1.0,1.0,9,001:Part_1/split_1/front_view/000338.mp4,002:Part_1/split_1/front_view/001195.mp4
