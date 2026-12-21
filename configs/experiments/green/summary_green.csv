@@ -1,0 +1,4 @@
+run,model,split_col,subset,n_class,n_frames,feat,n_feat,train_fps,seed,splits,e1,use_z,aug,min_hand_ratio,n_train,n_val,params,best_epoch,loss0,val_top1,val_top5,val_macro_f1,pi_top1,pi_top5,pi_macro_f1,minutes
+green_conv1d_pi_s42,conv1d,split,all,400,32,shoulder_wrist,206,pi,42,splits_green.csv,none,False,4,0.0,14352,3573,348432,58,5.994,0.8858,0.9821,0.8917,0.8654,0.9801,0.8715,5.8
+green_conv1d_pi_s43,conv1d,split,all,400,32,shoulder_wrist,206,pi,43,splits_green.csv,none,False,4,0.0,14352,3573,348432,86,5.995,0.8908,0.9832,0.8975,0.8707,0.9807,0.8797,7.8
+green_conv1d_pi_s44,conv1d,split,all,400,32,shoulder_wrist,206,pi,44,splits_green.csv,none,False,4,0.0,14352,3573,348432,95,5.995,0.8869,0.9846,0.8938,0.8724,0.9824,0.8786,8.4
