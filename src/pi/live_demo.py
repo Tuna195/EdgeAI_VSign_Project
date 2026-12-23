@@ -383,13 +383,6 @@ def render(img, vec, seg, line, hud, painter, scale):
             T.append((14, y0 + 40 + i * 24, f"{i + 1}. {w}  {p * 100:.0f}%", 22, col))
     legend = "cam = tay trái | xanh = tay phải"
     T.append((W - 10 - int(painter.fonts[16].getlength(legend)), 44, legend, 16, (255, 255, 255)))
-    words = hud.get("words") or []
-    if words:                                          # danh sách từ demo, cột bên phải; từ vừa đoán tô xanh
-        top1 = res["top"][0][0] if res and res["top"][0][1] >= hud["conf"] else None
-        x0 = W - 10 - max(int(painter.fonts[16].getlength(w)) for w in words)
-        step = min(18, (view.shape[0] - 110) // len(words))
-        for k, w in enumerate(words):
-            T.append((x0, 70 + k * step, w, 16, (60, 255, 60) if w == top1 else (235, 235, 235)))
     hint = "m: chế độ | Space: ghi | w/s hoặc mũi tên: dời vạch | r: đặt lại vạch | q: thoát"
     T.append((10, view.shape[0] - 24, hint, 16, (220, 220, 220)))
     return painter.text(view, T)
@@ -542,9 +535,6 @@ def main():
     ap.add_argument("--model-dir", default="data/models", help="thư mục chứa *.task của MediaPipe")
     ap.add_argument("--export", default="export/conv1d_pi_green",
                     help="thư mục model (model.onnx, preprocess.json, labels.txt); model cũ: export/conv1d_pi")
-    ap.add_argument("--words", default="auto",
-                    help="CSV danh sách từ demo (cột gloss) để hiện trên màn hình; auto = "
-                         "configs/model/<tên thư mục model>/demo_words.csv nếu có; none = không hiện")
     ap.add_argument("--mode", choices=["line", "space"], default="line")
     ap.add_argument("--line-k", type=float, default=1.0, help="vạch = vai + k * độ rộng vai")
     ap.add_argument("--margin", type=float, default=24, help="px (ảnh 640x480): phải lên quá vạch bao nhiêu mới bắt đầu")
@@ -583,12 +573,6 @@ def main():
     if not os.path.exists(os.path.join(a.export, "model.onnx")):
         raise SystemExit(f"Thiếu {a.export}/model.onnx: giải nén export_{name}.zip vào export/")
     clf = SignClassifier(a.export)
-    words_csv = os.path.join("configs", "model", name, "demo_words.csv") if a.words == "auto" else a.words
-    demo_words = []
-    if a.words != "none" and os.path.exists(words_csv):
-        with open(words_csv, encoding="utf-8-sig") as f:
-            demo_words = [r["gloss"] for r in csv.DictReader(f)]
-        print(f"Danh sách từ demo: {len(demo_words)} từ ({words_csv})")
     print(f"Model: {clf.cfg.get('name')} | {len(clf.labels)} từ | chế độ {a.mode}")
     os.makedirs(os.path.join(a.log_dir, "seg"), exist_ok=True)
     log_path = os.path.join(a.log_dir, "live_log.csv")
@@ -600,7 +584,7 @@ def main():
         a.no_window = True
     painter = Painter() if (a.web or not a.no_window) else None
     web = WebView(a.port) if a.web else None
-    hud = {"fps": 0.0, "bright": 0.0, "ts": 0.0, "result": None, "conf": a.conf, "words": demo_words}
+    hud = {"fps": 0.0, "bright": 0.0, "ts": 0.0, "result": None, "conf": a.conf}
     t0 = 0.0
     last_ts, last_wall = -1, None
     bright = 0.0
